@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { site } from "../config/site";
 import { ArrowLeft, FileText } from "lucide-react";
 
 interface TermsAndConditionsProps {
@@ -7,7 +8,7 @@ interface TermsAndConditionsProps {
 
 export default function TermsAndConditions({ onBack }: TermsAndConditionsProps) {
   return (
-    <div className="max-w-4xl mx-auto px-4 py-12">
+    <div className="max-w-4xl mx-auto px-4 py-6 sm:py-12">
       <button 
         onClick={onBack}
         className="flex items-center text-amber font-bold mb-8 hover:underline"
@@ -18,7 +19,7 @@ export default function TermsAndConditions({ onBack }: TermsAndConditionsProps) 
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100"
+        className="bg-white p-5 sm:p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100"
       >
         <div className="flex items-center space-x-4 mb-8">
           <div className="p-3 bg-amber/10 rounded-xl">
@@ -28,7 +29,7 @@ export default function TermsAndConditions({ onBack }: TermsAndConditionsProps) 
         </div>
 
         <div className="prose prose-slate max-w-none text-gray-600 space-y-6">
-          <p className="text-sm italic">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-sm italic">Last Updated: September 21, 2026</p>
 
           <section>
             <h2 className="text-xl font-bold text-navy mb-4">1. Acceptance of Terms</h2>
@@ -86,6 +87,20 @@ export default function TermsAndConditions({ onBack }: TermsAndConditionsProps) 
             <h2 className="text-xl font-bold text-navy mb-4">8. Changes to Terms</h2>
             <p>
               We reserve the right to modify these terms at any time. Your continued use of our services following any changes constitutes acceptance of the new terms.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-xl font-bold text-navy mb-4">9. Fees, Payment & Refunds</h2>
+            <p>
+              No payment is collected through this website. After you submit a request, a filing specialist confirms the total (government fees plus our service fee) and sends a secure payment link. Government fees are paid to the respective agency and are non-refundable once a filing is submitted. Service fees are refundable if we have not yet begun work on your filing.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-xl font-bold text-navy mb-4">10. Contact</h2>
+            <p>
+              {site.name} is operated by {site.parent.name}. Questions about these terms can be sent to {site.email} or by calling {site.phone}.
             </p>
           </section>
         </div>

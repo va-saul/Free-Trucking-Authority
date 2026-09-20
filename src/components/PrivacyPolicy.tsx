@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { site } from "../config/site";
 import { ArrowLeft, Shield } from "lucide-react";
 
 interface PrivacyPolicyProps {
@@ -7,7 +8,7 @@ interface PrivacyPolicyProps {
 
 export default function PrivacyPolicy({ onBack }: PrivacyPolicyProps) {
   return (
-    <div className="max-w-4xl mx-auto px-4 py-12">
+    <div className="max-w-4xl mx-auto px-4 py-6 sm:py-12">
       <button 
         onClick={onBack}
         className="flex items-center text-amber font-bold mb-8 hover:underline"
@@ -18,7 +19,7 @@ export default function PrivacyPolicy({ onBack }: PrivacyPolicyProps) {
       <motion.div 
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100"
+        className="bg-white p-5 sm:p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100"
       >
         <div className="flex items-center space-x-4 mb-8">
           <div className="p-3 bg-amber/10 rounded-xl">
@@ -28,7 +29,7 @@ export default function PrivacyPolicy({ onBack }: PrivacyPolicyProps) {
         </div>
 
         <div className="prose prose-slate max-w-none text-gray-600 space-y-6">
-          <p className="text-sm italic">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-sm italic">Last Updated: September 21, 2026</p>
 
           <section>
             <h2 className="text-xl font-bold text-navy mb-4">1. Introduction</h2>
@@ -91,9 +92,9 @@ export default function PrivacyPolicy({ onBack }: PrivacyPolicyProps) {
             <p>
               If you have any questions about this Privacy Policy, please contact us at:
               <br />
-              Email: compliance@freetruckingauthority.com
+              Email: {site.email}
               <br />
-              Phone: 800-555-0199
+              Phone: {site.phone}
             </p>
           </section>
         </div>

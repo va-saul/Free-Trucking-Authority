@@ -71,15 +71,13 @@ export default function SafetyAudit({ onBack, onStart }: SafetyAuditProps) {
 
   const handleStart = (e: FormEvent) => {
     e.preventDefault();
-    if (dotNumber.trim()) {
-      onStart(dotNumber);
-    }
+    onStart(dotNumber.trim());
   };
 
   return (
     <div className="min-h-screen bg-white">
       {/* Header Section */}
-      <div className="max-w-7xl mx-auto px-4 py-12">
+      <div className="max-w-7xl mx-auto px-4 py-6 sm:py-12">
         <button 
           onClick={onBack}
           className="flex items-center text-navy/60 hover:text-navy mb-8 font-bold transition-colors"
@@ -90,23 +88,24 @@ export default function SafetyAudit({ onBack, onStart }: SafetyAuditProps) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
           {/* Main Search Area */}
           <div className="lg:col-span-2 text-center lg:text-left pt-8">
-            <h1 className="text-4xl md:text-5xl font-black text-navy mb-4">DOT Safety Audit</h1>
-            <p className="text-xl text-gray-600 mb-10">Enter DOT Number to get started</p>
+            <h1 className="text-3xl md:text-5xl font-black text-navy mb-4">DOT Safety Audit</h1>
+            <p className="text-lg sm:text-xl text-gray-600 mb-8 sm:mb-10">Enter your USDOT number for a free audit-readiness assessment</p>
             
             <form onSubmit={handleStart} className="max-w-xl mx-auto lg:mx-0">
               <div className="relative mb-6">
                 <input 
                   type="text"
+                  inputMode="numeric"
                   placeholder="Enter USDOT Number here"
                   value={dotNumber}
-                  onChange={(e) => setDotNumber(e.target.value)}
+                  onChange={(e) => setDotNumber(e.target.value.replace(/\D/g, "").slice(0, 8))}
                   className="w-full px-6 py-5 bg-white border-2 border-gray-200 rounded-2xl focus:border-blue-600 focus:ring-0 transition-all text-lg shadow-sm"
                 />
                 <Search className="absolute right-6 top-1/2 -translate-y-1/2 text-gray-400 w-6 h-6" />
               </div>
               <button 
                 type="submit"
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-black py-5 px-10 rounded-2xl transition-all transform hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-blue-600/20 text-xl tracking-wider uppercase"
+                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-black py-4 sm:py-5 px-10 rounded-2xl transition-all transform hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-blue-600/20 text-lg sm:text-xl tracking-wider uppercase"
               >
                 GET STARTED
               </button>
@@ -132,18 +131,18 @@ export default function SafetyAudit({ onBack, onStart }: SafetyAuditProps) {
 
       {/* Info Tabs Section */}
       <div className="border-t border-gray-100 bg-gray-50/50">
-        <div className="max-w-7xl mx-auto px-4 py-16">
+        <div className="max-w-7xl mx-auto px-4 py-10 sm:py-16">
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
             {/* Tabs Sidebar */}
             <div className="lg:col-span-1">
-              <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+              <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex lg:block overflow-x-auto">
                 {tabs.map((tab) => (
                   <button
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id as AuditTab)}
-                    className={`w-full text-left px-6 py-5 font-bold transition-all flex items-center justify-between group ${
+                    className={`flex-shrink-0 lg:w-full text-left px-4 sm:px-6 py-3 lg:py-5 text-sm lg:text-base font-bold transition-all flex items-center justify-between group whitespace-nowrap ${
                       activeTab === tab.id 
-                        ? "bg-white text-blue-600 border-l-4 border-blue-600" 
+                        ? "bg-white text-blue-600 border-b-4 lg:border-b-0 lg:border-l-4 border-blue-600" 
                         : "text-navy/60 hover:bg-gray-50 hover:text-navy"
                     }`}
                   >
@@ -156,7 +155,7 @@ export default function SafetyAudit({ onBack, onStart }: SafetyAuditProps) {
 
             {/* Tab Content */}
             <div className="lg:col-span-3">
-              <div className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-200 min-h-[400px]">
+              <div className="bg-white rounded-3xl p-6 sm:p-8 md:p-12 shadow-sm border border-gray-200 min-h-[300px] lg:min-h-[400px]">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={activeTab}
@@ -165,12 +164,12 @@ export default function SafetyAudit({ onBack, onStart }: SafetyAuditProps) {
                     exit={{ opacity: 0, y: -10 }}
                     transition={{ duration: 0.2 }}
                   >
-                    <h2 className="text-2xl md:text-3xl font-black text-navy mb-8">
+                    <h2 className="text-xl md:text-3xl font-black text-navy mb-6 sm:mb-8">
                       {content[activeTab].title}
                     </h2>
                     <div className="space-y-6">
                       {content[activeTab].paragraphs.map((p, i) => (
-                        <p key={i} className="text-gray-600 text-lg leading-relaxed">
+                        <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">
                           {p}
                         </p>
                       ))}
@@ -184,11 +183,11 @@ export default function SafetyAudit({ onBack, onStart }: SafetyAuditProps) {
       </div>
 
       {/* Trust Banner */}
-      <div className="bg-navy py-16">
+      <div className="bg-navy py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <ShieldCheck className="w-16 h-16 text-amber mx-auto mb-6" />
-          <h2 className="text-3xl font-bold text-white mb-4">Protect Your Operating Authority</h2>
-          <p className="text-gray-400 max-w-2xl mx-auto text-lg mb-10">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">Protect Your Operating Authority</h2>
+          <p className="text-gray-400 max-w-2xl mx-auto text-base sm:text-lg mb-8 sm:mb-10">
             Our compliance experts have helped thousands of carriers successfully navigate DOT safety audits and maintain their Satisfactory ratings.
           </p>
           <button 

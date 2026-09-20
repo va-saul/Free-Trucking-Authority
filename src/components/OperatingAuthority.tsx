@@ -27,7 +27,7 @@ export const OperatingAuthority: React.FC<OperatingAuthorityProps> = ({
   return (
     <div className="min-h-screen bg-white">
       {/* Header/Nav */}
-      <div className="max-w-7xl mx-auto px-4 py-6">
+      <div className="max-w-7xl mx-auto px-4 py-4 sm:py-6">
         <button
           onClick={onBack}
           className="flex items-center text-slate-600 hover:text-slate-900 transition-colors mb-8 group"
@@ -44,20 +44,21 @@ export const OperatingAuthority: React.FC<OperatingAuthorityProps> = ({
               animate={{ opacity: 1, y: 0 }}
               className="space-y-6"
             >
-              <h1 className="text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">
+              <h1 className="text-3xl md:text-5xl font-bold text-slate-900 tracking-tight">
                 DOT Operating Authority
               </h1>
-              <p className="text-xl text-slate-600">
-                Add operating authority (MC/FF) to your existing DOT Number.
+              <p className="text-lg sm:text-xl text-slate-600">
+                Get a new MC number, reinstate a revoked authority, or add authority types (MC/FF/MX) to your existing USDOT number.
               </p>
 
               <form onSubmit={handleSubmit} className="mt-8 space-y-4 max-w-md">
                 <div className="relative">
                   <input
                     type="text"
+                    inputMode="numeric"
                     placeholder="Enter USDOT Number here"
                     value={dotNumber}
-                    onChange={(e) => setDotNumber(e.target.value)}
+                    onChange={(e) => setDotNumber(e.target.value.replace(/\D/g, "").slice(0, 8))}
                     className="w-full px-6 py-4 bg-white border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all text-lg shadow-sm"
                   />
                 </div>
@@ -126,6 +127,16 @@ export const OperatingAuthority: React.FC<OperatingAuthorityProps> = ({
                   </li>
                 ))}
               </ul>
+              <div className="mt-8 pt-6 border-t border-slate-100 space-y-3 text-sm text-slate-600">
+                <p className="font-bold text-slate-900">What you'll need:</p>
+                <ul className="space-y-1.5 list-disc pl-5">
+                  <li>Active USDOT number (or we register one with it)</li>
+                  <li>Authority type(s) – $300 FMCSA fee each</li>
+                  <li>Insurance: $750k+ liability (BMC-91) or $75k broker bond (BMC-84)</li>
+                  <li>BOC-3 process agent designation</li>
+                </ul>
+                <p className="text-xs text-slate-500 pt-2">Authority activates ~21 days after filing, once insurance and BOC-3 are on file.</p>
+              </div>
             </motion.div>
           </div>
         </div>
@@ -135,7 +146,7 @@ export const OperatingAuthority: React.FC<OperatingAuthorityProps> = ({
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4 }}
-          className="mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-t border-slate-100 pt-16"
+          className="mt-12 sm:mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center border-t border-slate-100 pt-10 sm:pt-16"
         >
           <div className="lg:col-span-7 space-y-8">
             <h2 className="text-3xl font-bold text-slate-900">
@@ -163,7 +174,7 @@ export const OperatingAuthority: React.FC<OperatingAuthorityProps> = ({
             </p>
           </div>
 
-          <div className="lg:col-span-5 flex justify-center">
+          <div className="lg:col-span-5 hidden lg:flex justify-center">
             <div className="relative w-full max-w-sm aspect-square">
               {/* Road/Tunnel Graphic matching the image more closely */}
               <div className="w-full h-full flex items-center justify-center">

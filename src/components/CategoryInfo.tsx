@@ -34,12 +34,16 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "Operating without a USDOT # poses serious risks. Carriers may face being put Out of Service and subject to significant fines.",
       requirements: [
-        "Legal Business Name & Location",
-        "Personal FMCSA Contact Details",
-        "Operation Classification Details",
-        "Cargo or Passenger Specifications",
-        "Valid USPS-Verified Address"
+        "Legal business name, DBA and entity type (LLC, Corp, Sole Prop)",
+        "EIN (or SSN for sole proprietors)",
+        "Physical business address (no PO Box) and mailing address",
+        "Operation type: interstate / intrastate, for-hire / private",
+        "Cargo types, hazmat and passenger details",
+        "Vehicle counts by type (owned vs leased) and driver counts",
+        "Name & title of the company official who certifies the filing"
       ],
+      timing: "Same day",
+      fee: "Free from FMCSA · service fee applies",
       whoNeeds: [
         "Vehicles weighing over 10,001 lbs",
         "Operating commercial vehicles interstate",
@@ -61,11 +65,14 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "If caught driving across state lines without UCR, authorities can detain your vehicle, and you may face fines ranging from $50 to $2000 per day.",
       requirements: [
-        "USDOT Number",
-        "Legal Business Name",
-        "Fleet Size (Number of commercial vehicles)",
-        "Classification (Carrier, Broker, etc.)"
+        "USDOT number (and MC number if you have one)",
+        "Legal business name and base state",
+        "Number of commercial vehicles operated interstate (power units, not trailers)",
+        "Registrant type: motor carrier, broker, freight forwarder or leasing company",
+        "Whether any prior-year UCR fees are unpaid"
       ],
+      timing: "Same day",
+      fee: "$46 – $44,836 government fee by fleet size · service fee applies",
       whoNeeds: [
         "Motor carriers of property (for-hire and private)",
         "For-hire passenger motor carriers (10+ passengers)",
@@ -86,12 +93,16 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "If you don’t finish your Biennial Update, your USDOT Number may be deleted. Fines can reach up to $1,000 per day, maxing at $10,000.",
       requirements: [
-        "Current USDOT Number",
-        "Updated Vehicle Miles Traveled (VMT)",
-        "Current Number of Drivers",
-        "Current Number of Vehicles",
-        "Updated Business Contact Info"
+        "USDOT number and the EIN/SSN on file (FMCSA uses it to verify you)",
+        "Reason for filing: biennial, address, name, fleet change, reactivate or deactivate",
+        "Current physical & mailing address, phone and email",
+        "Vehicle counts by type (trucks, tractors, trailers, buses)",
+        "Driver counts (total, CDL, beyond 100 air-miles)",
+        "Total miles driven last calendar year",
+        "Company official name & title"
       ],
+      timing: "1 business day",
+      fee: "Free from FMCSA · service fee applies",
       whoNeeds: [
         "Every 2 years (Biennial Update)",
         "When changing business address",
@@ -112,11 +123,14 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "BOC-3 must be sent within 90 days of authority publication. Failure results in dismissal of your Operating Authority application and loss of fees.",
       requirements: [
-        "Full Legal Name & Address",
-        "Authorized Signatory Information",
-        "SOP Agent details for each state",
-        "Active USDOT/MC Number application"
+        "USDOT number and MC/FF docket number (or pending application date)",
+        "Legal name and principal address exactly as on your FMCSA record",
+        "Entity type: motor carrier, broker or freight forwarder",
+        "Name & title of the authorized signer",
+        "Reason: new authority, reinstatement or agent change"
       ],
+      timing: "Same day once MC is issued",
+      fee: "No FMCSA fee · one-time blanket agent fee",
       whoNeeds: [
         "New Motor Carriers",
         "Brokers",
@@ -136,11 +150,15 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "Employers who don’t comply are subject to criminal penalties and/or civil fines up to $2,500 for each offense.",
       requirements: [
-        "Employer/Driver Registration",
-        "CDL/CLP Information",
-        "Electronic Consent for Queries",
-        "Violation Reporting Protocols"
+        "USDOT number and legal business name",
+        "Login.gov account (FMCSA requires the account holder to verify identity)",
+        "Number of CDL drivers (include yourself if you drive)",
+        "Name of your C/TPA – or we enroll you in a consortium",
+        "Drivers: CDL state of issuance & number",
+        "Which queries you need: pre-employment (full) or annual (limited)"
       ],
+      timing: "1–2 business days",
+      fee: "Query plan from $1.25/query · service fee applies",
       whoNeeds: [
         "Interstate and Intrastate motor carriers",
         "Passenger carriers & School bus drivers",
@@ -161,11 +179,15 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "Operating without a valid CA Number or MCP can lead to impoundment of vehicles and heavy state-level fines.",
       requirements: [
-        "California Business Address",
-        "USDOT Number (Interstate or Intrastate)",
-        "Vehicle Fleet List",
-        "Insurance Filings"
+        "Active USDOT number (CHP will not issue a CA# without one)",
+        "Federal EIN and legal business name",
+        "California terminal/business address (if any)",
+        "For-hire or private, hazmat, household goods",
+        "Vehicle list: VIN, plate number & state for every vehicle (for the MCP)",
+        "Proof of liability insurance and workers' comp (or exemption)"
       ],
+      timing: "1–3 business days (CA#) · 2–4 weeks (MCP)",
+      fee: "DMV MCP fee by fleet size · service fee applies",
       whoNeeds: [
         "Intrastate CA Carriers",
         "Interstate carriers picking up/dropping in CA",
@@ -184,12 +206,15 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
       ],
       consequences: "Failing a safety audit can result in the revocation of your USDOT registration and operating authority.",
       requirements: [
-        "Driver Qualification Files",
-        "Vehicle Maintenance Records",
-        "Hours of Service (ELD) Logs",
-        "Drug & Alcohol Program Records",
-        "Accident Register"
+        "USDOT number and the type of audit (new entrant, compliance review, CAP, upgrade)",
+        "Audit notice / scheduled date if you received one",
+        "Fleet & driver counts, hazmat / passenger status",
+        "Driver qualification files, HOS/ELD records, drug & alcohol program records",
+        "Vehicle maintenance, inspection and DVIR records",
+        "Accident register and insurance (MCS-90)"
       ],
+      timing: "Free assessment within 1 business day",
+      fee: "Free consultation · representation quoted",
       whoNeeds: [
         "New Entrant Carriers",
         "Carriers with high CSA scores",
@@ -203,7 +228,7 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
   const current = content[category];
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-12">
+    <div className="max-w-5xl mx-auto px-4 py-6 sm:py-12">
       <button 
         onClick={onBack}
         className="flex items-center text-navy/60 hover:text-navy mb-8 font-bold transition-colors"
@@ -211,17 +236,17 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
         <ArrowLeft className="w-4 h-4 mr-2" /> Back
       </button>
 
-      <div className="space-y-12">
+      <div className="space-y-8 sm:space-y-12">
         {/* Header Section */}
-        <div className="bg-navy rounded-3xl p-8 md:p-12 text-white relative overflow-hidden">
+        <div className="bg-navy rounded-3xl p-6 sm:p-8 md:p-12 text-white relative overflow-hidden">
           <div className="relative z-10 max-w-2xl">
-            <h1 className="text-3xl md:text-5xl font-black mb-6">{current.title}</h1>
-            <p className="text-xl text-gray-300 mb-8 leading-relaxed">
+            <h1 className="text-2xl sm:text-3xl md:text-5xl font-black mb-4 sm:mb-6">{current.title}</h1>
+            <p className="text-base sm:text-xl text-gray-300 mb-6 sm:mb-8 leading-relaxed">
               {current.subtitle}
             </p>
             <button 
               onClick={onStart}
-              className="bg-amber text-navy font-black py-4 px-10 rounded-xl hover:bg-amber/90 transition-all transform hover:scale-105 flex items-center space-x-2"
+              className="w-full sm:w-auto justify-center bg-amber text-navy font-black py-4 px-10 rounded-xl hover:bg-amber/90 transition-all transform hover:scale-105 flex items-center space-x-2"
             >
               <span>START REGISTRATION</span>
               <ArrowRight className="w-5 h-5" />
@@ -282,7 +307,7 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
             <section className="space-y-4">
               <div className="flex items-center space-x-3 text-amber">
                 <FileText className="w-6 h-6" />
-                <h2 className="text-2xl font-bold text-navy">Filing Requirements</h2>
+                <h2 className="text-2xl font-bold text-navy">What you'll need to have ready</h2>
               </div>
               <div className="bg-gray-50 p-6 rounded-2xl border border-gray-100 grid grid-cols-1 md:grid-cols-2 gap-4">
                 {current.requirements.map((req, i) => (
@@ -312,8 +337,11 @@ export default function CategoryInfo({ category, onBack, onStart }: CategoryInfo
                 <ClipboardCheck className="w-5 h-5 text-amber mr-2" />
                 Fast Processing
               </h3>
+              <p className="text-sm text-navy/70 leading-relaxed mb-1">
+                <span className="font-bold">Typical turnaround:</span> {current.timing}
+              </p>
               <p className="text-sm text-navy/70 leading-relaxed mb-4">
-                Most filings are processed within 24-48 business hours. Get your confirmation quickly and securely.
+                <span className="font-bold">Cost:</span> {current.fee}
               </p>
               <button 
                 onClick={onStart}
