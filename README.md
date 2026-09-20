@@ -44,6 +44,7 @@ reference number.
 | Safety audit help           | `#/safety-audit/apply`         | USDOT, audit type, notice date & format, current rating, fleet/hazmat/passenger, records-ready checklist, ELD provider, recent accidents/OOS, concerns       |
 | Quick requests / contact    | `#/request/<type>`             | Compliance check, USDOT PIN, authority letter, UCR receipt, question – with preferred contact method                                                          |
 | Application status          | `#/status`                     | Reference number + e-mail → status timeline + specialist notes                                                                                                |
+| **Team dashboard**          | `#/admin`                      | Sign in with `ADMIN_TOKEN`; search/filter submissions, view every answer, change status, message the customer, internal notes, CSV export                    |
 
 Pricing (service fees and the UCR / FMCSA government fee table) lives in one place: `src/config/site.ts`.
 
@@ -85,9 +86,12 @@ Gemini (if key). If all fail the customer can always continue and type details m
 | POST   | `/api/submissions`            | –              | Store a form; e-mails team + customer confirmation |
 | GET    | `/api/submissions/:ref?email=`| –              | Customer status check                              |
 | GET    | `/api/admin/submissions`      | Bearer token   | List every submission (JSON)                       |
+| GET    | `/api/admin/submissions.csv`  | Bearer token   | Spreadsheet export                                 |
 | PATCH  | `/api/admin/submissions/:ref` | Bearer token   | `{status, publicNotes, internalNotes}`             |
 
 Statuses: `received → in_review → (awaiting_customer) → filed → completed`, or `cancelled`.
+Your team manages these from the dashboard at `#/admin` (no curl needed). "Message to customer" is shown on the
+customer's status page; internal notes never leave the server's admin endpoints.
 
 Submissions are stored in `DATA_DIR/submissions.json` (no database to provision). Swap `server/store.ts` for
 Postgres/MySQL later if volume requires it – nothing else changes.

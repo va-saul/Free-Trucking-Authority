@@ -12,7 +12,7 @@ const routes = [
   "/", "/info/dot-number", "/info/ucr", "/info/mcs-150", "/info/boc-3", "/info/clearinghouse", "/info/ca-number", "/info/safety-audit",
   "/usdot/apply", "/ucr/apply", "/mcs-150/apply", "/boc-3/apply", "/operating-authority", "/operating-authority/apply",
   "/ca-number/apply", "/clearinghouse/apply", "/safety-audit", "/safety-audit/apply", "/request", "/request/usdot-pin",
-  "/status", "/privacy", "/terms", "/nope",
+  "/status", "/admin", "/privacy", "/terms", "/nope",
 ];
 
 const go = async (path: string) => {
@@ -122,5 +122,45 @@ describe("bottom navigation", () => {
     fireEvent.click(await screen.findByText("BOC-3 Process Agent"));
     await waitFor(() => expect(window.location.hash).toBe("#/info/boc-3"));
     expect(await screen.findByRole("heading", { level: 1, name: /BOC-3 Processing Agent/ })).toBeTruthy();
+  });
+});
+
+describe("admin dashboard", () => {
+  it("signs in, lists submissions and saves a status change", async () => {
+    const rec = {
+      reference: "UCR-TEST-1", service: "ucr", serviceLabel: "UCR Registration", status: "received",
+      createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(),
+      contact: { firstName: "Jane", lastName: "Doe", email: "jane@example.com", phone: "(555) 123-4567" },
+      summary: { Bracket: "3-5" }, data: {},
+    };
+    const fetchMock = vi.fn(async (url: string, init?: RequestInit) => {
+      const auth = (init?.headers as any)?.Authorization;
+      if (auth !== "Bearer secret") return { ok: false, status: 401, json: async () => ({ error: "Unauthorized" }) } as Response;
+      if (String(url) === "/api/admin/submissions") return { ok: true, status: 200, json: async () => [rec] } as Response;
+      if (String(url).startsWith("/api/admin/submissions/") && init?.method === "PATCH") {
+        const body = JSON.parse(String(init.body));
+        return { ok: true, status: 200, json: async () => ({ ...rec, ...body }) } as Response;
+      }
+      throw new Error(`unexpected ${url}`);
+    });
+    vi.stubGlobal("fetch", fetchMock);
+    sessionStorage.clear();
+
+    render(<App />);
+    await go("/admin");
+    await screen.findByText(/Team sign-in/);
+    fireEvent.change(screen.getByLabelText(/Admin token/), { target: { value: "secret" } });
+    fireEvent.click(screen.getByRole("button", { name: /Sign in/ }));
+
+    fireEvent.click(await screen.findByText("UCR-TEST-1"));
+    const statusSelect = (await screen.findAllByLabelText(/^Status/)).find((el) => el.tagName === "SELECT" && el.closest(".lg\\:grid-cols-2"))!;
+    fireEvent.change(statusSelect, { target: { value: "filed" } });
+    fireEvent.change(screen.getByLabelText(/Message to customer/), { target: { value: "Filed today." } });
+    fireEvent.click(screen.getByRole("button", { name: /Save/ }));
+    await screen.findByText("Saved");
+    const patch = fetchMock.mock.calls.find((c) => (c[1] as RequestInit)?.method === "PATCH")!;
+    expect(JSON.parse(String((patch[1] as RequestInit).body))).toMatchObject({ status: "filed", publicNotes: "Filed today." });
+    expect(sessionStorage.getItem("fta.adminToken")).toBe("secret");
+    vi.unstubAllGlobals();
   });
 });

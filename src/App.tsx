@@ -21,6 +21,7 @@ const QuickRequestForm = lazy(() => import("./components/forms/QuickRequestForm"
 const StatusCheck = lazy(() => import("./components/StatusCheck"));
 const PrivacyPolicy = lazy(() => import("./components/PrivacyPolicy"));
 const TermsAndConditions = lazy(() => import("./components/TermsAndConditions"));
+const AdminDashboard = lazy(() => import("./components/AdminDashboard"));
 
 const CATEGORIES: InfoCategory[] = ["dot-number", "ucr", "mcs-150", "boc-3", "clearinghouse", "ca-number", "safety-audit"];
 
@@ -48,6 +49,7 @@ const PAGE_TITLES: Record<string, string> = {
   "safety-audit": "DOT Safety Audit Help",
   request: "Quick Request",
   status: "Check Application Status",
+  admin: "Team Dashboard",
   privacy: "Privacy Policy",
   terms: "Terms & Conditions",
 };
@@ -341,6 +343,8 @@ export default function App() {
         return <QuickRequestForm onExit={back} initialType={second || ""} />;
       case "status":
         return <StatusCheck onBack={back} />;
+      case "admin":
+        return <AdminDashboard />;
       case "privacy":
         return <PrivacyPolicy onBack={back} />;
       case "terms":

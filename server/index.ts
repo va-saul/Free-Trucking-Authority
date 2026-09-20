@@ -4,6 +4,7 @@
  *  POST /api/submissions            – store a form submission (+ email notification)
  *  GET  /api/submissions/:ref       – customer status lookup (ref + email)
  *  GET  /api/admin/submissions      – list all submissions (Bearer ADMIN_TOKEN)
+ *  GET  /api/admin/submissions.csv  – CSV export (Bearer ADMIN_TOKEN)
  *  PATCH/api/admin/submissions/:ref – update status (Bearer ADMIN_TOKEN)
  *  GET  /api/carrier?type=dot&q=123 – FMCSA carrier lookup (server-side, no key exposure)
  *  GET  /api/health
@@ -123,6 +124,21 @@ function requireAdmin(req: Request, res: Response, next: NextFunction) {
 
 app.get("/api/admin/submissions", requireAdmin, async (_req, res) => {
   res.json(await listSubmissions());
+});
+
+app.get("/api/admin/submissions.csv", requireAdmin, async (_req, res) => {
+  const rows = await listSubmissions();
+  const esc = (v: unknown) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const header = ["reference", "service", "status", "createdAt", "updatedAt", "firstName", "lastName", "email", "phone", "summary", "publicNotes", "internalNotes"];
+  const lines = rows.map((r) => [
+    r.reference, r.serviceLabel, r.status, r.createdAt, r.updatedAt,
+    r.contact.firstName, r.contact.lastName, r.contact.email, r.contact.phone,
+    Object.entries(r.summary || {}).map(([k, v]) => `${k}: ${v}`).join(" | "),
+    r.publicNotes || "", r.internalNotes || "",
+  ].map(esc).join(","));
+  res.setHeader("Content-Type", "text/csv; charset=utf-8");
+  res.setHeader("Content-Disposition", `attachment; filename="submissions-${new Date().toISOString().slice(0, 10)}.csv"`);
+  res.send([header.join(","), ...lines].join("\r\n"));
 });
 
 app.patch("/api/admin/submissions/:ref", requireAdmin, async (req, res) => {
