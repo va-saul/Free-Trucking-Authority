@@ -93,14 +93,33 @@ Statuses: `received → in_review → (awaiting_customer) → filed → complete
 Your team manages these from the dashboard at `#/admin` (no curl needed). "Message to customer" is shown on the
 customer's status page; internal notes never leave the server's admin endpoints.
 
-Submissions are stored in `DATA_DIR/submissions.json` (no database to provision). Swap `server/store.ts` for
-Postgres/MySQL later if volume requires it – nothing else changes.
+Submissions are stored in Upstash Redis when its REST credentials are present (Vercel), otherwise in
+`DATA_DIR/submissions.json` (VPS/Docker – no database to provision). Both backends live in `server/store.ts`;
+swap in Postgres/MySQL later if volume requires it – nothing else changes.
 
 ---
 
 ## Deploying to `authority.qptrucking.com`
 
-### Option A – single Node process (recommended)
+### Option A – Vercel (the project is already connected)
+
+`vercel.json` is included: the Vite build is served from the CDN and every `/api/*` request runs the same
+Express app as a serverless function (`api/index.ts`). Serverless functions have no persistent disk, so a
+database is required for submissions:
+
+1. **Storage** → **Create Database** → **Upstash Redis** (free tier). Connect it to this project – Vercel
+   injects `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` (older `KV_REST_API_*` names also work).
+   Without it the API responds 500 on submit instead of silently losing data.
+2. **Settings → Environment Variables**: `ADMIN_TOKEN`, `NOTIFY_EMAIL`, `SMTP_*`, `VITE_PHONE`, `VITE_EMAIL`,
+   `VITE_SITE_URL=https://authority.qptrucking.com` (VITE_* vars are baked in at build time – redeploy after changing).
+3. **Settings → Domains** → add `authority.qptrucking.com` and create the CNAME Vercel shows at your DNS provider.
+4. Check `https://authority.qptrucking.com/api/health` – `store` should read `upstash-redis` and `email` `true`.
+
+> **"Deployment Blocked – commit email could not be matched to a GitHub account"** – on the Hobby plan every
+> commit author must be a GitHub user with access to the repo. Commits are authored as `va-saul`; if you commit
+> from another machine, run `git config user.email <your GitHub e-mail>` first.
+
+### Option B – single Node process (VPS / Docker / Render / Railway)
 
 Works on any VPS, Render, Railway, Fly.io, DigitalOcean App Platform, etc.
 
@@ -119,7 +138,7 @@ docker run -p 80:3001 --env-file .env -v fta-data:/app/data fta
 DNS: add an `A`/`CNAME` record for `authority` → your host. The Express server sets no host restrictions, so
 any subdomain works.
 
-### Option B – static frontend on the existing qptrucking.com host (cPanel/Bluehost) + API elsewhere
+### Option C – static frontend on the existing qptrucking.com host (cPanel/Bluehost) + API elsewhere
 
 1. `npm run build`, upload the contents of `dist/` to the subdomain's document root.
 2. Upload `deploy/.htaccess` alongside it – it forwards `/api/*` to wherever the Node API runs
@@ -133,6 +152,7 @@ rules and the browser back button behaves.
 
 - [ ] Real phone number / e-mail in `.env` (`VITE_PHONE`, `VITE_EMAIL`, `NOTIFY_EMAIL`)
 - [ ] SMTP credentials tested (`GET /api/health` shows `"email": true`)
+- [ ] On Vercel: Upstash Redis connected (`/api/health` shows `"store": "upstash-redis"`)
 - [ ] `ADMIN_TOKEN` set to a long random value
 - [ ] Review service fees in `src/config/site.ts`
 - [ ] Optional: request a free FMCSA QCMobile web key for reliable carrier lookups
@@ -143,7 +163,9 @@ rules and the browser back button behaves.
 ## Project layout
 
 ```
-server/            Express API (index, store, mailer, validate, carrierLookup)
+server/            Express API (app, index=Node entry, store, mailer, validate, carrierLookup)
+api/index.ts       Vercel serverless entry (re-exports the Express app)
+vercel.json        Vercel build/rewrites/headers
 src/
   config/site.ts   Branding, contact info, pricing – edit here
   lib/router.ts    Hash router + section scrolling
