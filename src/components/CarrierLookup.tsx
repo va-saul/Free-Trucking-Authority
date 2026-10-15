@@ -36,7 +36,8 @@ export default function CarrierLookup() {
   const [error, setError] = useState("");
   const [result, setResult] = useState<CarrierData | null>(null);
 
-  const configured = Boolean(process.env.GEMINI_API_KEY);
+  // Lookup now runs server-side via /api/carrier (FMCSA), so it is always available.
+  const configured = true;
 
   const handleLookup = async (e: FormEvent) => {
     e.preventDefault();
