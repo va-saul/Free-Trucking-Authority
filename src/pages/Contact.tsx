@@ -1,15 +1,21 @@
 import { Clock, Mail, MapPin, PhoneCall } from "lucide-react";
 import { BRAND, US_STATES, type View } from "../brand";
+import { CONTACT_SEO_DATA } from "../data/pageSeo";
 import InquiryForm from "../components/InquiryForm";
+import KeywordClusterSection from "../components/KeywordClusterSection";
+import LinkedProse from "../components/LinkedProse";
+import RichFaqSection from "../components/RichFaqSection";
 
 /**
  * Contact page (Handbook Steps 19 + 23).
- *
- * Contact details: 833-ROAD-HOG / 833-762-3464 and info@QPTrucking.com,
- * Eastern-time staffed hours. All tap-to-call and email links are real
- * hrefs (Step 28: "test every button, tap-to-call link and email link").
  */
-export default function Contact({ onNavigate }: { onNavigate: (view: View) => void }) {
+export default function Contact({
+  onNavigate,
+}: {
+  onNavigate: (view: View) => void;
+}) {
+  const currentPath = "/contact";
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div className="max-w-3xl mb-12">
@@ -20,9 +26,11 @@ export default function Contact({ onNavigate }: { onNavigate: (view: View) => vo
           Talk to a real person
         </h1>
         <p className="text-lg text-gray-600 leading-relaxed">
-          Questions about authority, Circle eligibility, or where your paperwork
-          stands? Call, email, or send the inquiry form — a{" "}
-          {BRAND.parent} representative will get back to you during staffed hours.
+          <LinkedProse
+            text={`Questions about trucking authority, Circle Network eligibility, BOC-3, IFTA, or where your paperwork stands? Call, email, or send the inquiry form — a ${BRAND.parent} representative will get back to you during staffed hours.`}
+            currentPath={currentPath}
+            maxLinks={4}
+          />
         </p>
       </div>
 
@@ -31,17 +39,19 @@ export default function Contact({ onNavigate }: { onNavigate: (view: View) => vo
         <div className="lg:col-span-2 space-y-4">
           <a
             href={`tel:${BRAND.phoneTel}`}
-            className="flex items-start space-x-4 bg-navy text-white p-6 rounded-3xl hover:bg-navy/90 transition-all block"
+            className="flex items-start space-x-4 bg-navy text-white p-6 rounded-3xl hover:bg-navy/90 transition-all"
           >
             <PhoneCall className="w-6 h-6 text-amber flex-shrink-0 mt-1" />
             <div>
               <p className="font-bold text-lg">{BRAND.phoneDisplay}</p>
-              <p className="text-sm text-gray-300">({BRAND.phoneAltDisplay}) — tap to call</p>
+              <p className="text-sm text-gray-300">
+                ({BRAND.phoneAltDisplay}) — tap to call
+              </p>
             </div>
           </a>
           <a
             href={`mailto:${BRAND.email}`}
-            className="flex items-start space-x-4 bg-gray-50 border border-gray-100 p-6 rounded-3xl hover:border-amber transition-all block"
+            className="flex items-start space-x-4 bg-gray-50 border border-gray-100 p-6 rounded-3xl hover:border-amber transition-all"
           >
             <Mail className="w-6 h-6 text-amber flex-shrink-0 mt-1" />
             <div>
@@ -59,7 +69,9 @@ export default function Contact({ onNavigate }: { onNavigate: (view: View) => vo
           <div className="flex items-start space-x-4 bg-gray-50 border border-gray-100 p-6 rounded-3xl">
             <MapPin className="w-6 h-6 text-amber flex-shrink-0 mt-1" />
             <div>
-              <p className="font-bold text-lg text-navy">Serving authority owners nationwide</p>
+              <p className="font-bold text-lg text-navy">
+                Serving authority owners nationwide
+              </p>
               <p className="text-sm text-gray-500">
                 We work with carriers across all {US_STATES.length - 1} states and
                 the District of Columbia.
@@ -81,6 +93,24 @@ export default function Contact({ onNavigate }: { onNavigate: (view: View) => vo
             onOpenPrivacy={() => onNavigate("privacy")}
           />
         </div>
+      </div>
+
+      {/* Clickable Keywords & Guides */}
+      <KeywordClusterSection
+        heading="Helpful Guides While You Wait for Your Call"
+        shortKeywords={CONTACT_SEO_DATA.shortKeywords}
+        longKeywords={CONTACT_SEO_DATA.longKeywords}
+        externalArticles={CONTACT_SEO_DATA.externalArticles}
+        currentPath={currentPath}
+      />
+
+      {/* Strong Rich FAQs */}
+      <div className="mt-8">
+        <RichFaqSection
+          heading="Consultation & Support FAQs"
+          faqs={CONTACT_SEO_DATA.faqs}
+          currentPath={currentPath}
+        />
       </div>
     </div>
   );

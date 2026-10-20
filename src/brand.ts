@@ -15,12 +15,13 @@
  *  - No refund terms are published (unresolved in the handbook).
  */
 
-/** Site pages (Handbook Step 25). */
+/** Site pages (Handbook Step 25 + Web Articles knowledge hub). */
 export type View =
   | "home"
   | "setup"
   | "circle"
   | "university"
+  | "articles"
   | "already-applied"
   | "contact"
   | "privacy"
@@ -30,12 +31,16 @@ export const BRAND = {
   name: "Trucking Authority University",
   parent: "QP Trucking Solutions",
   domain: "FreeAuthority.com",
+  siteUrl: "https://freeauthority.com",
   tagline: "Free education for the paperwork side of trucking",
   phoneDisplay: "833-ROAD-HOG",
   phoneAltDisplay: "833-762-3464",
   phoneTel: "+18337623464",
   email: "info@QPTrucking.com",
   hours: "Monday–Friday, 9 AM–5 PM ET",
+  instructorName: "Brandon Bennett",
+  instructorImage: "/brandon-bennett.avif",
+  logoImage: "/logo.png",
 };
 
 /** Appendix B — QP processing fees only. Government fees are separate. */
@@ -51,6 +56,8 @@ export interface Service {
   circle: "free" | "confirm";
   frequency: "One-time" | "Annual" | "Every 2 years" | "Renewable";
   group: "Business Setup" | "Authority & Filings" | "Tax & Registration" | "Compliance";
+  articleSlug: string;
+  lessonSlug: string;
 }
 
 export const SERVICES: Service[] = [
@@ -64,6 +71,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Business Setup",
+    articleSlug: "trucking-llc-and-ein-setup-guide",
+    lessonSlug: "your-paperwork-readiness-checklist",
   },
   {
     id: "ein-assistance",
@@ -75,6 +84,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Business Setup",
+    articleSlug: "trucking-llc-and-ein-setup-guide",
+    lessonSlug: "your-paperwork-readiness-checklist",
   },
   {
     id: "new-authority",
@@ -86,6 +97,8 @@ export const SERVICES: Service[] = [
     circle: "confirm",
     frequency: "One-time",
     group: "Authority & Filings",
+    articleSlug: "how-to-get-trucking-authority",
+    lessonSlug: "usdot-vs-operating-authority",
   },
   {
     id: "boc-3",
@@ -97,6 +110,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Authority & Filings",
+    articleSlug: "boc-3-process-agent-filing-guide",
+    lessonSlug: "boc-3-explained",
   },
   {
     id: "scac",
@@ -108,6 +123,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Authority & Filings",
+    articleSlug: "scac-code-and-broker-packet-guide",
+    lessonSlug: "getting-set-up-to-get-paid",
   },
   {
     id: "form-2290",
@@ -119,6 +136,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "Annual",
     group: "Tax & Registration",
+    articleSlug: "ucr-mcs-150-form-2290-compliance-guide",
+    lessonSlug: "build-your-compliance-calendar",
   },
   {
     id: "irp-setup",
@@ -130,6 +149,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Tax & Registration",
+    articleSlug: "ifta-and-irp-plates-guide",
+    lessonSlug: "what-it-really-costs-to-start",
   },
   {
     id: "ifta-setup",
@@ -141,6 +162,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Tax & Registration",
+    articleSlug: "ifta-and-irp-plates-guide",
+    lessonSlug: "build-your-compliance-calendar",
   },
   {
     id: "ifta-renewal",
@@ -152,6 +175,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "Renewable",
     group: "Tax & Registration",
+    articleSlug: "ifta-and-irp-plates-guide",
+    lessonSlug: "build-your-compliance-calendar",
   },
   {
     id: "dot-compliance-pdf",
@@ -163,6 +188,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Compliance",
+    articleSlug: "new-entrant-dot-safety-audit-checklist",
+    lessonSlug: "build-your-compliance-calendar",
   },
   {
     id: "dot-compliance-binder",
@@ -174,6 +201,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "One-time",
     group: "Compliance",
+    articleSlug: "new-entrant-dot-safety-audit-checklist",
+    lessonSlug: "your-paperwork-readiness-checklist",
   },
   {
     id: "drug-alcohol-consortium",
@@ -185,6 +214,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "Annual",
     group: "Compliance",
+    articleSlug: "new-entrant-dot-safety-audit-checklist",
+    lessonSlug: "build-your-compliance-calendar",
   },
   {
     id: "mcs-150",
@@ -196,6 +227,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "Every 2 years",
     group: "Compliance",
+    articleSlug: "ucr-mcs-150-form-2290-compliance-guide",
+    lessonSlug: "build-your-compliance-calendar",
   },
   {
     id: "ucr",
@@ -207,6 +240,8 @@ export const SERVICES: Service[] = [
     circle: "free",
     frequency: "Annual",
     group: "Compliance",
+    articleSlug: "ucr-mcs-150-form-2290-compliance-guide",
+    lessonSlug: "build-your-compliance-calendar",
   },
 ];
 
@@ -251,10 +286,16 @@ export const US_STATES = [
   "Wisconsin", "Wyoming",
 ];
 
-/** Step 29 / Step 34 — the four University categories and first lessons. */
+/** Step 29 / Step 34 — the four University categories and full clickable lessons. */
 export interface Lesson {
+  slug: string;
+  number: string;
   title: string;
   description: string;
+  image: string;
+  imageAlt: string;
+  readMinutes: number;
+  featuredKeywords: { label: string; to: string }[];
 }
 
 export interface LessonCategory {
@@ -271,19 +312,52 @@ export const LESSON_CATEGORIES: LessonCategory[] = [
     intro: "The decisions that come before any paperwork — and what they really cost.",
     lessons: [
       {
+        slug: "authority-or-lease-on",
+        number: "1.1",
         title: "Authority or lease-on? The launch decision",
         description:
           "The first fork in the road for every new owner-operator: run under your own authority or lease on to an established carrier. What each path means for your pay, your paperwork and your risk.",
+        image: "/images/lessons/authority-or-lease-on.jpg",
+        imageAlt:
+          "Owner-operator truck driver standing beside a modern semi-truck at sunrise with dispatch tablet and paperwork folder",
+        readMinutes: 7,
+        featuredKeywords: [
+          { label: "Own Trucking Authority", to: "/articles/how-to-get-trucking-authority" },
+          { label: "Startup Costs Breakdown", to: "/articles/trucking-company-startup-costs-breakdown" },
+          { label: "Trucking LLC & EIN", to: "/articles/trucking-llc-and-ein-setup-guide" },
+        ],
       },
       {
+        slug: "what-it-really-costs-to-start",
+        number: "1.2",
         title: "What it really costs to start",
         description:
           "A straight look at startup costs — entity, authority, insurance, plates and the deposits nobody warns you about — so you can budget before you commit.",
+        image: "/images/lessons/startup-costs.jpg",
+        imageAlt:
+          "Trucking company startup budget planner with financial laptop, commercial truck keys, and compliance folders on a desk",
+        readMinutes: 8,
+        featuredKeywords: [
+          { label: "Startup Costs", to: "/articles/trucking-company-startup-costs-breakdown" },
+          { label: "IRP Apportioned Plates", to: "/articles/ifta-and-irp-plates-guide" },
+          { label: "Truck Insurance Cost", to: "/articles/commercial-truck-insurance-requirements" },
+        ],
       },
       {
+        slug: "usdot-vs-operating-authority",
+        number: "1.3",
         title: "USDOT vs. operating authority",
         description:
           "Two numbers, two different jobs. What a USDOT number does, what an MC number adds, and which one(s) your operation actually needs.",
+        image: "/images/lessons/usdot-vs-mc.jpg",
+        imageAlt:
+          "Commercial semi-truck cab door displaying USDOT number, MC authority number, GVW weight rating, and IFTA fuel decal",
+        readMinutes: 6,
+        featuredKeywords: [
+          { label: "USDOT vs MC Number", to: "/articles/usdot-vs-mc-number-guide" },
+          { label: "Interstate Authority", to: "/articles/how-to-get-trucking-authority" },
+          { label: "Pending Authority Help", to: "/articles/activate-pending-trucking-authority-guide" },
+        ],
       },
     ],
   },
@@ -293,19 +367,52 @@ export const LESSON_CATEGORIES: LessonCategory[] = [
     intro: "Getting your documents and coverage in order so nothing stalls your application.",
     lessons: [
       {
+        slug: "getting-insurance-ready",
+        number: "2.1",
         title: "Getting insurance-ready",
         description:
           "Why insurers ask what they ask, what makes a new carrier look risky, and how to walk into a quote prepared instead of panicked.",
+        image: "/images/lessons/insurance-ready.jpg",
+        imageAlt:
+          "Owner-operator meeting with a commercial truck insurance specialist to review primary auto liability and cargo filings",
+        readMinutes: 7,
+        featuredKeywords: [
+          { label: "Commercial Truck Insurance", to: "/articles/commercial-truck-insurance-requirements" },
+          { label: "BMC-91 Filing", to: "/articles/activate-pending-trucking-authority-guide" },
+          { label: "Circle Preferred Insurance", to: "/circle-network" },
+        ],
       },
       {
+        slug: "your-paperwork-readiness-checklist",
+        number: "2.2",
         title: "Your paperwork readiness checklist",
         description:
           "The documents to have in hand before you touch an application — from your EIN and entity paperwork to vehicle and driver details.",
+        image: "/images/lessons/paperwork-checklist.jpg",
+        imageAlt:
+          "Organized motor carrier compliance binder, EIN and LLC formation checklist, and vehicle registration documents on desk",
+        readMinutes: 7,
+        featuredKeywords: [
+          { label: "LLC & IRS EIN Setup", to: "/articles/trucking-llc-and-ein-setup-guide" },
+          { label: "DOT Compliance Binder", to: "/articles/new-entrant-dot-safety-audit-checklist" },
+          { label: "IFTA & IRP Accounts", to: "/articles/ifta-and-irp-plates-guide" },
+        ],
       },
       {
+        slug: "boc-3-explained",
+        number: "2.3",
         title: "BOC-3, explained",
         description:
           "What a process agent actually does, why FMCSA won't activate interstate authority without one, and how the filing works.",
+        image: "/images/lessons/boc-3-explained.jpg",
+        imageAlt:
+          "United States interstate map beside official BOC-3 process agent motor carrier filing folder on desk",
+        readMinutes: 6,
+        featuredKeywords: [
+          { label: "BOC-3 Process Agent", to: "/articles/boc-3-process-agent-filing-guide" },
+          { label: "Activate Pending MC", to: "/articles/activate-pending-trucking-authority-guide" },
+          { label: "FMCSA Registration", to: "/articles/how-to-get-trucking-authority" },
+        ],
       },
     ],
   },
@@ -315,14 +422,36 @@ export const LESSON_CATEGORIES: LessonCategory[] = [
     intro: "From authority active to money in the bank.",
     lessons: [
       {
+        slug: "getting-set-up-to-get-paid",
+        number: "3.1",
         title: "Getting set up to get paid",
         description:
           "The payment side of your first loads: invoicing, quick-pay vs. factoring, and the documents brokers will ask for before they book you.",
+        image: "/images/lessons/getting-paid.jpg",
+        imageAlt:
+          "Owner-operator inside modern semi-truck cab reviewing freight invoice settlement and broker packet documents on laptop",
+        readMinutes: 7,
+        featuredKeywords: [
+          { label: "Freight Factoring vs Quick-Pay", to: "/articles/freight-factoring-vs-quick-pay-guide" },
+          { label: "SCAC & Carrier Packet", to: "/articles/scac-code-and-broker-packet-guide" },
+          { label: "Fuel Discount Network", to: "/circle-network" },
+        ],
       },
       {
+        slug: "broker-review-protecting-your-load",
+        number: "3.2",
         title: "Broker review: protecting your load",
         description:
           "How to check a broker before you haul — authority, credit days and the red flags that suggest a load isn't worth the risk.",
+        image: "/images/lessons/broker-review.jpg",
+        imageAlt:
+          "Dispatch desk with dual monitors showing freight broker authority verification, credit days to pay, and load route map",
+        readMinutes: 7,
+        featuredKeywords: [
+          { label: "Broker Credit & Double Brokering", to: "/articles/scac-code-and-broker-packet-guide" },
+          { label: "Freight Factoring Protection", to: "/articles/freight-factoring-vs-quick-pay-guide" },
+          { label: "FMCSA Readiness Lookup", to: "/already-applied" },
+        ],
       },
     ],
   },
@@ -332,14 +461,36 @@ export const LESSON_CATEGORIES: LessonCategory[] = [
     intro: "The recurring deadlines and habits that keep an active authority healthy.",
     lessons: [
       {
+        slug: "build-your-compliance-calendar",
+        number: "4.1",
         title: "Build your compliance calendar",
         description:
           "UCR, MCS-150, IFTA, Form 2290, renewals — the deadlines that repeat every year, and a simple calendar that keeps them from sneaking up on you.",
+        image: "/images/lessons/compliance-calendar.jpg",
+        imageAlt:
+          "Annual trucking compliance calendar with quarterly review highlights next to commercial driver inspection logbook and truck keys",
+        readMinutes: 8,
+        featuredKeywords: [
+          { label: "UCR, MCS-150 & Form 2290", to: "/articles/ucr-mcs-150-form-2290-compliance-guide" },
+          { label: "Quarterly IFTA Deadlines", to: "/articles/ifta-and-irp-plates-guide" },
+          { label: "New Entrant Safety Audit", to: "/articles/new-entrant-dot-safety-audit-checklist" },
+        ],
       },
       {
+        slug: "understanding-the-circle-network-offer",
+        number: "4.2",
         title: "Understanding the Circle Network offer",
         description:
           "How QP's processing-fee waivers work, who qualifies for each tier, and what Circle Network membership means for your filing costs.",
+        image: "/images/lessons/circle-network-offer.jpg",
+        imageAlt:
+          "Commercial semi-truck refueling at a diesel travel center canopy at dusk using a commercial fleet fuel discount card",
+        readMinutes: 6,
+        featuredKeywords: [
+          { label: "Circle Network Tiers", to: "/circle-network" },
+          { label: "Processing Fee Schedule", to: "/free-authority-setup" },
+          { label: "Factoring & Cash Flow", to: "/articles/freight-factoring-vs-quick-pay-guide" },
+        ],
       },
     ],
   },
