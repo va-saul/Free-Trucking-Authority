@@ -1,6 +1,7 @@
 node_modules/
 build/
 dist/
+.prerender-ssr/
 coverage/
 .DS_Store
 *.log

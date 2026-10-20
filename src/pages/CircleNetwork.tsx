@@ -8,38 +8,36 @@ import {
   Truck,
 } from "lucide-react";
 import { BRAND, type View } from "../brand";
+import { CIRCLE_SEO_DATA } from "../data/pageSeo";
+import KeywordClusterSection from "../components/KeywordClusterSection";
+import LinkedProse from "../components/LinkedProse";
+import RichFaqSection from "../components/RichFaqSection";
 
 /**
  * Circle Network page (Handbook Step 27 + Appendix B rules).
- *
- * Published rules only:
- *  - Discounted tier = factoring OR insurance clients.
- *  - Circle = factoring PLUS a preferred insurance vendor; most listed
- *    processing fees are free.
- *  - New authority application Circle pricing is pending confirmation —
- *    visitors are told to confirm with a representative.
- *  - No refund terms, no invented savings totals.
  */
 export default function CircleNetwork({
   onNavigate,
 }: {
   onNavigate: (view: View) => void;
 }) {
+  const currentPath = "/circle-network";
+
   const steps = [
     {
       icon: Truck,
       title: "Become a QP factoring client",
-      text: "Get paid on your invoices without waiting on brokers. Factoring alone moves you to the discounted tier on the processing-fee schedule.",
+      text: "Get paid on your invoices through freight factoring without waiting on brokers. Factoring alone moves you to the discounted tier on the processing-fee schedule.",
     },
     {
       icon: ShieldCheck,
       title: "Use a preferred insurance vendor",
-      text: "Circle requires factoring plus a preferred insurance vendor. Pair the two and you qualify for Circle Network membership.",
+      text: "Circle requires factoring plus a preferred commercial truck insurance vendor. Pair the two and you qualify for Circle Network membership.",
     },
     {
       icon: CircleDollarSign,
       title: "Most processing fees waived",
-      text: "As a Circle member, most of the processing fees on the published schedule — LLC setup, BOC-3, UCR, MCS-150, IFTA and more — are free. New authority application pricing is being confirmed; ask your representative.",
+      text: "As a Circle member, most of the processing fees on the published schedule — LLC setup, BOC-3, UCR, MCS-150, Form 2290, IFTA and more — are free. New authority application pricing is being confirmed; ask your representative.",
     },
   ];
 
@@ -54,10 +52,11 @@ export default function CircleNetwork({
           The more of your back office runs through QP, the less your filings cost.
         </h1>
         <p className="text-lg text-gray-600 leading-relaxed">
-          The Circle Network is {BRAND.parent}'s program for carriers who both
-          factor with QP and insure through a preferred vendor. Qualify, and most
-          of the processing fees on our published schedule are waived. Government
-          fees always remain separate.
+          <LinkedProse
+            text={`The Circle Network is ${BRAND.parent}'s program for carriers who both use freight factoring with QP and place commercial truck insurance through a preferred vendor. Qualify, and most of the processing fees on our published schedule are waived. Government fees always remain separate.`}
+            currentPath={currentPath}
+            maxLinks={3}
+          />
         </p>
       </div>
 
@@ -65,7 +64,7 @@ export default function CircleNetwork({
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
         {steps.map((step, i) => (
           <motion.div
-            key={i}
+            key={step.title}
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: i * 0.1 }}
@@ -75,7 +74,9 @@ export default function CircleNetwork({
               <step.icon className="w-5 h-5 text-amber" />
             </div>
             <h3 className="font-bold text-navy mb-2">{step.title}</h3>
-            <p className="text-sm text-gray-600 leading-relaxed">{step.text}</p>
+            <p className="text-sm text-gray-600 leading-relaxed">
+              <LinkedProse text={step.text} currentPath={currentPath} maxLinks={3} />
+            </p>
           </motion.div>
         ))}
       </div>
@@ -97,7 +98,9 @@ export default function CircleNetwork({
             </p>
           </div>
           <div className="bg-white/10 border border-white/20 rounded-2xl p-6">
-            <p className="text-amber font-black text-2xl mb-2">Factoring or Insurance</p>
+            <p className="text-amber font-black text-2xl mb-2">
+              Factoring or Insurance
+            </p>
             <p className="text-sm text-gray-300 leading-relaxed mb-4">
               One QP service — factoring or insurance.
             </p>
@@ -148,12 +151,34 @@ export default function CircleNetwork({
             Factoring, insurance and compliance filings under one roof means your
             paperwork, your cash flow and your coverage stay in sync — and your
             representative can see the whole picture when you call{" "}
-            <a href={`tel:${BRAND.phoneTel}`} className="font-bold text-navy hover:underline">
+            <a
+              href={`tel:${BRAND.phoneTel}`}
+              className="font-bold text-navy hover:underline"
+            >
               {BRAND.phoneDisplay}
             </a>
             .
           </p>
         </div>
+      </div>
+
+      {/* Clickable Keywords & Connected Web Articles */}
+      <KeywordClusterSection
+        heading="Circle Network, Factoring & Insurance Guides"
+        subheading="Explore how factoring cash flow, preferred insurance, and compliance waivers fit together."
+        shortKeywords={CIRCLE_SEO_DATA.shortKeywords}
+        longKeywords={CIRCLE_SEO_DATA.longKeywords}
+        externalArticles={CIRCLE_SEO_DATA.externalArticles}
+        currentPath={currentPath}
+      />
+
+      {/* Strong Rich FAQs */}
+      <div className="my-10">
+        <RichFaqSection
+          heading="Circle Network Eligibility & Waiver FAQs"
+          faqs={CIRCLE_SEO_DATA.faqs}
+          currentPath={currentPath}
+        />
       </div>
 
       {/* CTA */}
@@ -170,7 +195,8 @@ export default function CircleNetwork({
             onClick={() => onNavigate("contact")}
             className="bg-navy text-white font-black py-4 px-8 rounded-xl hover:bg-navy/90 transition-all transform hover:scale-105 flex items-center justify-center space-x-2"
           >
-            Request a Consultation <ArrowRight className="w-4 h-4" />
+            <span>Request a Consultation</span>
+            <ArrowRight className="w-4 h-4" />
           </button>
           <a
             href={`tel:${BRAND.phoneTel}`}

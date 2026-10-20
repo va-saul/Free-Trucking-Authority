@@ -8,22 +8,24 @@ import {
   Truck,
 } from "lucide-react";
 import { BRAND, type View } from "../brand";
+import { ALREADY_APPLIED_SEO_DATA } from "../data/pageSeo";
 import CarrierLookup from "../components/CarrierLookup";
 import InquiryForm from "../components/InquiryForm";
+import KeywordClusterSection from "../components/KeywordClusterSection";
+import LinkedProse from "../components/LinkedProse";
+import RichFaqSection from "../components/RichFaqSection";
+import SmartLink from "../components/SmartLink";
 
 /**
  * "Already Applied" page (Handbook Steps 26 + 28).
- *
- * Routes visitors who already applied to readiness help: a free FMCSA record
- * check plus the list of what's typically still needed after the application
- * goes in. The inquiry form at the bottom pre-selects an "already applied"
- * business stage.
  */
 export default function AlreadyApplied({
   onNavigate,
 }: {
   onNavigate: (view: View) => void;
 }) {
+  const currentPath = "/already-applied";
+
   const readiness = [
     {
       icon: FileCheck2,
@@ -33,7 +35,7 @@ export default function AlreadyApplied({
     {
       icon: ShieldCheck,
       title: "Insurance filings active",
-      text: "For-hire authority requires your insurance filings to be in place before activation. Your consultant can check what FMCSA shows on your record.",
+      text: "For-hire authority requires electronic BMC-91 commercial truck insurance filings to be in place before activation. Your consultant can check what FMCSA shows on your record.",
     },
     {
       icon: CalendarCheck,
@@ -43,7 +45,7 @@ export default function AlreadyApplied({
     {
       icon: Truck,
       title: "New entrant audit ahead",
-      text: "New carriers typically face a safety audit within the first 12 months. Driver files, maintenance records and hours-of-service logs are the usual focus — the compliance lessons in the University cover how to be ready.",
+      text: "New carriers typically face a New Entrant Safety Audit within the first 12 months. Driver Qualification File records, Drug & Alcohol Consortium enrollment, maintenance files and Hours-of-Service logs are the focus.",
     },
   ];
 
@@ -58,9 +60,11 @@ export default function AlreadyApplied({
           Your application is in. Now what?
         </h1>
         <p className="text-lg text-gray-600 leading-relaxed">
-          The paperwork between "applied" and "actively hauling" trips up a lot of
-          new carriers. Start with a free readiness check, then let a{" "}
-          {BRAND.parent} representative walk you through anything that's missing.
+          <LinkedProse
+            text={`The paperwork between "applied" and "actively hauling" trips up a lot of new carriers — especially BOC-3 process agent filings, BMC-91 insurance filings, and UCR. Start with a free status lookup below, then let a ${BRAND.parent} representative walk you through anything that's missing.`}
+            currentPath={currentPath}
+            maxLinks={4}
+          />
         </p>
       </div>
 
@@ -85,23 +89,48 @@ export default function AlreadyApplied({
               </div>
               <div>
                 <h3 className="font-bold text-navy mb-1">{item.title}</h3>
-                <p className="text-sm text-gray-600 leading-relaxed">{item.text}</p>
+                <p className="text-sm text-gray-600 leading-relaxed">
+                  <LinkedProse
+                    text={item.text}
+                    currentPath={currentPath}
+                    maxLinks={3}
+                  />
+                </p>
               </div>
             </motion.div>
           ))}
         </div>
       </div>
 
+      {/* Clickable Keywords & Connected Web Articles */}
+      <KeywordClusterSection
+        heading="Post-Application Readiness Keywords & Troubleshooting Guides"
+        subheading="Click any topic below to diagnose pending authority holds, missing filings, or first-year audit prep."
+        shortKeywords={ALREADY_APPLIED_SEO_DATA.shortKeywords}
+        longKeywords={ALREADY_APPLIED_SEO_DATA.longKeywords}
+        externalArticles={ALREADY_APPLIED_SEO_DATA.externalArticles}
+        currentPath={currentPath}
+      />
+
+      {/* Strong Rich FAQs */}
+      <div className="my-10">
+        <RichFaqSection
+          heading="Already Applied & FMCSA Lookup FAQs"
+          faqs={ALREADY_APPLIED_SEO_DATA.faqs}
+          currentPath={currentPath}
+        />
+      </div>
+
       {/* Inquiry */}
-      <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start mt-14">
         <div className="lg:col-span-2">
           <h2 className="text-2xl font-bold text-navy mb-4">
             Have us check it with you
           </h2>
           <p className="text-gray-600 leading-relaxed mb-6">
             Tell us where your application stands and a {BRAND.parent}{" "}
-            representative will review your record with you and quote exactly what —
-            if anything — still needs to be filed. Government fees are separate, and
+            representative will review your record with you and quote what — if
+            anything — still needs to be filed. Government fees are separate, and
             you'll never be sold a service you don't need.
           </p>
           <a
@@ -113,12 +142,12 @@ export default function AlreadyApplied({
           </a>
           <p className="text-xs text-gray-500 mt-3">
             {BRAND.hours} · or keep browsing the{" "}
-            <button
-              onClick={() => onNavigate("university")}
+            <SmartLink
+              to="/university"
               className="text-amber font-bold hover:underline"
             >
               lesson library
-            </button>
+            </SmartLink>
           </p>
         </div>
         <div className="lg:col-span-3">
@@ -131,13 +160,13 @@ export default function AlreadyApplied({
       </div>
 
       <div className="mt-12 text-center">
-        <button
-          onClick={() => onNavigate("setup")}
+        <SmartLink
+          to="/free-authority-setup"
           className="text-amber font-bold inline-flex items-center hover:underline"
         >
           Haven't applied yet? See Free Authority Setup{" "}
           <ArrowRight className="w-4 h-4 ml-2" />
-        </button>
+        </SmartLink>
       </div>
     </div>
   );
