@@ -23,6 +23,7 @@ import KeywordClusterSection from "../components/KeywordClusterSection";
 import LinkedProse from "../components/LinkedProse";
 import RichFaqSection from "../components/RichFaqSection";
 import SmartLink from "../components/SmartLink";
+import AddToCart from "../shop/AddToCart";
 
 /**
  * "Free Authority Setup" page (Handbook Steps 25–27 + Appendix B).
@@ -217,6 +218,7 @@ export default function FreeAuthoritySetup({
                             <span>University Lesson</span>
                           </SmartLink>
                         </div>
+                        <AddToCart id={`service-${s.id}`} className="service-add-cart" />
                       </td>
                       <td className="px-4 py-4 text-gray-500 whitespace-nowrap">
                         {s.frequency}

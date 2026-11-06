@@ -3,6 +3,8 @@ import { Check } from "lucide-react";
 import { type View } from "../brand";
 import InquiryForm from "../components/InquiryForm";
 import SmartLink from "../components/SmartLink";
+import AddToCart from "../shop/AddToCart";
+import { AUTHORITY_PACKAGES } from "../shop/catalog";
 
 type AuthorityKind = "semi-authority" | "hot-shot-authority";
 
@@ -31,7 +33,8 @@ export default function AuthorityPage({ kind, onNavigate }: { kind: AuthorityKin
   const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
   const hotShot = kind === "hot-shot-authority";
   const label = hotShot ? "Hot Shot Authority" : "Semi Authority";
-  const prices = hotShot ? [300, 500, 800] : [150, 300, 450];
+  const products = AUTHORITY_PACKAGES.slice(hotShot ? 3 : 0, hotShot ? 6 : 3);
+  const prices = products.map((product) => product.price);
 
   const choosePackage = (name: string) => {
     setSelectedPackage(name);
@@ -75,6 +78,7 @@ export default function AuthorityPage({ kind, onNavigate }: { kind: AuthorityKin
               <ul>{item.features.map(feature => <li key={feature}><Check aria-hidden="true" /><span>{feature}</span></li>)}</ul>
               <p className="authority-rebate">Full ${prices[index]} Rebate<br /> when qualified</p>
               <button type="button" onClick={() => choosePackage(item.title)}>{item.button}</button>
+              <AddToCart id={products[index].id} className="authority-add-cart" />
             </article>
           ))}
         </div>

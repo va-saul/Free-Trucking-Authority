@@ -1,5 +1,5 @@
 import { motion, AnimatePresence, MotionConfig } from "motion/react";
-import { GraduationCap, Menu, Phone, X } from "lucide-react";
+import { GraduationCap, Menu, Phone, ShoppingCart, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { BRAND, type View } from "./brand";
 import {
@@ -11,6 +11,8 @@ import {
 import { applySeoToDocument, getRouteSeo } from "./seo";
 import SmartLink from "./components/SmartLink";
 import Home from "./pages/Home";
+import CartPage from "./pages/CartPage";
+import { CartProvider, useCart } from "./shop/Cart";
 import AuthorityPage from "./pages/AuthorityPage";
 import FreeAuthoritySetup from "./pages/FreeAuthoritySetup";
 import CircleNetwork from "./pages/CircleNetwork";
@@ -34,6 +36,11 @@ const NAV_ITEMS: { label: string; view: View; path: string }[] = [
 ];
 
 export default function App({ initialPath }: { initialPath?: string } = {}) {
+  return <CartProvider><AppContent initialPath={initialPath} /></CartProvider>;
+}
+
+function AppContent({ initialPath }: { initialPath?: string }) {
+  const { ids: cartIds } = useCart();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [currentPath, setCurrentPath] = useState<string>(() => {
     if (initialPath) return initialPath;
@@ -110,7 +117,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                 </div>
 
                 {/* Desktop nav */}
-                <div className="hidden xl:flex items-center space-x-5">
+                <div className="hidden 2xl:flex items-center space-x-5">
                   <div className="flex space-x-4 xl:space-x-5">
                     {NAV_ITEMS.slice(1).map((item) => (
                       <SmartLink
@@ -139,8 +146,12 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                   </div>
                 </div>
 
+                <div className="flex items-center gap-1">
+                <SmartLink to="/cart" className="cart-nav-link" aria-label={`Cart, ${cartIds.length} items`}>
+                  <ShoppingCart className="w-5 h-5" aria-hidden="true" /><span>Cart</span><span className="cart-count">{cartIds.length}</span>
+                </SmartLink>
                 {/* Mobile menu button */}
-                <div className="xl:hidden flex items-center">
+                <div className="2xl:hidden flex items-center">
                   <button
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
                     className="text-navy p-2"
@@ -153,6 +164,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                     )}
                   </button>
                 </div>
+                </div>
               </div>
             </div>
 
@@ -163,7 +175,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                   initial={{ opacity: 0, height: 0 }}
                   animate={{ opacity: 1, height: "auto" }}
                   exit={{ opacity: 0, height: 0 }}
-                  className="xl:hidden bg-white border-b border-gray-100 overflow-hidden"
+                  className="2xl:hidden bg-white border-b border-gray-100 overflow-hidden"
                 >
                   <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                     {NAV_ITEMS.map((item) => (
@@ -213,6 +225,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             >
               {route.kind === "home" ? (
                 <Home onNavigate={navigate} />
+              ) : route.kind === "cart" ? (
+                <CartPage />
               ) : route.kind === "semi-authority" || route.kind === "hot-shot-authority" ? (
                 <AuthorityPage kind={route.kind} onNavigate={navigate} />
               ) : route.kind === "setup" ? (

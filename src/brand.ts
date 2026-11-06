@@ -18,6 +18,7 @@
 /** Site pages (Handbook Step 25 + Web Articles knowledge hub). */
 export type View =
   | "home"
+  | "cart"
   | "setup"
   | "semi-authority"
   | "hot-shot-authority"
