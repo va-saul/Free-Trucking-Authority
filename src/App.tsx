@@ -34,7 +34,6 @@ const NAV_ITEMS: { label: string; view: View; path: string }[] = [
 
 export default function App({ initialPath }: { initialPath?: string } = {}) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [currentPath, setCurrentPath] = useState<string>(() => {
     if (initialPath) return initialPath;
     if (typeof window !== "undefined") return window.location.pathname;
@@ -49,9 +48,6 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
   }, [route.path]);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
     const handlePopState = () => {
       setCurrentPath(window.location.pathname);
       setIsMenuOpen(false);
@@ -61,10 +57,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
       setIsMenuOpen(false);
     });
 
-    window.addEventListener("scroll", handleScroll);
     window.addEventListener("popstate", handlePopState);
     return () => {
-      window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("popstate", handlePopState);
       unsub();
     };
@@ -75,7 +69,6 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
     navigateTo(viewToPath(next));
   };
 
-  const solidNav = scrolled || view !== "home";
   const isSSR = typeof window === "undefined";
 
   return (
@@ -85,11 +78,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
         <header>
           <nav
             aria-label="Primary navigation"
-            className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-              solidNav
-                ? "bg-white shadow-md py-2"
-                : "bg-navy/90 backdrop-blur-sm py-4"
-            }`}
+            className={`fixed top-0 w-full z-50 bg-white shadow-md py-2 ${view === "home" ? "home-nav" : ""}`}
           >
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex justify-between items-center h-16">
@@ -99,25 +88,19 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                     className="flex items-center space-x-2 text-left"
                   >
                     <span
-                      className={`w-9 h-9 rounded-xl bg-navy flex items-center justify-center flex-shrink-0 ${
-                        solidNav ? "" : "ring-1 ring-white/30"
-                      }`}
+                      className="w-9 h-9 rounded-xl bg-navy flex items-center justify-center flex-shrink-0"
                     >
                       <GraduationCap className="w-5 h-5 text-amber" />
                     </span>
                     <span>
                       <span
-                        className={`block text-base font-bold leading-tight ${
-                          solidNav ? "text-navy" : "text-white"
-                        }`}
+                        className="block text-base font-bold leading-tight text-navy"
                       >
                         Trucking Authority{" "}
                         <span className="text-amber">University</span>
                       </span>
                       <span
-                        className={`block text-[10px] font-bold uppercase tracking-widest ${
-                          solidNav ? "text-navy/50" : "text-gray-400"
-                        }`}
+                        className="block text-[10px] font-bold uppercase tracking-widest text-navy/50"
                       >
                         Powered by {BRAND.parent}
                       </span>
@@ -126,15 +109,13 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                 </div>
 
                 {/* Desktop nav */}
-                <div className="hidden lg:flex items-center space-x-5">
+                <div className="hidden xl:flex items-center space-x-5">
                   <div className="flex space-x-4 xl:space-x-5">
                     {NAV_ITEMS.slice(1).map((item) => (
                       <SmartLink
                         key={item.view}
                         to={item.path}
-                        className={`text-sm font-medium hover:text-amber transition-colors whitespace-nowrap ${
-                          solidNav ? "text-navy" : "text-white"
-                        } ${view === item.view ? "text-amber font-bold" : ""}`}
+                        className={`text-sm font-medium hover:text-amber transition-colors whitespace-nowrap text-navy ${view === item.view ? "text-amber font-bold" : ""}`}
                       >
                         {item.label}
                       </SmartLink>
@@ -143,9 +124,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                   <div className="flex items-center space-x-4 border-l border-gray-300 pl-5">
                     <a
                       href={`tel:${BRAND.phoneTel}`}
-                      className={`flex items-center space-x-2 hover:text-amber transition-colors whitespace-nowrap ${
-                        solidNav ? "text-navy" : "text-white"
-                      }`}
+                      className="flex items-center space-x-2 hover:text-amber transition-colors whitespace-nowrap text-navy"
                     >
                       <Phone className="w-4 h-4 text-amber" />
                       <span className="text-sm font-bold">{BRAND.phoneDisplay}</span>
@@ -160,10 +139,10 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                 </div>
 
                 {/* Mobile menu button */}
-                <div className="lg:hidden flex items-center">
+                <div className="xl:hidden flex items-center">
                   <button
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
-                    className={`${solidNav ? "text-navy" : "text-white"} p-2`}
+                    className="text-navy p-2"
                     aria-label="Toggle menu"
                   >
                     {isMenuOpen ? (
@@ -183,7 +162,7 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                   initial={{ opacity: 0, height: 0 }}
                   animate={{ opacity: 1, height: "auto" }}
                   exit={{ opacity: 0, height: 0 }}
-                  className="lg:hidden bg-white border-b border-gray-100 overflow-hidden"
+                  className="xl:hidden bg-white border-b border-gray-100 overflow-hidden"
                 >
                   <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                     {NAV_ITEMS.map((item) => (

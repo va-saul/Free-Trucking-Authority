@@ -11,3 +11,69 @@
     scroll-behavior: smooth;
   }
 }
+
+/* The home page takes its cues from the open road: strong type, bright blue,
+   and full-bleed photography. The site's existing navigation stays intact. */
+.home-nav {
+  border-bottom: 1px solid #e6eaf0;
+}
+.home-nav .text-amber { color: #1252d9; }
+.home-nav .bg-amber { background-color: #1252d9; color: #fff; }
+.home-nav a:hover { color: #1252d9; }
+.home-nav a.bg-amber:hover { color: #fff; background-color: #0a3fb7; }
+.home-hero {
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  background: #071c42;
+  color: white;
+  padding-top: 80px;
+}
+.home-hero-image, .home-hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.home-hero-image { object-fit: cover; object-position: center 54%; }
+.home-hero-shade { background: linear-gradient(90deg, rgba(3, 20, 52, .98) 0%, rgba(3, 20, 52, .88) 25%, rgba(3, 20, 52, .4) 48%, rgba(3, 20, 52, .02) 75%); }
+.home-hero-content { position: relative; width: 100%; max-width: 1536px; margin: auto; padding: 56px 4.2%; }
+.home-hero-copy { max-width: 620px; }
+.home-hero h1 { font-size: clamp(3.1rem, 5.2vw, 5.15rem); line-height: .98; letter-spacing: -.045em; font-weight: 900; }
+.home-hero p { margin-top: 22px; max-width: 570px; font-size: clamp(1.15rem, 1.8vw, 1.7rem); line-height: 1.18; font-weight: 700; }
+.home-hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 30px; }
+.home-button { display: inline-flex; justify-content: center; align-items: center; min-height: 56px; padding: 12px 28px; border-radius: 9px; font-size: 1.08rem; font-weight: 800; transition: background .2s, transform .2s; }
+.home-button:hover { transform: translateY(-2px); }
+.home-button-primary { background: #074ce9; color: white; }
+.home-button-primary:hover { background: #003dc2; }
+.home-button-outline { border: 2px solid white; color: white; background: rgba(4, 19, 44, .25); }
+.home-button-outline:hover { background: rgba(255, 255, 255, .15); }
+.home-trucks { background: #fff; padding: 27px 0 24px; }
+.home-trucks-inner { max-width: 1536px; margin: auto; padding: 0 2%; }
+.home-trucks h2 { color: #071638; text-align: center; font-size: clamp(2rem, 3.2vw, 3rem); line-height: 1.1; font-weight: 900; letter-spacing: -.035em; margin-bottom: 29px; }
+.home-truck-grid { display: grid; grid-template-columns: 1.4fr 1fr .97fr; gap: 20px; }
+.home-truck-card { display: block; position: relative; height: 235px; overflow: hidden; border-radius: 12px; background: #dbe9f7; color: #071638; transition: transform .2s, box-shadow .2s; }
+.home-truck-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(4, 25, 65, .16); }
+.home-truck-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 58%; }
+.home-truck-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(238, 247, 255, .84), transparent 50%); pointer-events: none; }
+.home-truck-card h3 { position: absolute; z-index: 1; top: 15px; left: 25px; right: 12px; padding-left: 13px; border-left: 6px solid #1252ef; font-size: clamp(1.25rem, 1.8vw, 1.8rem); line-height: 1.05; font-weight: 900; letter-spacing: -.025em; }
+.home-callout { background: #061e4a; color: white; text-align: center; padding: 12px 20px; font-size: clamp(2rem, 3.2vw, 3rem); font-weight: 900; font-style: italic; line-height: 1.2; }
+.home-offer { background: #edf4ff; padding: 20px 24px; }
+.home-offer-inner { max-width: 1200px; margin: auto; color: #243b5a; font-size: .9rem; line-height: 1.6; text-align: center; }
+.home-offer a { color: #124bc8; font-weight: 800; }
+.home-offer a:hover { text-decoration: underline; }
+@media (max-width: 767px) {
+  .home-hero { min-height: 620px; align-items: end; }
+  .home-hero-image { object-position: 62% center; }
+  .home-hero-shade { background: linear-gradient(90deg, rgba(3, 20, 52, .9), rgba(3, 20, 52, .25)), linear-gradient(0deg, rgba(3, 20, 52, .85), transparent 75%); }
+  .home-hero-content { padding: 100px 24px 42px; }
+  .home-hero h1 { font-size: clamp(3rem, 11vw, 4.5rem); }
+  .home-hero p { max-width: 450px; }
+  .home-hero-actions { gap: 10px; }
+  .home-button { font-size: .95rem; padding: 12px 18px; }
+  .home-trucks { padding: 32px 0; }
+  .home-trucks-inner { padding: 0 20px; }
+  .home-truck-grid { grid-template-columns: 1fr; gap: 14px; }
+  .home-truck-card { height: 220px; }
+  .home-truck-card h3 { font-size: 1.6rem; }
+}

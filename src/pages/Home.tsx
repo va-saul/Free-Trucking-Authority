@@ -64,87 +64,62 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
 
   return (
     <>
-      {/* 1. Offer with visible conditions */}
-      <section className="relative pt-32 pb-20 lg:pt-44 lg:pb-28 bg-navy overflow-hidden">
-        <div className="absolute inset-0 z-0 opacity-25">
-          <img
-            src="/images/lessons/authority-or-lease-on.jpg"
-            alt="Owner-operator standing beside a commercial semi-truck tractor at sunrise"
-            width={1280}
-            height={720}
-            className="w-full h-full object-cover"
-          />
-        </div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      {/* Open-road hero */}
+      <section className="home-hero relative overflow-hidden">
+        <img
+          src="/images/home-blue-semi.jpg"
+          alt="Blue semi truck traveling on an open highway"
+          className="home-hero-image"
+        />
+        <div className="home-hero-shade" />
+        <div className="home-hero-content">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="max-w-3xl"
+            className="home-hero-copy"
           >
-            <p className="text-amber font-bold text-sm uppercase tracking-widest mb-4">
-              {BRAND.name} · Powered by {BRAND.parent}
-            </p>
-            <h1 className="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">
-              Learn the paperwork side of trucking —{" "}
-              <span className="text-amber">free.</span>
-            </h1>
-            <p className="text-xl text-gray-300 mb-6 leading-relaxed">
-              We teach prospective and current authority owners how to start and run
-              the business side of a trucking company — from LLC, USDOT and MC filings
-              to BOC-3, IFTA, UCR and healthy cash flow. When you're ready for
-              hands-on help, {BRAND.parent} handles the filings for you.
-            </p>
-            <div className="bg-white/10 border border-white/20 rounded-2xl p-4 mb-10 text-sm text-gray-200 leading-relaxed">
-              <strong className="text-white">The offer, in plain terms:</strong> the
-              education on this site is free. QP processing fees apply when QP files
-              for you — they're discounted for QP factoring or insurance clients and
-              waived for Circle Network members on most services.{" "}
-              <strong className="text-white">Government fees are separate.</strong>{" "}
-              <SmartLink
-                to="/free-authority-setup"
-                className="text-amber font-bold hover:underline"
-              >
-                See the full pricing schedule →
-              </SmartLink>
-            </div>
-            <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-              <SmartLink
-                to="/free-authority-setup"
-                className="bg-amber hover:bg-amber/90 text-navy font-bold py-4 px-8 rounded-xl text-center transition-all transform hover:scale-105"
-              >
+            <h1>Your truck.<br />Your business.<br />Your authority.</h1>
+            <p>Start your trucking company with one team for authority setup, insurance, factoring, and fuel.</p>
+            <div className="home-hero-actions">
+              <SmartLink to="/free-authority-setup" className="home-button home-button-primary">
                 I haven't applied yet
               </SmartLink>
-              <SmartLink
-                to="/already-applied"
-                className="border-2 border-white text-white hover:bg-white/10 font-bold py-4 px-8 rounded-xl text-center transition-all"
-              >
+              <SmartLink to="/already-applied" className="home-button home-button-outline">
                 I've already applied
               </SmartLink>
             </div>
-            <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-gray-400 text-sm">
-              <div className="flex items-center space-x-2">
-                <CheckCircle2 className="w-4 h-4 text-amber" />
-                <span>Free illustrated lessons & web articles</span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <CheckCircle2 className="w-4 h-4 text-amber" />
-                <span>
-                  Real humans at{" "}
-                  <a
-                    href={`tel:${BRAND.phoneTel}`}
-                    className="text-white font-bold hover:text-amber"
-                  >
-                    {BRAND.phoneDisplay}
-                  </a>
-                </span>
-              </div>
-              <div className="flex items-center space-x-2">
-                <CheckCircle2 className="w-4 h-4 text-amber" />
-                <span>Published pricing, no surprises</span>
-              </div>
-            </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* Vehicle pathways */}
+      <section className="home-trucks" aria-labelledby="choose-truck-heading">
+        <div className="home-trucks-inner">
+          <h2 id="choose-truck-heading">Choose your truck. Start your journey.</h2>
+          <div className="home-truck-grid">
+            <SmartLink to="/free-authority-setup" className="home-truck-card">
+              <img src="/images/home-blue-semi.jpg" alt="" />
+              <h3>Semi Authority</h3>
+            </SmartLink>
+            <SmartLink to="/free-authority-setup" className="home-truck-card">
+              <img src="/images/home-hotshot.jpg" alt="" />
+              <h3>Hot Shot Authority</h3>
+            </SmartLink>
+            <SmartLink to="/free-authority-setup" className="home-truck-card">
+              <img src="/images/home-boxtruck.jpg" alt="" />
+              <h3>Box Truck, Sprinter Van &amp;<br className="hidden sm:block" /> Miscellaneous Equipment</h3>
+            </SmartLink>
+          </div>
+        </div>
+      </section>
+      <div className="home-callout">One Call Does It All.</div>
+
+      {/* Offer conditions remain visible before the existing pathways. */}
+      <section className="home-offer">
+        <div className="home-offer-inner">
+          <strong>The offer, in plain terms:</strong> Education on this site is free. QP processing fees apply when QP files for you; they're discounted for QP factoring or insurance clients and waived for Circle Network members on most services. <strong>Government fees are separate.</strong>{" "}
+          <SmartLink to="/free-authority-setup">See the full pricing schedule <span aria-hidden="true">→</span></SmartLink>
         </div>
       </section>
 
