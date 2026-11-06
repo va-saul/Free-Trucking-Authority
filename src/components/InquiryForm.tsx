@@ -32,6 +32,8 @@ import {
 interface InquiryFormProps {
   /** Pre-select the business stage (e.g. arriving from the Already Applied page). */
   defaultStage?: string;
+  /** Context from a selected authority package, included in the inquiry. */
+  packageInterest?: string;
   /** Pre-select a service interest (e.g. arriving from a service CTA). */
   defaultService?: string;
   /** Label above the form. */
@@ -68,6 +70,7 @@ const EMPTY: FormState = {
 
 export default function InquiryForm({
   defaultStage = "",
+  packageInterest,
   defaultService = "",
   heading = "Request Help",
   onDark = false,
@@ -135,6 +138,7 @@ export default function InquiryForm({
       `Business stage: ${form.stage}`,
       `Start timeframe: ${form.timeframe}`,
       `Service interest: ${form.services.join("; ")}`,
+      packageInterest ? `Package interest: ${packageInterest}` : null,
       form.dotMc ? `USDOT/MC number (optional): ${form.dotMc}` : null,
     ]
       .filter(Boolean)
@@ -163,6 +167,7 @@ export default function InquiryForm({
             businessStage: form.stage,
             timeframe: form.timeframe,
             services: form.services,
+            ...(packageInterest ? { packageInterest } : {}),
             dotMc: form.dotMc || null,
             consent: true,
             source: BRAND.domain,
