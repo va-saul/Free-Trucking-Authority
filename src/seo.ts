@@ -341,6 +341,18 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     };
   }
 
+  if (route.kind === "about" || route.kind === "box-authority" || route.kind === "checkout") {
+    const name = route.kind === "about" ? "About QP Trucking Solutions" : route.kind === "box-authority" ? "Box Truck Authority Setup" : "Review Your Order";
+    const canonicalUrl = `${SITE_URL}${route.path}`;
+    return {
+      title: `${name} | ${BRAND.name}`,
+      description: route.kind === "about" ? "Meet the team helping trucking companies navigate authority setup and business services." : route.kind === "box-authority" ? "Explore the complete setup package for box trucks, sprinter vans and miscellaneous equipment." : "Review your selected trucking authority services.",
+      keywords: [name, "trucking authority"], canonicalPath: route.path, canonicalUrl,
+      ogType: "website", ogImage: `${SITE_URL}/images/${route.kind === "box-authority" ? "box-van-hero.jpg" : "home-blue-semi.jpg"}`,
+      jsonLd: { "@context": "https://schema.org", "@graph": [...baseEntities, buildBreadcrumb([{ name: "Home", path: "/" }, { name, path: route.path }])] },
+    };
+  }
+
   if (route.kind === "cart") {
     const canonicalUrl = `${SITE_URL}/cart`;
     return { title: `Your Cart | ${BRAND.name}`, description: "Review selected trucking services and packages.", keywords: ["cart", "trucking services"], canonicalPath: "/cart", canonicalUrl, ogType: "website", ogImage: `${SITE_URL}${BRAND.logoImage}`, jsonLd: { "@context": "https://schema.org", "@graph": [...baseEntities, buildBreadcrumb([{ name: "Home", path: "/" }, { name: "Cart", path: "/cart" }])] } };

@@ -19,6 +19,9 @@ export function getAllPrerenderRoutes(): string[] {
   return [
     "/",
     "/cart",
+    "/checkout",
+    "/box-authority",
+    "/about",
     "/free-authority-setup",
     "/semi-authority",
     "/hot-shot-authority",

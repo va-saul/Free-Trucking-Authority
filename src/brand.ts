@@ -19,6 +19,9 @@
 export type View =
   | "home"
   | "cart"
+  | "checkout"
+  | "box-authority"
+  | "about"
   | "setup"
   | "semi-authority"
   | "hot-shot-authority"

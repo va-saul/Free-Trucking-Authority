@@ -79,14 +79,14 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
             transition={{ duration: 0.8 }}
             className="home-hero-copy"
           >
-            <h1>Your truck.<br />Your business.<br />Your authority.</h1>
-            <p>Start your trucking company with one team for authority setup, insurance, factoring, and fuel.</p>
+            <h1>Over <span className="home-number">1,500</span> Authorities Processed.<br />Put Our Experience to Work.</h1>
+            <p>FMCSA &amp; Motus specialists. We handle your authority application so you can focus on starting your trucking business.</p>
             <div className="home-hero-actions">
-              <SmartLink to="/free-authority-setup" className="home-button home-button-primary">
-                I haven't applied yet
+              <SmartLink to="/semi-authority" className="home-button home-button-primary">
+                Semi Authority
               </SmartLink>
-              <SmartLink to="/already-applied" className="home-button home-button-outline">
-                I've already applied
+              <SmartLink to="/contact" className="home-button home-button-outline">
+                Free Consultation
               </SmartLink>
             </div>
           </motion.div>
@@ -96,7 +96,7 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
       {/* Vehicle pathways */}
       <section className="home-trucks" aria-labelledby="choose-truck-heading">
         <div className="home-trucks-inner">
-          <h2 id="choose-truck-heading">Choose your truck. Start your journey.</h2>
+          <h2 id="choose-truck-heading">Choose your truck.</h2>
           <div className="home-truck-grid">
             <SmartLink to="/semi-authority" className="home-truck-card">
               <img src="/images/home-blue-semi.jpg" alt="" />
@@ -106,7 +106,7 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
               <img src="/images/home-hotshot.jpg" alt="" />
               <h3>Hot Shot Authority</h3>
             </SmartLink>
-            <SmartLink to="/free-authority-setup" className="home-truck-card">
+            <SmartLink to="/box-authority" className="home-truck-card">
               <img src="/images/home-boxtruck.jpg" alt="" />
               <h3>Box Truck, Sprinter Van &amp;<br className="hidden sm:block" /> Miscellaneous Equipment</h3>
             </SmartLink>

@@ -12,6 +12,9 @@ import { applySeoToDocument, getRouteSeo } from "./seo";
 import SmartLink from "./components/SmartLink";
 import Home from "./pages/Home";
 import CartPage from "./pages/CartPage";
+import CheckoutPage from "./pages/CheckoutPage";
+import BoxAuthority from "./pages/BoxAuthority";
+import About from "./pages/About";
 import { CartProvider, useCart } from "./shop/Cart";
 import AuthorityPage from "./pages/AuthorityPage";
 import FreeAuthoritySetup from "./pages/FreeAuthoritySetup";
@@ -33,6 +36,7 @@ const NAV_ITEMS: { label: string; view: View; path: string }[] = [
   { label: "Articles", view: "articles", path: "/articles" },
   { label: "Already Applied", view: "already-applied", path: "/already-applied" },
   { label: "Contact", view: "contact", path: "/contact" },
+  { label: "About Us", view: "about", path: "/about" },
 ];
 
 export default function App({ initialPath }: { initialPath?: string } = {}) {
@@ -227,6 +231,12 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                 <Home onNavigate={navigate} />
               ) : route.kind === "cart" ? (
                 <CartPage />
+              ) : route.kind === "checkout" ? (
+                <CheckoutPage />
+              ) : route.kind === "box-authority" ? (
+                <BoxAuthority />
+              ) : route.kind === "about" ? (
+                <About />
               ) : route.kind === "semi-authority" || route.kind === "hot-shot-authority" ? (
                 <AuthorityPage kind={route.kind} onNavigate={navigate} />
               ) : route.kind === "setup" ? (
