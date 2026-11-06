@@ -19,6 +19,8 @@
 export type View =
   | "home"
   | "setup"
+  | "semi-authority"
+  | "hot-shot-authority"
   | "circle"
   | "university"
   | "articles"

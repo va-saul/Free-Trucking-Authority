@@ -98,11 +98,11 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
         <div className="home-trucks-inner">
           <h2 id="choose-truck-heading">Choose your truck. Start your journey.</h2>
           <div className="home-truck-grid">
-            <SmartLink to="/free-authority-setup" className="home-truck-card">
+            <SmartLink to="/semi-authority" className="home-truck-card">
               <img src="/images/home-blue-semi.jpg" alt="" />
               <h3>Semi Authority</h3>
             </SmartLink>
-            <SmartLink to="/free-authority-setup" className="home-truck-card">
+            <SmartLink to="/hot-shot-authority" className="home-truck-card">
               <img src="/images/home-hotshot.jpg" alt="" />
               <h3>Hot Shot Authority</h3>
             </SmartLink>

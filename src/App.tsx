@@ -11,6 +11,7 @@ import {
 import { applySeoToDocument, getRouteSeo } from "./seo";
 import SmartLink from "./components/SmartLink";
 import Home from "./pages/Home";
+import AuthorityPage from "./pages/AuthorityPage";
 import FreeAuthoritySetup from "./pages/FreeAuthoritySetup";
 import CircleNetwork from "./pages/CircleNetwork";
 import University from "./pages/University";
@@ -88,9 +89,9 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
                     className="flex items-center space-x-2 text-left"
                   >
                     <span
-                      className="w-9 h-9 rounded-xl bg-navy flex items-center justify-center flex-shrink-0"
+                      className="w-9 h-9 rounded-xl bg-white flex items-center justify-center flex-shrink-0"
                     >
-                      <GraduationCap className="w-5 h-5 text-amber" />
+                      <GraduationCap className="w-5 h-5 text-navy" />
                     </span>
                     <span>
                       <span
@@ -212,6 +213,8 @@ export default function App({ initialPath }: { initialPath?: string } = {}) {
             >
               {route.kind === "home" ? (
                 <Home onNavigate={navigate} />
+              ) : route.kind === "semi-authority" || route.kind === "hot-shot-authority" ? (
+                <AuthorityPage kind={route.kind} onNavigate={navigate} />
               ) : route.kind === "setup" ? (
                 <FreeAuthoritySetup onNavigate={navigate} />
               ) : route.kind === "circle" ? (

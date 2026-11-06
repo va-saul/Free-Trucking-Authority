@@ -2,6 +2,8 @@ import type { View } from "./brand";
 
 export type RouteMatch =
   | { kind: "home"; view: "home"; path: "/" }
+  | { kind: "semi-authority"; view: "semi-authority"; path: "/semi-authority" }
+  | { kind: "hot-shot-authority"; view: "hot-shot-authority"; path: "/hot-shot-authority" }
   | { kind: "setup"; view: "setup"; path: "/free-authority-setup" }
   | { kind: "circle"; view: "circle"; path: "/circle-network" }
   | { kind: "university"; view: "university"; path: "/university" }
@@ -17,6 +19,10 @@ export function viewToPath(view: View): string {
   switch (view) {
     case "home":
       return "/";
+    case "semi-authority":
+      return "/semi-authority";
+    case "hot-shot-authority":
+      return "/hot-shot-authority";
     case "setup":
       return "/free-authority-setup";
     case "circle":
@@ -48,6 +54,12 @@ export function parseRoute(rawPath: string): RouteMatch {
 
   if (path === "/" || path === "") {
     return { kind: "home", view: "home", path: "/" };
+  }
+  if (path === "/semi-authority") {
+    return { kind: "semi-authority", view: "semi-authority", path: "/semi-authority" };
+  }
+  if (path === "/hot-shot-authority") {
+    return { kind: "hot-shot-authority", view: "hot-shot-authority", path: "/hot-shot-authority" };
   }
   if (path === "/free-authority-setup" || path === "/setup") {
     return { kind: "setup", view: "setup", path: "/free-authority-setup" };

@@ -341,6 +341,29 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     };
   }
 
+  if (route.kind === "semi-authority" || route.kind === "hot-shot-authority") {
+    const hotShot = route.kind === "hot-shot-authority";
+    const name = hotShot ? "Hot Shot Authority" : "Semi Authority";
+    const canonicalUrl = `${SITE_URL}${route.path}`;
+    return {
+      title: `${name} Setup | ${BRAND.name}`,
+      description: `Explore ${name.toLowerCase()} setup packages and the Circle Network rebate for qualifying carriers. Government fees are separate.`,
+      keywords: [name, "trucking authority setup", "Circle Network"],
+      canonicalPath: route.path,
+      canonicalUrl,
+      ogType: "website",
+      ogImage: `${SITE_URL}/images/${hotShot ? "hotshot-hero.jpg" : "home-blue-semi.jpg"}`,
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@graph": [
+          ...baseEntities,
+          buildBreadcrumb([{ name: "Home", path: "/" }, { name, path: route.path }]),
+          { "@type": "WebPage", name, url: canonicalUrl, description: `${name} setup packages and Circle Network rebate information.` },
+        ],
+      },
+    };
+  }
+
   if (route.kind === "setup") {
     const canonicalUrl = `${SITE_URL}/free-authority-setup`;
     return {

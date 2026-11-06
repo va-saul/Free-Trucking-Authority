@@ -19,6 +19,8 @@ export function getAllPrerenderRoutes(): string[] {
   return [
     "/",
     "/free-authority-setup",
+    "/semi-authority",
+    "/hot-shot-authority",
     "/circle-network",
     "/university",
     ...ALL_LESSONS.map((l) => `/university/${l.slug}`),

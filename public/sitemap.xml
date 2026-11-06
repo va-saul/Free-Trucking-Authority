@@ -20,6 +20,24 @@
     </image:image>
   </url>
   <url>
+    <loc>https://freeauthority.com/semi-authority</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://freeauthority.com/images/home-blue-semi.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://freeauthority.com/hot-shot-authority</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://freeauthority.com/images/hotshot-hero.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://freeauthority.com/circle-network</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
