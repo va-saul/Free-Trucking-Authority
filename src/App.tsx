@@ -92,27 +92,27 @@ function AppContent({ initialPath }: { initialPath?: string }) {
             aria-label="Primary navigation"
             className={`fixed top-0 w-full z-50 bg-white shadow-md py-2 ${view === "home" ? "home-nav" : ""}`}
           >
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="flex justify-between items-center h-16">
-                <div className="flex items-center">
+            <div className="site-nav-container mx-auto px-3 sm:px-6 lg:px-8">
+              <div className="flex justify-between items-center h-16 gap-2">
+                <div className="flex items-center shrink-0">
                   <SmartLink
                     to="/"
-                    className="flex items-center space-x-2 text-left"
+                    className="site-brand flex items-center text-left"
                   >
                     <span
-                      className="w-9 h-9 rounded-xl bg-white flex items-center justify-center flex-shrink-0"
+                      className="site-brand-icon w-9 h-9 rounded-xl bg-white flex items-center justify-center flex-shrink-0"
                     >
                       <GraduationCap className="w-5 h-5 text-navy" />
                     </span>
                     <span>
                       <span
-                        className="block text-base font-bold leading-tight text-navy"
+                        className="site-brand-title block font-bold leading-tight text-navy"
                       >
                         Trucking Authority{" "}
                         <span className="text-amber">University</span>
                       </span>
                       <span
-                        className="block text-[10px] font-bold uppercase tracking-widest text-navy/50"
+                        className="site-brand-subtitle block font-bold uppercase tracking-widest text-navy/50"
                       >
                         Powered by {BRAND.parent}
                       </span>
@@ -121,7 +121,7 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                 </div>
 
                 {/* Desktop nav */}
-                <div className="hidden 2xl:flex items-center space-x-5">
+                <div className="hidden 2xl:flex items-center space-x-5 shrink-0">
                   <div className="flex space-x-4 xl:space-x-5">
                     {NAV_ITEMS.slice(1).map((item) => (
                       <SmartLink
@@ -159,7 +159,9 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                   <button
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
                     className="text-navy p-2"
-                    aria-label="Toggle menu"
+                    aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+                    aria-expanded={isMenuOpen}
+                    aria-controls="mobile-navigation"
                   >
                     {isMenuOpen ? (
                       <X className="w-6 h-6" />
@@ -179,7 +181,8 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                   initial={{ opacity: 0, height: 0 }}
                   animate={{ opacity: 1, height: "auto" }}
                   exit={{ opacity: 0, height: 0 }}
-                  className="2xl:hidden bg-white border-b border-gray-100 overflow-hidden"
+                  id="mobile-navigation"
+                  className="mobile-navigation 2xl:hidden bg-white border-b border-gray-100"
                 >
                   <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                     {NAV_ITEMS.map((item) => (

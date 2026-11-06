@@ -256,3 +256,15 @@
  .about-stats span { font-size: .8rem; }.about-feature-grid, .about-service-grid { grid-template-columns: 1fr; }.about-feature-grid > div + div { border-left: 0; border-top: 1px solid #8ebdef; }.about-feature-grid p { text-align: center; }
  .checkout-page { padding: 28px 18px 55px; }.checkout-layout { grid-template-columns: 1fr; }.checkout-fields { grid-template-columns: 1fr; }.checkout-span { grid-column: auto; }
 }
+
+/* Keep the brand from being squeezed by the full desktop navigation. */
+.site-nav-container { max-width: 1536px; }
+.site-brand { gap: 8px; white-space: nowrap; }
+.site-brand-title { font-size: clamp(.625rem, 3.2vw, 1rem); }
+.site-brand-subtitle { font-size: clamp(.5rem, 2.5vw, .625rem); }
+.mobile-navigation { max-height: calc(100dvh - 80px); overflow-y: auto; }
+@media (max-width: 380px) {
+  .site-brand { gap: 4px; }
+  .site-brand-icon { width: 24px; height: 24px; }
+  .cart-nav-link { padding: 4px; }
+}
