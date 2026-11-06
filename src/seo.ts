@@ -341,6 +341,11 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     };
   }
 
+  if (route.kind === "cart") {
+    const canonicalUrl = `${SITE_URL}/cart`;
+    return { title: `Your Cart | ${BRAND.name}`, description: "Review selected trucking services and packages.", keywords: ["cart", "trucking services"], canonicalPath: "/cart", canonicalUrl, ogType: "website", ogImage: `${SITE_URL}${BRAND.logoImage}`, jsonLd: { "@context": "https://schema.org", "@graph": [...baseEntities, buildBreadcrumb([{ name: "Home", path: "/" }, { name: "Cart", path: "/cart" }])] } };
+  }
+
   if (route.kind === "semi-authority" || route.kind === "hot-shot-authority") {
     const hotShot = route.kind === "hot-shot-authority";
     const name = hotShot ? "Hot Shot Authority" : "Semi Authority";

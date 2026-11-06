@@ -1,6 +1,7 @@
 import type { View } from "./brand";
 
 export type RouteMatch =
+  | { kind: "cart"; view: "cart"; path: "/cart" }
   | { kind: "home"; view: "home"; path: "/" }
   | { kind: "semi-authority"; view: "semi-authority"; path: "/semi-authority" }
   | { kind: "hot-shot-authority"; view: "hot-shot-authority"; path: "/hot-shot-authority" }
@@ -17,6 +18,8 @@ export type RouteMatch =
 
 export function viewToPath(view: View): string {
   switch (view) {
+    case "cart":
+      return "/cart";
     case "home":
       return "/";
     case "semi-authority":
@@ -54,6 +57,9 @@ export function parseRoute(rawPath: string): RouteMatch {
 
   if (path === "/" || path === "") {
     return { kind: "home", view: "home", path: "/" };
+  }
+  if (path === "/cart") {
+    return { kind: "cart", view: "cart", path: "/cart" };
   }
   if (path === "/semi-authority") {
     return { kind: "semi-authority", view: "semi-authority", path: "/semi-authority" };

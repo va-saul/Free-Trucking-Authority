@@ -11,6 +11,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://freeauthority.com/cart</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://freeauthority.com/logo.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://freeauthority.com/free-authority-setup</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>

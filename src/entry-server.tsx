@@ -18,6 +18,7 @@ import { getRouteSeo } from "./seo";
 export function getAllPrerenderRoutes(): string[] {
   return [
     "/",
+    "/cart",
     "/free-authority-setup",
     "/semi-authority",
     "/hot-shot-authority",
