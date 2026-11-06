@@ -1,9 +1,9 @@
-import { useState } from "react";
 import { Check } from "lucide-react";
 import { type View } from "../brand";
-import InquiryForm from "../components/InquiryForm";
 import SmartLink from "../components/SmartLink";
 import AddToCart from "../shop/AddToCart";
+import { useCart } from "../shop/Cart";
+import { navigateTo } from "../router";
 import { AUTHORITY_PACKAGES } from "../shop/catalog";
 
 type AuthorityKind = "semi-authority" | "hot-shot-authority";
@@ -29,16 +29,16 @@ const packages = [
   },
 ];
 
-export default function AuthorityPage({ kind, onNavigate }: { kind: AuthorityKind; onNavigate: (view: View) => void }) {
-  const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
+export default function AuthorityPage({ kind }: { kind: AuthorityKind; onNavigate: (view: View) => void }) {
+  const { add } = useCart();
   const hotShot = kind === "hot-shot-authority";
   const label = hotShot ? "Hot Shot Authority" : "Semi Authority";
   const products = AUTHORITY_PACKAGES.slice(hotShot ? 3 : 0, hotShot ? 6 : 3);
   const prices = products.map((product) => product.price);
 
-  const choosePackage = (name: string) => {
-    setSelectedPackage(name);
-    requestAnimationFrame(() => document.getElementById("package-inquiry")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  const choosePackage = (id: string) => {
+    add(id);
+    navigateTo("/cart");
   };
 
   return (
@@ -46,6 +46,7 @@ export default function AuthorityPage({ kind, onNavigate }: { kind: AuthorityKin
       <nav className="authority-tabs" aria-label="Authority types">
         <SmartLink to="/semi-authority" aria-current={!hotShot ? "page" : undefined}>Semi Authority</SmartLink>
         <SmartLink to="/hot-shot-authority" aria-current={hotShot ? "page" : undefined}>Hot Shot Authority</SmartLink>
+        <SmartLink to="/box-authority">Box Truck Authority</SmartLink>
       </nav>
       <section className="authority-hero">
         <img src={hotShot ? "/images/hotshot-hero.jpg" : "/images/home-blue-semi.jpg"} alt="" />
@@ -77,7 +78,7 @@ export default function AuthorityPage({ kind, onNavigate }: { kind: AuthorityKin
               <h4>{item.question}</h4>
               <ul>{item.features.map(feature => <li key={feature}><Check aria-hidden="true" /><span>{feature}</span></li>)}</ul>
               <p className="authority-rebate">Full ${prices[index]} Rebate<br /> when qualified</p>
-              <button type="button" onClick={() => choosePackage(item.title)}>{item.button}</button>
+              <button type="button" onClick={() => choosePackage(products[index].id)}>{item.button}</button>
               <AddToCart id={products[index].id} className="authority-add-cart" />
             </article>
           ))}
@@ -93,15 +94,7 @@ export default function AuthorityPage({ kind, onNavigate }: { kind: AuthorityKin
         <SmartLink to="/contact">Free Consultation</SmartLink>
       </section>
       <p className="authority-bottom-note">Application submission is not authorization to haul.</p>
-      {selectedPackage && (
-        <section id="package-inquiry" className="authority-inquiry">
-          <div>
-            <h2>Let's get started</h2>
-            <p>You're interested in {label} — {selectedPackage}. Tell us a little about your business and our team will be in touch.</p>
-            <InquiryForm heading="Request a consultation" defaultService="New Authority Application" packageInterest={`${label} — ${selectedPackage}`} onOpenPrivacy={() => onNavigate("privacy")} />
-          </div>
-        </section>
-      )}
+
     </div>
   );
 }

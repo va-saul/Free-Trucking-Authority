@@ -20,6 +20,33 @@
     </image:image>
   </url>
   <url>
+    <loc>https://freeauthority.com/checkout</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://freeauthority.com/images/home-blue-semi.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://freeauthority.com/box-authority</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://freeauthority.com/images/box-van-hero.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://freeauthority.com/about</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://freeauthority.com/images/home-blue-semi.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://freeauthority.com/free-authority-setup</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>

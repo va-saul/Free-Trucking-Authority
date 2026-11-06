@@ -24,9 +24,9 @@ export default function CartPage() {
             <button type="button" className="cart-clear" onClick={clear}>Clear cart</button>
             {hasMultiplePackages && <p className="cart-warning">You have selected multiple authority packages. Please review whether you need each one with our team.</p>}
             {hasPackage && hasService && <p className="cart-warning">Packages may already include some individual services. Please review your selections with our team to avoid paying twice.</p>}
-            <p className="cart-note">Individual services are shown at standard pricing. Factoring, insurance, and Circle Network eligibility are not applied automatically. Government fees, third-party costs and any applicable taxes are separate.</p>
+            <p className="cart-note">Individual services are shown at standard pricing. Factoring, insurance, and Circle Network eligibility are not applied automatically. Government fees and third-party costs are separate. Tax, refund and cancellation terms should be confirmed with our team.</p>
           </div>
-          <aside className="cart-summary"><h2>Order summary</h2><div><span>Estimated service subtotal</span><strong>{formatPrice(subtotal)}</strong></div><p>Final pricing and eligibility must be confirmed with our team.</p><button type="button" disabled>Checkout unavailable</button><p role="status">Online payments are not available yet. No payment will be collected here.</p><SmartLink to="/contact">Request a free consultation</SmartLink></aside>
+          <aside className="cart-summary"><h2>Order summary</h2><div><span>Estimated service subtotal</span><strong>{formatPrice(subtotal)}</strong></div><p>Final pricing and eligibility must be confirmed with our team.</p><SmartLink to="/checkout" className="cart-review-checkout">Review checkout</SmartLink><p role="status">Online payments are not available yet. No payment will be collected here.</p><SmartLink to="/contact">Request a free consultation</SmartLink></aside>
         </div>
       )}
     </div>

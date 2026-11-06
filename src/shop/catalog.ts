@@ -16,6 +16,7 @@ export const AUTHORITY_PACKAGES: ShopItem[] = [
   { id: "hotshot-authority-only", name: "Hot Shot — Authority Only", description: "Professional authority application", price: 300, type: "package" },
   { id: "hotshot-ein-authority", name: "Hot Shot — EIN + Authority", description: "EIN assistance and authority application", price: 500, type: "package" },
   { id: "hotshot-complete", name: "Hot Shot — LLC + EIN + Authority", description: "LLC, EIN and authority setup", price: 800, type: "package" },
+  { id: "box-complete", name: "Box Truck / Sprinter Van — Complete Setup", description: "11 applicable setup services for your equipment and operation", price: 2887, type: "package" },
 ];
 
 export const SHOP_ITEMS: ShopItem[] = [
