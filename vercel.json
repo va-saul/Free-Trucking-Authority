@@ -3,24 +3,6 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "freeauthority.com" }],
-      "destination": "https://freetruckingauthority.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.freeauthority.com" }],
-      "destination": "https://freetruckingauthority.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.freetruckingauthority.com" }],
-      "destination": "https://freetruckingauthority.com/:path*",
-      "permanent": true
-    },
-    {
       "source": "/setup",
       "destination": "/free-authority-setup",
       "permanent": true

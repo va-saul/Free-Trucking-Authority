@@ -37,7 +37,7 @@ export const BRAND = {
   name: "Trucking Authority University",
   parent: "QP Trucking Solutions",
   domain: "FreeTruckingAuthority.com",
-  siteUrl: "https://freetruckingauthority.com",
+  siteUrl: "https://www.freetruckingauthority.com",
   tagline: "Free education for the paperwork side of trucking",
   phoneDisplay: "833-ROAD-HOG",
   phoneAltDisplay: "833-762-3464",
