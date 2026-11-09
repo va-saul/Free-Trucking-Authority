@@ -27,6 +27,7 @@ import AlreadyApplied from "./pages/AlreadyApplied";
 import Contact from "./pages/Contact";
 import PrivacyPolicy from "./components/PrivacyPolicy";
 import OfferTerms from "./components/OfferTerms";
+import SocialLinks from "./components/SocialLinks";
 
 const NAV_ITEMS: { label: string; view: View; path: string }[] = [
   { label: "Home", view: "home", path: "/" },
@@ -300,6 +301,12 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                     {BRAND.email}
                   </a>
                   <p className="text-gray-500">{BRAND.hours}</p>
+                </div>
+                <div className="mt-6">
+                  <p className="mb-3 text-xs font-bold uppercase tracking-widest text-amber">
+                    Follow Us
+                  </p>
+                  <SocialLinks />
                 </div>
               </div>
 
