@@ -190,7 +190,7 @@ export const CIRCLE_SEO_DATA: PageContentEnrichment = {
     {
       title: "FMCSA Insurance & Financial Responsibility Overview",
       publisher: "FMCSA (U.S. Department of Transportation)",
-      url: "https://www.fmcsa.dot.gov/registration/insurance-requirements",
+      url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
       summary: "Official federal insurance rules for interstate property carriers.",
     },
     {

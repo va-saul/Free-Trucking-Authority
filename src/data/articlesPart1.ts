@@ -7,7 +7,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
     title: "How to Get Your Own Trucking Authority: Step-by-Step Guide",
     metaTitle: "How to Get Your Own Trucking Authority Step by Step",
     metaDescription:
-      "Complete step-by-step guide to getting your own FMCSA motor carrier trucking authority: LLC, IRS EIN, USDOT, MC number, BOC-3, commercial insurance, IRP, and IFTA.",
+      "Get your FMCSA trucking authority step by step: LLC, IRS EIN, USDOT, MC number, BOC-3, commercial insurance, IRP, and IFTA.",
     excerpt:
       "Every step required to go from business formation to an active FMCSA operating authority without costly sequence mistakes or application dismissals.",
     heroImage: "/images/lessons/authority-or-lease-on.jpg",
@@ -163,7 +163,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
     title: "USDOT Number vs. MC Number: Complete Carrier Guide",
     metaTitle: "USDOT Number vs. MC Number: Complete Difference Guide",
     metaDescription:
-      "Clear breakdown of USDOT number vs. MC operating authority number: weight thresholds (10,001+ lbs vs 26,001+ lbs), private vs for-hire carriers, and exempt cargo.",
+      "Compare USDOT and MC numbers: weight thresholds (10,001+ lbs vs. 26,001+ lbs), private vs. for-hire carriers, and exempt cargo.",
     excerpt:
       "Understand when a USDOT safety number stands alone, when interstate operating authority (MC) is mandatory, and how weight and cargo rules interact.",
     heroImage: "/images/lessons/usdot-vs-mc.jpg",
@@ -308,7 +308,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
     title: "What Is a BOC-3 Filing? Process Agents Explained for New Carriers",
     metaTitle: "What Is Form BOC-3? Process Agent Filing Guide for Truckers",
     metaDescription:
-      "Everything motor carriers need to know about Form BOC-3: why FMCSA requires 50-state process agents under 49 CFR 366, electronic filing speed, and avoiding scams.",
+      "Learn why FMCSA requires Form BOC-3 and 50-state process agents under 49 CFR 366, how electronic filing works, and how to avoid scams.",
     excerpt:
       "Why every interstate motor carrier, broker, and freight forwarder needs a BOC-3 on file with FMCSA—and how electronic blanket coverage works.",
     heroImage: "/images/lessons/boc-3-explained.jpg",
@@ -451,9 +451,9 @@ export const ARTICLES_PART_1: WebArticle[] = [
     slug: "commercial-truck-insurance-requirements",
     category: "Insurance & Cash Flow",
     title: "Commercial Truck Insurance Requirements & Filing Guide (BMC-91 / BMC-34)",
-    metaTitle: "Commercial Truck Insurance Requirements & BMC-91 Filing Guide",
+    metaTitle: "Commercial Truck Insurance & BMC-91 Filing Guide",
     metaDescription:
-      "Complete guide to FMCSA commercial truck insurance minimums ($750k–$5M), broker $1M/$100k cargo standards, electronic BMC-91 filings, and ways to keep rates reasonable.",
+      "Learn FMCSA truck insurance minimums ($750k–$5M), broker $1M/$100k cargo standards, electronic BMC-91 filings, and ways to manage rates.",
     excerpt:
       "Decode federal minimum liability schedules, broker cargo expectations, electronic insurer filings, and practical ways new carriers control insurance costs.",
     heroImage: "/images/lessons/insurance-ready.jpg",
@@ -540,14 +540,14 @@ export const ARTICLES_PART_1: WebArticle[] = [
     longKeywords: [
       { keyword: "how long does BMC-91 electronic filing take to show on FMCSA", to: "/articles/activate-pending-trucking-authority-guide" },
       { keyword: "does non-CDL hotshot trucking require $750k or $1M insurance", to: "/university/getting-insurance-ready" },
-      { keyword: "FMCSA official insurance filing requirements table", to: "https://www.fmcsa.dot.gov/registration/insurance-requirements", external: true },
+      { keyword: "FMCSA official insurance filing requirements table", to: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements", external: true },
       { keyword: "49 CFR 387.9 schedule of limits public liability", to: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-387/subpart-A/section-387.9", external: true },
     ],
     externalArticles: [
       {
         title: "FMCSA Insurance Filing Requirements by Authority Type",
         publisher: "FMCSA (U.S. Department of Transportation)",
-        url: "https://www.fmcsa.dot.gov/registration/insurance-requirements",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
         summary: "Official table of BMC-91, BMC-34, and BMC-84/85 requirements.",
       },
       {
@@ -596,7 +596,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
     title: "IFTA Fuel Tax & IRP Apportioned Plates: Complete Setup & Quarterly Guide",
     metaTitle: "IFTA Fuel Tax & IRP Apportioned Plates Guide for Truckers",
     metaDescription:
-      "Understand when your truck needs IRP apportioned plates and an IFTA fuel tax license (26,001+ lbs or 3+ axles interstate), setup steps, and quarterly IFTA due dates.",
+      "Learn when your truck needs IRP plates and an IFTA license (26,001+ lbs or 3+ axles interstate), setup steps, and quarterly due dates.",
     excerpt:
       "How IRP apportioned registration and quarterly IFTA fuel-tax reporting work across all 48 contiguous US states and 10 Canadian provinces.",
     heroImage: "/images/lessons/usdot-vs-mc.jpg",
@@ -738,9 +738,9 @@ export const ARTICLES_PART_1: WebArticle[] = [
     slug: "ucr-mcs-150-form-2290-compliance-guide",
     category: "Tax & Plates",
     title: "UCR Registration, Biennial MCS-150 Update & IRS Form 2290 HVUT Guide",
-    metaTitle: "UCR Registration, MCS-150 Biennial Update & IRS Form 2290 Guide",
+    metaTitle: "UCR, MCS-150 & IRS Form 2290 Compliance Guide",
     metaDescription:
-      "Master the three recurring filings every interstate carrier faces: annual Unified Carrier Registration (UCR), biennial FMCSA Form MCS-150, and IRS Form 2290 HVUT.",
+      "Understand recurring carrier filings: annual Unified Carrier Registration (UCR), biennial FMCSA Form MCS-150, and IRS Form 2290 HVUT.",
     excerpt:
       "Clear rules, exact deadlines, USDOT digit formulas, and weight triggers for UCR, MCS-150, and IRS Heavy Highway Vehicle Use Tax.",
     heroImage: "/images/lessons/compliance-calendar.jpg",

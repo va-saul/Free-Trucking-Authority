@@ -194,7 +194,7 @@ export const LESSONS_PART_1: RichLesson[] = [
       {
         title: "Choose a Business Structure (LLC, Corporation, Sole Proprietorship)",
         publisher: "U.S. Small Business Administration (SBA)",
-        url: "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+        url: "https://www.sba.gov/counseling/launch-your-business/#business-structure",
         summary:
           "Plain-language comparison of liability protection, registration requirements, and tax treatment across US business entities.",
       },
@@ -237,9 +237,9 @@ export const LESSONS_PART_1: RichLesson[] = [
     categoryId: "before-applying",
     categoryTitle: "Before Applying",
     title: "What it really costs to start",
-    metaTitle: "What It Really Costs to Start a Trucking Authority (Full Budget)",
+    metaTitle: "Trucking Authority Startup Costs: Complete Budget",
     metaDescription:
-      "Honest breakdown of trucking company startup costs: LLC, EIN, FMCSA government fees vs. processing fees, insurance down payment, IRP plates, IFTA, and fuel reserves.",
+      "Break down trucking startup costs: LLC, EIN, FMCSA and processing fees, insurance down payments, IRP plates, IFTA, and fuel reserves.",
     summary:
       "A straight look at startup costs — entity, authority, insurance, plates and the deposits nobody warns you about — so you can budget before you commit.",
     heroImage: "/images/lessons/startup-costs.jpg",
@@ -633,7 +633,7 @@ export const LESSONS_PART_1: RichLesson[] = [
     title: "Getting insurance-ready",
     metaTitle: "Commercial Truck Insurance Guide for New Authority Owners",
     metaDescription:
-      "Prepare for commercial truck insurance quotes before applying for authority: FMCSA primary liability minimums, BMC-91 electronic filings, cargo coverage, and rate drivers.",
+      "Prepare for truck insurance quotes before applying for authority: FMCSA liability minimums, BMC-91 filings, cargo coverage, and rate factors.",
     summary:
       "Why insurers ask what they ask, what makes a new carrier look risky, and how to walk into a quote prepared instead of panicked.",
     heroImage: "/images/lessons/insurance-ready.jpg",
@@ -760,7 +760,7 @@ export const LESSONS_PART_1: RichLesson[] = [
       },
       {
         keyword: "FMCSA Insurance Filing Requirements official reference",
-        to: "https://www.fmcsa.dot.gov/registration/insurance-requirements",
+        to: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
         external: true,
       },
       {
@@ -773,7 +773,7 @@ export const LESSONS_PART_1: RichLesson[] = [
       {
         title: "FMCSA Insurance Filing Requirements (BMC-91, BMC-34, Surety Bonds)",
         publisher: "FMCSA (U.S. Department of Transportation)",
-        url: "https://www.fmcsa.dot.gov/registration/insurance-requirements",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
         summary:
           "Official breakdown of public liability and cargo minimums by vehicle weight, passenger capacity, and commodity class.",
       },
@@ -832,7 +832,7 @@ export const LESSONS_PART_1: RichLesson[] = [
     title: "Your paperwork readiness checklist",
     metaTitle: "Trucking Authority Paperwork Checklist (Before You Apply)",
     metaDescription:
-      "Complete pre-application paperwork checklist for new motor carriers: Articles of Organization LLC, IRS EIN letter, physical address, VIN, CDL, and DOT binder records.",
+      "Use this pre-application checklist for new carriers: LLC documents, IRS EIN letter, physical address, VIN, CDL, and DOT compliance records.",
     summary:
       "The documents to have in hand before you touch an application — from your EIN and entity paperwork to vehicle and driver details.",
     heroImage: "/images/lessons/paperwork-checklist.jpg",
@@ -1020,7 +1020,7 @@ export const LESSONS_PART_1: RichLesson[] = [
     categoryId: "getting-ready",
     categoryTitle: "Getting Ready",
     title: "BOC-3, explained",
-    metaTitle: "BOC-3 Filing Explained: What Process Agents Do & Why FMCSA Requires It",
+    metaTitle: "BOC-3 Filing Guide: Process Agents & FMCSA Rules",
     metaDescription:
       "Plain-English guide to Form BOC-3 (Designation of Agents for Service of Process): 49 CFR Part 366 rules, blanket companies, e-filing, and authority activation.",
     summary:

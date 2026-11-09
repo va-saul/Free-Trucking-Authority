@@ -1,4 +1,46 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "freeauthority.com" }],
+      "destination": "https://freetruckingauthority.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.freeauthority.com" }],
+      "destination": "https://freetruckingauthority.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.freetruckingauthority.com" }],
+      "destination": "https://freetruckingauthority.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/setup",
+      "destination": "/free-authority-setup",
+      "permanent": true
+    },
+    {
+      "source": "/circle",
+      "destination": "/circle-network",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/offer-terms",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

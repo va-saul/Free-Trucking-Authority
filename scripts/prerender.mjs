@@ -132,9 +132,57 @@ if (brokenLinks.length > 0) {
 const template = fs.readFileSync(path.join(DIST, "index.html"), "utf-8");
 const authorLabel = `${ssr.BRAND.instructorName}, ${ssr.BRAND.name}`;
 const sitemapEntries = [];
+const seoIssues = [];
+const canonicalUrls = new Set();
+
+// Ahrefs flags titles over 60 characters, descriptions over 160, and thin
+// descriptions. Validate the actual prerender payload on every build so these
+// issues cannot silently return when a lesson or article is edited.
+function validateStructuredData(node, routePath, schemaPath = "jsonLd") {
+  if (!node || typeof node !== "object") return;
+  if (Array.isArray(node)) {
+    node.forEach((item, index) =>
+      validateStructuredData(item, routePath, `${schemaPath}[${index}]`)
+    );
+    return;
+  }
+
+  const types = Array.isArray(node["@type"])
+    ? node["@type"]
+    : [node["@type"]];
+  if (types.includes("Course") && "instructor" in node) {
+    seoIssues.push(
+      `${routePath} ${schemaPath}: instructor belongs on CourseInstance, not Course`
+    );
+  }
+  for (const [key, value] of Object.entries(node)) {
+    validateStructuredData(value, routePath, `${schemaPath}.${key}`);
+  }
+}
 
 for (const routePath of routes) {
   const { appHtml, seo } = ssr.renderRoute(routePath);
+  const expectedCanonical = `${ssr.BRAND.siteUrl}${routePath === "/" ? "" : routePath}`;
+
+  if (seo.title.length > 60) {
+    seoIssues.push(`${routePath}: title is ${seo.title.length} characters (maximum 60)`);
+  }
+  if (seo.description.length < 70 || seo.description.length > 160) {
+    seoIssues.push(
+      `${routePath}: description is ${seo.description.length} characters (required 70–160)`
+    );
+  }
+  if (seo.canonicalUrl !== expectedCanonical) {
+    seoIssues.push(
+      `${routePath}: canonical ${seo.canonicalUrl} does not match ${expectedCanonical}`
+    );
+  }
+  if (canonicalUrls.has(seo.canonicalUrl)) {
+    seoIssues.push(`${routePath}: duplicate canonical ${seo.canonicalUrl}`);
+  }
+  canonicalUrls.add(seo.canonicalUrl);
+  validateStructuredData(seo.jsonLd, routePath);
+
   let html = template
     .replace(
       /<title>[\s\S]*?<\/title>/,
@@ -172,6 +220,11 @@ for (const routePath of routes) {
   });
 }
 
+if (seoIssues.length > 0) {
+  console.error("SEO validation failed:\n" + seoIssues.join("\n"));
+  process.exit(1);
+}
+
 // Generate sitemap.xml, robots.txt, llms.txt, llms-full.txt in BOTH public/ and dist/
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -192,7 +245,7 @@ ${sitemapEntries
 </urlset>
 `;
 
-const robotsTxt = `# Trucking Authority University (FreeAuthority.com) — SEO, AEO & GEO Crawler Policy
+const robotsTxt = `# Trucking Authority University (FreeTruckingAuthority.com) — SEO, AEO & GEO Crawler Policy
 User-agent: *
 Allow: /
 
