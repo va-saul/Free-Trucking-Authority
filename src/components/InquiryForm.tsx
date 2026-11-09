@@ -15,6 +15,7 @@ import {
   TIMEFRAMES,
   US_STATES,
 } from "../brand";
+import SmartLink from "./SmartLink";
 
 /**
  * Website inquiry form (Handbook Step 19).
@@ -446,9 +447,9 @@ export default function InquiryForm({
                 Privacy Policy
               </button>
             ) : (
-              <a href="#/privacy" className="text-amber font-bold hover:underline">
+              <SmartLink to="/privacy-policy" className="text-amber font-bold hover:underline">
                 Privacy Policy
-              </a>
+              </SmartLink>
             )}
             .
           </span>

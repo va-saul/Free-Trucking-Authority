@@ -139,7 +139,7 @@ export const LESSONS_PART_2: RichLesson[] = [
       },
       {
         keyword: "NMFTA official Standard Carrier Alpha Code SCAC overview",
-        to: "https://nmfta.org/scac/",
+        to: "https://scac.nmfta.org/",
         external: true,
       },
     ],
@@ -154,14 +154,14 @@ export const LESSONS_PART_2: RichLesson[] = [
       {
         title: "Standard Carrier Alpha Code (SCAC) Official Guide",
         publisher: "National Motor Freight Traffic Association (NMFTA)",
-        url: "https://nmfta.org/scac/",
+        url: "https://scac.nmfta.org/",
         summary:
           "Industry standard four-letter carrier identification code required for US customs ACE/ACI manifests, ports, rail, and government freight.",
       },
       {
         title: "FMCSA Property Broker Surety Bond ($75,000 BMC-84 / BMC-85) Overview",
         publisher: "FMCSA (U.S. Department of Transportation)",
-        url: "https://www.fmcsa.dot.gov/registration/insurance-requirements",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
         summary:
           "Understand the $75,000 federal broker surety bond/trust requirement that protects motor carriers hauling brokered loads.",
       },
@@ -402,9 +402,9 @@ export const LESSONS_PART_2: RichLesson[] = [
     categoryId: "running-your-company",
     categoryTitle: "Running Your Company",
     title: "Build your compliance calendar",
-    metaTitle: "Annual Trucking Compliance Calendar: IFTA, UCR, Form 2290 & MCS-150",
+    metaTitle: "Annual Trucking Compliance Calendar: IFTA, UCR & 2290",
     metaDescription:
-      "Never miss a motor carrier deadline: complete annual & biennial compliance calendar covering quarterly IFTA fuel tax, IRS Form 2290, UCR, MCS-150, Clearinghouse, and IRP.",
+      "Never miss a carrier deadline: track quarterly IFTA fuel tax, IRS Form 2290, UCR, MCS-150, Clearinghouse, and IRP renewals.",
     summary:
       "UCR, MCS-150, IFTA, Form 2290, renewals — the deadlines that repeat every year, and a simple calendar that keeps them from sneaking up on you.",
     heroImage: "/images/lessons/compliance-calendar.jpg",
@@ -620,7 +620,7 @@ export const LESSONS_PART_2: RichLesson[] = [
     categoryId: "running-your-company",
     categoryTitle: "Running Your Company",
     title: "Understanding the Circle Network offer",
-    metaTitle: "Understanding QP's Circle Network Offer & Processing Fee Tiers",
+    metaTitle: "QP Circle Network Offer & Processing Fee Tiers",
     metaDescription:
       "Plain-English walkthrough of QP Trucking Solutions' three pricing tiers (Standard, 50% Off Factoring/Insurance, and Circle Network waivers) and fine print.",
     summary:
@@ -807,7 +807,7 @@ export const LESSONS_PART_2: RichLesson[] = [
       },
       {
         q: "Can I use Trucking Authority University's lessons to file everything myself?",
-        a: "100% yes! Every lesson, checklist, compliance calendar, and web article on FreeAuthority.com is published freely so you can self-file directly with federal and state agencies if you prefer.",
+        a: "100% yes! Every lesson, checklist, compliance calendar, and web article on FreeTruckingAuthority.com is published freely so you can self-file directly with federal and state agencies if you prefer.",
       },
     ],
   },

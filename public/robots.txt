@@ -1,4 +1,4 @@
-# Trucking Authority University (FreeAuthority.com) — SEO, AEO & GEO Crawler Policy
+# Trucking Authority University (FreeTruckingAuthority.com) — SEO, AEO & GEO Crawler Policy
 User-agent: *
 Allow: /
 
@@ -29,4 +29,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://freeauthority.com/sitemap.xml
+Sitemap: https://freetruckingauthority.com/sitemap.xml

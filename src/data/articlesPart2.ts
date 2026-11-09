@@ -7,7 +7,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     title: "Forming a Trucking LLC, Getting an IRS EIN & Opening a Business Bank Account",
     metaTitle: "Trucking LLC & IRS EIN Setup Guide for Owner-Operators",
     metaDescription:
-      "Why most owner-operators form a Limited Liability Company (LLC) before applying for USDOT/MC authority, how to get an IRS EIN, and keeping corporate veil protection.",
+      "Learn why owner-operators form an LLC before applying for USDOT/MC authority, how to get an IRS EIN, and how to protect the corporate veil.",
     excerpt:
       "Build your authority on a rock-solid legal foundation: home-state LLC formation, registered agents, IRS EIN matching rules, and business banking.",
     heroImage: "/images/lessons/paperwork-checklist.jpg",
@@ -88,7 +88,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     longKeywords: [
       { keyword: "should a trucker open a Wyoming LLC or home state LLC", to: "/university/your-paperwork-readiness-checklist" },
       { keyword: "IRS official online EIN application free portal", to: "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number", external: true },
-      { keyword: "SBA guide to registering your LLC and state requirements", to: "https://www.sba.gov/business-guide/launch-your-business/register-your-business", external: true },
+      { keyword: "SBA guide to registering your LLC and state requirements", to: "https://www.sba.gov/counseling/launch-your-business/#register-business", external: true },
       { keyword: "startup costs for forming a trucking LLC and authority", to: "/articles/trucking-company-startup-costs-breakdown" },
     ],
     externalArticles: [
@@ -101,7 +101,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       {
         title: "Register Your Business — State & Federal Guide",
         publisher: "U.S. Small Business Administration (SBA)",
-        url: "https://www.sba.gov/business-guide/launch-your-business/register-your-business",
+        url: "https://www.sba.gov/counseling/launch-your-business/#register-business",
         summary: "Official SBA guide covering registered agents, Articles of Organization, and state filings.",
       },
     ],
@@ -226,19 +226,19 @@ export const ARTICLES_PART_2: WebArticle[] = [
       { keyword: "how to check broker credit days before booking a load", to: "/university/broker-review-protecting-your-load" },
       { keyword: "how Circle Network waives annual compliance filing fees", to: "/university/understanding-the-circle-network-offer" },
       { keyword: "talk with QP about factoring and fuel discounts", to: "/contact" },
-      { keyword: "FMCSA broker bond protection rules for motor carriers", to: "https://www.fmcsa.dot.gov/registration/insurance-requirements", external: true },
+      { keyword: "FMCSA broker bond protection rules for motor carriers", to: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements", external: true },
     ],
     externalArticles: [
       {
         title: "FMCSA Property Broker Financial Responsibility ($75,000 Bond/Trust)",
         publisher: "FMCSA (U.S. Department of Transportation)",
-        url: "https://www.fmcsa.dot.gov/registration/insurance-requirements",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
         summary: "Federal financial security rules protecting carriers hauling brokered loads.",
       },
       {
         title: "Manage Your Cash Flow — Small Business Guide",
         publisher: "U.S. Small Business Administration (SBA)",
-        url: "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances",
+        url: "https://www.sba.gov/counseling/manage-your-business/#manage-your-finances",
         summary: "Foundational cash-flow management principles for capital-intensive small businesses.",
       },
     ],
@@ -285,7 +285,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     title: "FMCSA New Entrant Safety Audit Checklist, Drug Consortium & Driver Qualification Files",
     metaTitle: "FMCSA New Entrant Safety Audit Checklist (Pass First Time)",
     metaDescription:
-      "Pass your first-year FMCSA New Entrant Safety Audit with zero stress: complete checklist of Driver Qualification Files (49 CFR 391), Drug & Alcohol Consortium, HOS, and vehicle files.",
+      "Pass your first-year FMCSA New Entrant Safety Audit with a checklist for driver files, drug and alcohol testing, HOS, and vehicle records.",
     excerpt:
       "Every folder, form, and automatic-failure trap examiners inspect during your first 12 months on the road—even if you are a solo one-truck owner-operator.",
     heroImage: "/images/lessons/compliance-calendar.jpg",
@@ -432,9 +432,9 @@ export const ARTICLES_PART_2: WebArticle[] = [
     slug: "scac-code-and-broker-packet-guide",
     category: "Insurance & Cash Flow",
     title: "SCAC Codes, Carrier Packets & Vetting Freight Brokers Before Your First Load",
-    metaTitle: "SCAC Code Registration, Carrier Packet & Broker Vetting Guide",
+    metaTitle: "SCAC Code, Carrier Packet & Broker Vetting Guide",
     metaDescription:
-      "When your trucking company needs a Standard Carrier Alpha Code (SCAC), how to assemble a 5-minute digital broker carrier packet, and how to avoid double-broker scams.",
+      "Learn when your trucking company needs a SCAC, how to build a digital broker carrier packet, and how to avoid double-broker scams.",
     excerpt:
       "Win loads faster, unlock port/rail/border freight with a SCAC code, and protect your company against identity spoofing and unpaid miles.",
     heroImage: "/images/lessons/broker-review.jpg",
@@ -513,22 +513,22 @@ export const ARTICLES_PART_2: WebArticle[] = [
       { keyword: "Fee Schedule", to: "/free-authority-setup" },
     ],
     longKeywords: [
-      { keyword: "NMFTA official SCAC code registration portal", to: "https://nmfta.org/scac/", external: true },
+      { keyword: "NMFTA official SCAC code registration portal", to: "https://scac.nmfta.org/", external: true },
       { keyword: "how to spot double brokering scams before signing a rate con", to: "/university/broker-review-protecting-your-load" },
-      { keyword: "U.S. Customs ACE truck manifest SCAC requirements", to: "https://www.cbp.gov/trade/automated/getting-started", external: true },
+      { keyword: "U.S. Customs ACE truck manifest SCAC requirements", to: "https://www.cbp.gov/trade/automated/how-to-use-ace", external: true },
       { keyword: "live FMCSA carrier and broker readiness lookup", to: "/already-applied" },
     ],
     externalArticles: [
       {
         title: "NMFTA Standard Carrier Alpha Code (SCAC) Official Portal",
         publisher: "National Motor Freight Traffic Association",
-        url: "https://nmfta.org/scac/",
+        url: "https://scac.nmfta.org/",
         summary: "Official organization issuing and renewing unique four-letter SCAC identifiers.",
       },
       {
         title: "U.S. Customs & Border Protection — ACE Automated Truck Manifest",
         publisher: "U.S. CBP",
-        url: "https://www.cbp.gov/trade/automated/getting-started",
+        url: "https://www.cbp.gov/trade/automated/how-to-use-ace",
         summary: "Cross-border electronic manifest requirements using SCAC codes.",
       },
     ],
@@ -571,7 +571,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     title: "Trucking Company Startup Costs Breakdown: One-Time Filings, Plates & Working Capital",
     metaTitle: "Trucking Company Startup Costs Breakdown for Owner-Operators",
     metaDescription:
-      "Itemized guide to starting a trucking company under your own authority: government fees, QP processing fees vs waivers, insurance down payment, IRP/IFTA, and cash runway.",
+      "Budget for your own trucking authority: government and processing fees, insurance down payment, IRP/IFTA, and cash runway.",
     excerpt:
       "Plan every dollar before you commit: a transparent item-by-item look at startup registrations, insurance deposits, apportioned plates, and operating reserves.",
     heroImage: "/images/lessons/startup-costs.jpg",
@@ -668,7 +668,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       {
         title: "Calculate Your Startup Costs — Official Business Planning Guide",
         publisher: "U.S. Small Business Administration (SBA)",
-        url: "https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs",
+        url: "https://www.sba.gov/counseling/plan-your-business/#startup-costs",
         summary: "Framework for calculating one-time launch outlays vs. multi-month working capital runway.",
       },
       {
@@ -719,9 +719,9 @@ export const ARTICLES_PART_2: WebArticle[] = [
     slug: "activate-pending-trucking-authority-guide",
     category: "Authority Filings",
     title: "Already Applied for Authority? Why FMCSA Authorities Sit Pending & How to Activate Fast",
-    metaTitle: "Why Your MC Trucking Authority Is Still Pending & How to Activate It",
+    metaTitle: "MC Authority Still Pending? How to Activate It",
     metaDescription:
-      "Submitted your FMCSA application and stuck at NOT AUTHORIZED? Diagnose missing BOC-3 filings, rejected BMC-91 insurance e-filings, name mismatches, and the 21-day window.",
+      "Stuck at NOT AUTHORIZED after applying to FMCSA? Diagnose missing BOC-3 filings, rejected BMC-91 insurance, name mismatches, and the 21-day wait.",
     excerpt:
       "Already filed your USDOT/MC application and wondering why you still can't book loads? Fix the four exact bottlenecks that freeze pending applications.",
     heroImage: "/images/lessons/boc-3-explained.jpg",

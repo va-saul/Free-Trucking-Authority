@@ -132,7 +132,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     ];
 
     return {
-      title: `${lesson.metaTitle} | ${BRAND.name}`,
+      title: lesson.metaTitle,
       description: lesson.metaDescription,
       keywords,
       canonicalPath: path,
@@ -198,7 +198,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     ];
 
     return {
-      title: `${article.metaTitle} | ${BRAND.name}`,
+      title: article.metaTitle,
       description: article.metaDescription,
       keywords,
       canonicalPath: path,
@@ -257,9 +257,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
       ...UNIVERSITY_SEO_DATA.longKeywords.map((k) => k.keyword),
     ];
     return {
-      title: `University Lesson Library — Free Trucking Authority Course | ${BRAND.name}`,
+      title: "Free Trucking Authority Course & Lesson Library",
       description:
-        "Explore 10 free illustrated lessons across 4 stages of trucking ownership: Before Applying, Getting Ready, First Load, and Running Your Company—with rich FAQs and guides.",
+        "Explore 10 free trucking lessons in 4 stages: Before Applying, Getting Ready, First Load, and Running Your Company, with illustrated guides and FAQs.",
       keywords,
       canonicalPath: "/university",
       canonicalUrl,
@@ -280,12 +280,12 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
             description:
               "Free 10-lesson practical curriculum covering authority vs. lease-on, startup budgeting, USDOT vs. MC, insurance readiness, BOC-3 filings, getting paid, broker vetting, and annual compliance.",
             provider: { "@id": `${SITE_URL}/#organization` },
-            instructor: { "@id": `${SITE_URL}/#instructor` },
             isAccessibleForFree: true,
             hasCourseInstance: {
               "@type": "CourseInstance",
               courseMode: "online",
               inLanguage: "en-US",
+              instructor: { "@id": `${SITE_URL}/#instructor` },
             },
             hasPart: ALL_LESSONS.map((l, idx) => ({
               "@type": "LearningResource",
@@ -305,9 +305,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "articles") {
     const canonicalUrl = `${SITE_URL}/articles`;
     return {
-      title: `Trucking Authority Web Articles & Compliance Guides | ${BRAND.name}`,
+      title: "Trucking Authority Articles & Compliance Guides",
       description:
-        "Read 12 in-depth motor carrier guides covering USDOT vs. MC numbers, BOC-3 process agents, commercial truck insurance, IFTA & IRP plates, Form 2290, UCR, safety audits, and factoring.",
+        "Read 12 motor carrier guides on USDOT and MC numbers, BOC-3, truck insurance, IFTA and IRP, Form 2290, UCR, safety audits, and factoring.",
       keywords: ALL_ARTICLES.map((a) => a.title),
       canonicalPath: "/articles",
       canonicalUrl,
@@ -346,7 +346,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     const canonicalUrl = `${SITE_URL}${route.path}`;
     return {
       title: `${name} | ${BRAND.name}`,
-      description: route.kind === "about" ? "Meet the team helping trucking companies navigate authority setup and business services." : route.kind === "box-authority" ? "Explore the complete setup package for box trucks, sprinter vans and miscellaneous equipment." : "Review your selected trucking authority services.",
+      description: route.kind === "about" ? "Meet the QP team helping trucking companies navigate authority setup, compliance filings, factoring, insurance, and business services." : route.kind === "box-authority" ? "Explore authority setup for box trucks, sprinter vans, and miscellaneous equipment, including package contents, processing fees, and eligibility details." : "Review your selected trucking authority services, package details, processing fees, and acknowledgments before checkout is enabled.",
       keywords: [name, "trucking authority"], canonicalPath: route.path, canonicalUrl,
       ogType: "website", ogImage: `${SITE_URL}/images/${route.kind === "box-authority" ? "box-van-hero.jpg" : "home-blue-semi.jpg"}`,
       jsonLd: { "@context": "https://schema.org", "@graph": [...baseEntities, buildBreadcrumb([{ name: "Home", path: "/" }, { name, path: route.path }])] },
@@ -355,7 +355,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
 
   if (route.kind === "cart") {
     const canonicalUrl = `${SITE_URL}/cart`;
-    return { title: `Your Cart | ${BRAND.name}`, description: "Review selected trucking services and packages.", keywords: ["cart", "trucking services"], canonicalPath: "/cart", canonicalUrl, ogType: "website", ogImage: `${SITE_URL}${BRAND.logoImage}`, jsonLd: { "@context": "https://schema.org", "@graph": [...baseEntities, buildBreadcrumb([{ name: "Home", path: "/" }, { name: "Cart", path: "/cart" }])] } };
+    return { title: `Your Cart | ${BRAND.name}`, description: "Review selected trucking services and packages, compare processing fees, remove items, and continue to the order review page.", keywords: ["cart", "trucking services"], canonicalPath: "/cart", canonicalUrl, ogType: "website", ogImage: `${SITE_URL}${BRAND.logoImage}`, jsonLd: { "@context": "https://schema.org", "@graph": [...baseEntities, buildBreadcrumb([{ name: "Home", path: "/" }, { name: "Cart", path: "/cart" }])] } };
   }
 
   if (route.kind === "semi-authority" || route.kind === "hot-shot-authority") {
@@ -384,9 +384,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "setup") {
     const canonicalUrl = `${SITE_URL}/free-authority-setup`;
     return {
-      title: `Free Authority Setup & Published Processing Fee Schedule | ${BRAND.name}`,
+      title: "Trucking Authority Setup & Processing Fee Schedule",
       description:
-        "Transparent QP processing fee schedule across Standard, 50% Off Factoring/Insurance, and Circle Network tiers for LLC, EIN, USDOT/MC, BOC-3, IRP, IFTA, UCR, and Form 2290.",
+        "Compare QP processing fees for LLC, EIN, USDOT/MC, BOC-3, IRP, IFTA, UCR, and Form 2290 across Standard, Factoring/Insurance, and Circle tiers.",
       keywords: [
         ...SETUP_SEO_DATA.shortKeywords.map((k) => k.keyword),
         ...SETUP_SEO_DATA.longKeywords.map((k) => k.keyword),
@@ -429,9 +429,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "circle") {
     const canonicalUrl = `${SITE_URL}/circle-network`;
     return {
-      title: `Circle Network — Waived Compliance Processing Fees & Fuel Discounts | ${BRAND.parent}`,
+      title: "Circle Network Fee Waivers & Fuel Discounts",
       description:
-        "Learn how carriers who factor with QP and insure through a preferred vendor qualify for Circle Network—waiving most published compliance processing fees plus fuel discounts.",
+        "Learn how QP factoring and preferred insurance qualify carriers for Circle Network, with most compliance processing fees waived plus fuel discounts.",
       keywords: [
         ...CIRCLE_SEO_DATA.shortKeywords.map((k) => k.keyword),
         ...CIRCLE_SEO_DATA.longKeywords.map((k) => k.keyword),
@@ -457,9 +457,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "already-applied") {
     const canonicalUrl = `${SITE_URL}/already-applied`;
     return {
-      title: `Already Applied? Free Live USDOT & MC Readiness Check | ${BRAND.name}`,
+      title: "Free USDOT & MC Authority Readiness Check",
       description:
-        "Already submitted your FMCSA authority application? Check your live USDOT or MC record free—verify MCS-150 status, BOC-3, BMC-91 insurance, UCR, and New Entrant audit readiness.",
+        "Submitted your FMCSA application? Check your USDOT or MC record free and review MCS-150 status, BOC-3, BMC-91 insurance, UCR, and audit readiness.",
       keywords: [
         ...ALREADY_APPLIED_SEO_DATA.shortKeywords.map((k) => k.keyword),
         ...ALREADY_APPLIED_SEO_DATA.longKeywords.map((k) => k.keyword),
@@ -497,7 +497,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "contact") {
     const canonicalUrl = `${SITE_URL}/contact`;
     return {
-      title: `Contact & Free Authority Consultation (${BRAND.phoneDisplay}) | ${BRAND.name}`,
+      title: `Free Trucking Authority Consultation | ${BRAND.phoneDisplay}`,
       description:
         "Speak with a real QP Trucking Solutions specialist at 833-ROAD-HOG (833-762-3464) or request a free authority consultation across all 50 US states and DC.",
       keywords: [
@@ -531,7 +531,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     const canonicalUrl = `${SITE_URL}/privacy-policy`;
     return {
       title: `Privacy Policy | ${BRAND.name}`,
-      description: `Read the ${BRAND.name} and ${BRAND.parent} Privacy Policy: what inquiry details we collect, how consent and opt-out work, and how we protect carrier information.`,
+      description: "Read our Privacy Policy to learn what inquiry details we collect, how contact consent and opt-out work, and how QP protects carrier information.",
       keywords: ["Privacy Policy", BRAND.name, BRAND.parent],
       canonicalPath: "/privacy-policy",
       canonicalUrl,
@@ -553,7 +553,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "offer-terms") {
     const canonicalUrl = `${SITE_URL}/offer-terms`;
     return {
-      title: `Offer Terms & Fee Waiver Conditions | ${BRAND.name}`,
+      title: "Offer Terms & Fee Waiver Conditions",
       description: `Review published Offer Terms for ${BRAND.parent}: Standard, Factoring/Insurance, and Circle Network eligibility rules and separate government agency fees.`,
       keywords: ["Offer Terms", "Circle Network terms", BRAND.parent],
       canonicalPath: "/offer-terms",
@@ -575,9 +575,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
 
   // Home route "/"
   return {
-    title: `${BRAND.name} — Free Trucking Authority Education | Powered by ${BRAND.parent}`,
+    title: `${BRAND.name} | Free Authority Education`,
     description:
-      "Free lessons, step-by-step guides, and live USDOT/MC readiness checks for prospective and active authority owners. Transparent filing help from QP Trucking Solutions; Circle Network waives most processing fees (government fees separate).",
+      "Learn trucking authority with free lessons, guides, and live USDOT/MC readiness checks. Explore transparent filing help from QP; government fees are separate.",
     keywords: [
       ...HOME_SEO_DATA.shortKeywords.map((k) => k.keyword),
       ...HOME_SEO_DATA.longKeywords.map((k) => k.keyword),
