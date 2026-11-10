@@ -18,6 +18,7 @@ import About from "./pages/About";
 import { CartProvider, useCart } from "./shop/Cart";
 import AuthorityPage from "./pages/AuthorityPage";
 import FreeAuthoritySetup from "./pages/FreeAuthoritySetup";
+import AuthorityAging from "./pages/AuthorityAging";
 import CircleNetwork from "./pages/CircleNetwork";
 import University from "./pages/University";
 import LessonDetail from "./pages/LessonDetail";
@@ -32,6 +33,7 @@ import SocialLinks from "./components/SocialLinks";
 const NAV_ITEMS: { label: string; view: View; path: string }[] = [
   { label: "Home", view: "home", path: "/" },
   { label: "Free Authority Setup", view: "setup", path: "/free-authority-setup" },
+  { label: "Authority Aging", view: "authority-aging", path: "/authority-aging-setup" },
   { label: "Circle Network", view: "circle", path: "/circle-network" },
   { label: "University", view: "university", path: "/university" },
   { label: "Articles", view: "articles", path: "/articles" },
@@ -122,8 +124,8 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                 </div>
 
                 {/* Desktop nav */}
-                <div className="hidden 2xl:flex items-center space-x-5 shrink-0">
-                  <div className="flex space-x-4 xl:space-x-5">
+                <div className="hidden 2xl:flex items-center space-x-4 shrink-0">
+                  <div className="flex space-x-3 xl:space-x-4">
                     {NAV_ITEMS.slice(1).map((item) => (
                       <SmartLink
                         key={item.view}
@@ -245,6 +247,8 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                 <AuthorityPage kind={route.kind} onNavigate={navigate} />
               ) : route.kind === "setup" ? (
                 <FreeAuthoritySetup onNavigate={navigate} />
+              ) : route.kind === "authority-aging" ? (
+                <AuthorityAging onNavigate={navigate} />
               ) : route.kind === "circle" ? (
                 <CircleNetwork onNavigate={navigate} />
               ) : route.kind === "university" ? (
@@ -409,6 +413,14 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                       className="hover:text-white transition-colors"
                     >
                       Processing Fee Schedule
+                    </SmartLink>
+                  </li>
+                  <li>
+                    <SmartLink
+                      to="/authority-aging-setup"
+                      className="hover:text-white transition-colors"
+                    >
+                      Authority Aging Setup ($500)
                     </SmartLink>
                   </li>
                   <li>

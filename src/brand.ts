@@ -23,6 +23,7 @@ export type View =
   | "box-authority"
   | "about"
   | "setup"
+  | "authority-aging"
   | "semi-authority"
   | "hot-shot-authority"
   | "circle"

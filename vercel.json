@@ -8,6 +8,11 @@
       "permanent": true
     },
     {
+      "source": "/authority-aging",
+      "destination": "/authority-aging-setup",
+      "permanent": true
+    },
+    {
       "source": "/circle",
       "destination": "/circle-network",
       "permanent": true

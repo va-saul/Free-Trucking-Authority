@@ -86,6 +86,24 @@ export default function FreeAuthoritySetup({
         </p>
       </div>
 
+      {/* Authority Aging cross-link */}
+      <SmartLink
+        to="/authority-aging-setup"
+        className="group flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-navy text-white rounded-3xl px-6 py-5 mb-14 hover:bg-navy/95 transition-colors"
+      >
+        <span className="text-sm md:text-base">
+          <span className="text-amber font-black uppercase tracking-widest text-xs block mb-1">
+            Authority Aging Setup · $500 flat
+          </span>
+          Waiting out the 90-day broker minimum? Get the FMCSA authority
+          application plus an insurance quote in one flat-fee setup.
+        </span>
+        <span className="inline-flex items-center gap-2 font-black text-amber whitespace-nowrap">
+          See what&apos;s included
+          <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+        </span>
+      </SmartLink>
+
       {/* How it works */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
         {[
