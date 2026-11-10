@@ -114,6 +114,7 @@ for (const svc of ssr.SERVICES) {
 for (const enrichment of [
   ssr.HOME_SEO_DATA,
   ssr.SETUP_SEO_DATA,
+  ssr.AUTHORITY_AGING_SEO_DATA,
   ssr.CIRCLE_SEO_DATA,
   ssr.UNIVERSITY_SEO_DATA,
   ssr.ALREADY_APPLIED_SEO_DATA,
@@ -211,6 +212,7 @@ for (const routePath of routes) {
         ? "1.0"
         : routePath === "/university" ||
             routePath === "/free-authority-setup" ||
+            routePath === "/authority-aging-setup" ||
             routePath === "/articles"
           ? "0.9"
           : routePath.startsWith("/university/") ||
@@ -294,6 +296,7 @@ const llmsTxt = `# ${ssr.BRAND.name} (Powered by ${ssr.BRAND.parent})
 ## Core Pages
 - [Home](${ssr.BRAND.siteUrl}/): Program overview, offer terms in plain language, instructor intro, FAQs, consultation request
 - [Free Authority Setup & Fee Schedule](${ssr.BRAND.siteUrl}/free-authority-setup): Complete 14-service QP processing fee schedule across all 3 tiers
+- [Authority Aging Setup](${ssr.BRAND.siteUrl}/authority-aging-setup): Flat $500 FMCSA authority application plus a commercial insurance quote, so a new MC can age past the 90-day broker minimum
 - [Circle Network](${ssr.BRAND.siteUrl}/circle-network): How factoring + preferred insurance waives most compliance processing fees
 - [University Lesson Library](${ssr.BRAND.siteUrl}/university): 10 illustrated lessons across 4 stages
 - [Web Articles & Guides](${ssr.BRAND.siteUrl}/articles): 12 in-depth regulatory and operational guides

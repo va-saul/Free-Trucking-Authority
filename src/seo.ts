@@ -3,6 +3,7 @@ import { ALL_ARTICLES, getArticleBySlug } from "./data/articles";
 import { ALL_LESSONS, getLessonBySlug } from "./data/lessons";
 import {
   ALREADY_APPLIED_SEO_DATA,
+  AUTHORITY_AGING_SEO_DATA,
   CIRCLE_SEO_DATA,
   CONTACT_SEO_DATA,
   HOME_SEO_DATA,
@@ -421,6 +422,50 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
             },
           },
           buildFaqSchema(SETUP_SEO_DATA.faqs),
+        ],
+      },
+    };
+  }
+
+  if (route.kind === "authority-aging") {
+    const canonicalUrl = `${SITE_URL}/authority-aging-setup`;
+    return {
+      title: "Authority Aging Setup — $500 FMCSA Filing & Quote",
+      description:
+        "Age a new MC authority past the 90-day broker blockade for a flat $500. Includes the FMCSA authority application and a commercial insurance quote.",
+      keywords: [
+        ...AUTHORITY_AGING_SEO_DATA.shortKeywords.map((k) => k.keyword),
+        ...AUTHORITY_AGING_SEO_DATA.longKeywords.map((k) => k.keyword),
+      ],
+      canonicalPath: "/authority-aging-setup",
+      canonicalUrl,
+      ogType: "website",
+      ogImage: `${SITE_URL}/images/lessons/authority-or-lease-on.jpg`,
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@graph": [
+          ...baseEntities,
+          buildBreadcrumb([
+            { name: "Home", path: "/" },
+            { name: "Authority Aging Setup", path: "/authority-aging-setup" },
+          ]),
+          {
+            "@type": "Service",
+            name: "Authority Aging Setup",
+            serviceType: "FMCSA authority application and commercial insurance quote",
+            description:
+              "A flat-fee setup that files a motor carrier authority application and provides a commercial insurance quote so a new MC authority can age past the 90-day broker minimum.",
+            provider: { "@id": `${SITE_URL}/#parent-org` },
+            areaServed: "US",
+            offers: {
+              "@type": "Offer",
+              price: "500",
+              priceCurrency: "USD",
+              description:
+                "QP processing fee only. Government filing fees and insurance premiums are separate.",
+            },
+          },
+          buildFaqSchema(AUTHORITY_AGING_SEO_DATA.faqs),
         ],
       },
     };

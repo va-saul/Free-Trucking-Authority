@@ -441,3 +441,95 @@ export const CONTACT_SEO_DATA: PageContentEnrichment = {
     },
   ],
 };
+
+export const AUTHORITY_AGING_SEO_DATA: PageContentEnrichment = {
+  shortKeywords: [
+    { keyword: "Free Authority Setup", to: "/free-authority-setup" },
+    {
+      keyword: "Commercial Truck Insurance",
+      to: "/articles/commercial-truck-insurance-requirements",
+    },
+    {
+      keyword: "Activate Pending Authority",
+      to: "/articles/activate-pending-trucking-authority-guide",
+    },
+    { keyword: "BOC-3 Process Agent", to: "/articles/boc-3-process-agent-filing-guide" },
+    {
+      keyword: "Startup Cost Breakdown",
+      to: "/articles/trucking-company-startup-costs-breakdown",
+    },
+    { keyword: "Circle Network", to: "/circle-network" },
+  ],
+  longKeywords: [
+    {
+      keyword: "why brokers require 90 days of active MC authority",
+      to: "/articles/activate-pending-trucking-authority-guide",
+    },
+    {
+      keyword: "how much commercial truck insurance costs a brand-new authority",
+      to: "/articles/commercial-truck-insurance-requirements",
+    },
+    {
+      keyword: "own authority vs leasing on to a carrier while it ages",
+      to: "/university/authority-or-lease-on",
+    },
+    {
+      keyword: "what it costs to start a one-truck authority before the first load",
+      to: "/articles/trucking-company-startup-costs-breakdown",
+    },
+    {
+      keyword: "FMCSA authority application steps and required filings",
+      to: "/articles/how-to-get-trucking-authority",
+    },
+  ],
+  externalArticles: [
+    {
+      title: "Get Authority to Operate (MC Number) — Official FMCSA Guide",
+      publisher: "FMCSA (U.S. Department of Transportation)",
+      url: "https://www.fmcsa.dot.gov/registration/get-mc-number-authority-operate",
+      summary:
+        "The federal rules and direct filing option for motor carrier operating authority.",
+    },
+    {
+      title: "FMCSA Registration & Licensing Portal",
+      publisher: "FMCSA (U.S. Department of Transportation)",
+      url: "https://www.fmcsa.dot.gov/registration",
+      summary:
+        "Where USDOT numbers, operating authority and biennial updates are filed and verified.",
+    },
+  ],
+  faqs: [
+    {
+      q: "What exactly does the $500 Authority Aging Setup include?",
+      a: "Two deliverables: your FMCSA authority application, prepared and submitted for you, and a commercial insurance quote built around what your operation needs today. Government filing fees and insurance premiums are separate and are not part of the $500.",
+    },
+    {
+      q: "Why do brokers and insurance companies care how old an authority is?",
+      a: "Many major freight brokers and insurance companies want to see an authority that has been active for at least 90 days, and some prefer a full year. A brand-new MC number can be turned away for loads or coverage until it has that history.",
+    },
+    {
+      q: "Do I have to quit my job or park the truck while my authority ages?",
+      a: "No. The point of the setup is to let the authority age in the background while you keep your day job or lease on to another carrier. Your own lease, insurance and compliance obligations still apply while you do.",
+    },
+    {
+      q: "Is insurance included in the $500?",
+      a: "No. The fee covers the FMCSA authority application and an insurance quote. Any policy you choose is a separate premium paid to the insurance carrier, and coverage is subject to underwriting and eligibility.",
+    },
+    {
+      q: "Will my authority be accepted by every broker once it is 90 days old?",
+      a: "No. Broker and insurer requirements vary, and we cannot guarantee that a specific broker, shipper or underwriter will accept your authority. Aging past 90 days clears a common minimum requirement — it does not lock in approval.",
+    },
+    {
+      q: "How is the setup kept affordable?",
+      a: "We use the most affordable legal filing and coverage structure available for your situation, and we walk you through it on your consultation call. We don't publish the method because it depends on your operation; what you are paying for is the FMCSA authority application and the insurance quote.",
+    },
+    {
+      q: "What isn't included in the flat fee?",
+      a: "Government filing fees, insurance premiums, dispatch, factoring, bookkeeping and ongoing compliance management are not included. Authority also remains subject to FMCSA and state compliance rules while it ages.",
+    },
+    {
+      q: "Can I file the authority application myself instead?",
+      a: "Yes. You can file directly with FMCSA at any time — QP Trucking Solutions is a private third-party provider, not a government agency, and the free guides on this site explain the filings whether you self-file or hire us.",
+    },
+  ],
+};

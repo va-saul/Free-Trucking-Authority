@@ -19,8 +19,19 @@ export const AUTHORITY_PACKAGES: ShopItem[] = [
   { id: "box-complete", name: "Box Truck / Sprinter Van — Complete Setup", description: "11 applicable setup services for your equipment and operation", price: 2887, type: "package" },
 ];
 
+/** Flat-fee Authority Aging Setup: FMCSA authority application + insurance quote. */
+export const AUTHORITY_AGING_SETUP: ShopItem = {
+  id: "authority-aging-setup",
+  name: "Authority Aging Setup",
+  description:
+    "FMCSA authority application plus a commercial insurance quote — $500 flat QP fee",
+  price: 500,
+  type: "service",
+};
+
 export const SHOP_ITEMS: ShopItem[] = [
   ...AUTHORITY_PACKAGES,
+  AUTHORITY_AGING_SETUP,
   ...SERVICES.map((service): ShopItem => ({
     id: `service-${service.id}`,
     name: service.name,

@@ -45,6 +45,9 @@ interface InquiryFormProps {
   onOpenPrivacy?: () => void;
 }
 
+/** Offer-specific interests that are not part of the published filing schedule. */
+const EXTRA_SERVICES = ["Authority Aging Setup ($500 flat)"];
+
 interface FormState {
   name: string;
   email: string;
@@ -385,6 +388,29 @@ export default function InquiryForm({
               >
                 <span className="flex items-center justify-between">
                   {s.name}
+                  {checked && <CheckCircle2 className="w-4 h-4 text-amber flex-shrink-0" />}
+                </span>
+              </button>
+            );
+          })}
+          {EXTRA_SERVICES.map((name) => {
+            const checked = form.services.includes(name);
+            return (
+              <button
+                type="button"
+                key={name}
+                onClick={() => toggleService(name)}
+                aria-pressed={checked}
+                className={`text-left text-sm px-3 py-2.5 rounded-xl border transition-all ${
+                  checked
+                    ? "bg-amber/10 border-amber text-navy font-bold"
+                    : onDark
+                      ? "bg-white/5 border-white/20 text-gray-300 hover:border-white/40"
+                      : "bg-gray-50 border-gray-200 text-gray-600 hover:border-navy/30"
+                }`}
+              >
+                <span className="flex items-center justify-between">
+                  {name}
                   {checked && <CheckCircle2 className="w-4 h-4 text-amber flex-shrink-0" />}
                 </span>
               </button>

@@ -6,6 +6,7 @@ import { ALL_ARTICLES, INLINE_KEYWORD_LINKS } from "./data/articles";
 import { ALL_LESSONS } from "./data/lessons";
 import {
   ALREADY_APPLIED_SEO_DATA,
+  AUTHORITY_AGING_SEO_DATA,
   CIRCLE_SEO_DATA,
   CONTACT_SEO_DATA,
   HOME_SEO_DATA,
@@ -23,6 +24,7 @@ export function getAllPrerenderRoutes(): string[] {
     "/box-authority",
     "/about",
     "/free-authority-setup",
+    "/authority-aging-setup",
     "/semi-authority",
     "/hot-shot-authority",
     "/circle-network",
@@ -58,6 +60,7 @@ export {
   INLINE_KEYWORD_LINKS,
   HOME_SEO_DATA,
   SETUP_SEO_DATA,
+  AUTHORITY_AGING_SEO_DATA,
   CIRCLE_SEO_DATA,
   UNIVERSITY_SEO_DATA,
   ALREADY_APPLIED_SEO_DATA,
