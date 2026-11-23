@@ -11,6 +11,9 @@ export interface PageContentEnrichment {
 export const HOME_SEO_DATA: PageContentEnrichment = {
   shortKeywords: [
     { keyword: "Trucking Authority Guide", to: "/articles/how-to-get-trucking-authority" },
+    { keyword: "Trucking Authority Cost", to: "/articles/trucking-authority-cost-guide" },
+    { keyword: "Own Authority vs Lease On", to: "/articles/own-authority-vs-lease-on-guide" },
+    { keyword: "Hot Shot Authority Setup", to: "/articles/hot-shot-authority-setup-guide" },
     { keyword: "USDOT vs MC Number", to: "/articles/usdot-vs-mc-number-guide" },
     { keyword: "BOC-3 Process Agent", to: "/articles/boc-3-process-agent-filing-guide" },
     { keyword: "Commercial Truck Insurance", to: "/articles/commercial-truck-insurance-requirements" },
@@ -41,6 +44,18 @@ export const HOME_SEO_DATA: PageContentEnrichment = {
     {
       keyword: "quarterly IFTA fuel tax, annual UCR, and biennial MCS-150 calendar",
       to: "/university/build-your-compliance-calendar",
+    },
+    {
+      keyword: "best hot shot authority setup for non-CDL owner-operators",
+      to: "/articles/hot-shot-authority-setup-guide",
+    },
+    {
+      keyword: "trucking compliance calendar with IFTA UCR MCS-150 and Form 2290 deadlines",
+      to: "/articles/trucking-compliance-calendar-guide",
+    },
+    {
+      keyword: "should I get my own MC number or lease on to a carrier first",
+      to: "/articles/own-authority-vs-lease-on-guide",
     },
     {
       keyword: "how freight factoring and preferred insurance waive compliance fees",
@@ -87,6 +102,8 @@ export const HOME_SEO_DATA: PageContentEnrichment = {
 export const SETUP_SEO_DATA: PageContentEnrichment = {
   shortKeywords: [
     { keyword: "Step-by-Step Authority Guide", to: "/articles/how-to-get-trucking-authority" },
+    { keyword: "Authority Cost Breakdown", to: "/articles/trucking-authority-cost-guide" },
+    { keyword: "Compliance Deadline Calendar", to: "/articles/trucking-compliance-calendar-guide" },
     { keyword: "Startup Cost Breakdown", to: "/articles/trucking-company-startup-costs-breakdown" },
     { keyword: "LLC & IRS EIN Guide", to: "/articles/trucking-llc-and-ein-setup-guide" },
     { keyword: "BOC-3 Process Agent", to: "/articles/boc-3-process-agent-filing-guide" },
@@ -265,7 +282,7 @@ export const UNIVERSITY_SEO_DATA: PageContentEnrichment = {
       to: "/articles/new-entrant-dot-safety-audit-checklist",
     },
     {
-      keyword: "browse all 12 in-depth trucking authority web articles",
+      keyword: "browse all 16 in-depth trucking authority web articles",
       to: "/articles",
     },
   ],

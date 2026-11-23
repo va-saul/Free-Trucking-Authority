@@ -332,7 +332,7 @@ function AppContent({ initialPath }: { initialPath?: string }) {
                       to="/articles"
                       className="hover:text-white transition-colors"
                     >
-                      All Web Articles (12)
+                      All Web Articles (16)
                     </SmartLink>
                   </li>
                   <li>

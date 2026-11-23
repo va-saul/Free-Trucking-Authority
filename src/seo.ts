@@ -308,7 +308,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     return {
       title: "Trucking Authority Articles & Compliance Guides",
       description:
-        "Read 12 motor carrier guides on USDOT and MC numbers, BOC-3, truck insurance, IFTA and IRP, Form 2290, UCR, safety audits, and factoring.",
+        "Read 16 motor carrier guides on USDOT and MC numbers, authority costs, BOC-3, insurance, IFTA and IRP, Form 2290, UCR, safety audits, and factoring.",
       keywords: ALL_ARTICLES.map((a) => a.title),
       canonicalPath: "/articles",
       canonicalUrl,
@@ -337,6 +337,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
               })),
             },
           },
+          buildFaqSchema(UNIVERSITY_SEO_DATA.faqs),
         ],
       },
     };

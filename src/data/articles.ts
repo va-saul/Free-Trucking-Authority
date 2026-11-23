@@ -1,8 +1,13 @@
 import type { WebArticle } from "./types";
 import { ARTICLES_PART_1 } from "./articlesPart1";
 import { ARTICLES_PART_2 } from "./articlesPart2";
+import { ARTICLES_PART_3 } from "./articlesPart3";
 
-export const ALL_ARTICLES: WebArticle[] = [...ARTICLES_PART_1, ...ARTICLES_PART_2];
+export const ALL_ARTICLES: WebArticle[] = [
+  ...ARTICLES_PART_1,
+  ...ARTICLES_PART_2,
+  ...ARTICLES_PART_3,
+];
 
 export const ARTICLE_CATEGORIES = [
   "All Topics",
@@ -84,6 +89,41 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     title: "IRP Apportioned Plates & IFTA Guide",
   },
   {
+    phrase: "how much to start a trucking company",
+    to: "/articles/trucking-authority-cost-guide",
+    title: "How Much Does Trucking Authority Cost? Complete Fee Breakdown",
+  },
+  {
+    phrase: "trucking authority cost",
+    to: "/articles/trucking-authority-cost-guide",
+    title: "Trucking Authority Cost: Government Fees vs Processing Fees",
+  },
+  {
+    phrase: "MC authority fees",
+    to: "/articles/trucking-authority-cost-guide",
+    title: "MC Authority Fees Explained by Tier",
+  },
+  {
+    phrase: "own authority vs lease on",
+    to: "/articles/own-authority-vs-lease-on-guide",
+    title: "Own Authority vs. Lease On: Full Comparison",
+  },
+  {
+    phrase: "owner operator lease vs own authority",
+    to: "/articles/own-authority-vs-lease-on-guide",
+    title: "Owner-Operator Lease vs Own Authority Comparison",
+  },
+  {
+    phrase: "hot shot trucking authority",
+    to: "/articles/hot-shot-authority-setup-guide",
+    title: "Hot Shot Trucking Authority Setup Guide",
+  },
+  {
+    phrase: "hot shot mc number requirements",
+    to: "/articles/hot-shot-authority-setup-guide",
+    title: "Hot Shot MC Number Requirements Checklist",
+  },
+  {
     phrase: "operating authority",
     to: "/articles/how-to-get-trucking-authority",
     title: "How to Get Your Own Trucking Operating Authority",
@@ -92,6 +132,21 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     phrase: "trucking authority",
     to: "/articles/how-to-get-trucking-authority",
     title: "Step-by-Step Trucking Authority Guide",
+  },
+  {
+    phrase: "best trucking factoring",
+    to: "/articles/freight-factoring-vs-quick-pay-guide",
+    title: "Best Freight Factoring for New Authorities & Owner Operators",
+  },
+  {
+    phrase: "factoring companies for owner operators",
+    to: "/articles/freight-factoring-vs-quick-pay-guide",
+    title: "Factoring Companies for Owner Operators Compared",
+  },
+  {
+    phrase: "freight factoring for new carriers",
+    to: "/articles/freight-factoring-vs-quick-pay-guide",
+    title: "Freight Factoring for New Carriers Explained",
   },
   {
     phrase: "freight factoring",
@@ -124,14 +179,64 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     title: "Trucking Company Startup Costs Breakdown",
   },
   {
+    phrase: "what is a boc-3",
+    to: "/articles/boc-3-process-agent-filing-guide",
+    title: "What Is Form BOC-3? Process Agents Explained",
+  },
+  {
+    phrase: "process agent trucking",
+    to: "/articles/boc-3-process-agent-filing-guide",
+    title: "Trucking Process Agent (Form BOC-3) Guide",
+  },
+  {
     phrase: "process agent",
     to: "/articles/boc-3-process-agent-filing-guide",
     title: "Form BOC-3 Process Agent Guide",
   },
   {
+    phrase: "do I need both USDOT and MC",
+    to: "/articles/usdot-vs-mc-number-guide",
+    title: "Do You Need Both a USDOT and MC Number?",
+  },
+  {
+    phrase: "usdot number requirements",
+    to: "/articles/usdot-vs-mc-number-guide",
+    title: "USDOT Number Requirements for Motor Carriers",
+  },
+  {
     phrase: "USDOT number",
     to: "/articles/usdot-vs-mc-number-guide",
     title: "USDOT Number vs. MC Number Complete Guide",
+  },
+  {
+    phrase: "should I get my own MC number",
+    to: "/articles/how-to-get-trucking-authority",
+    title: "Should You Get Your Own MC Number? Decision Guide",
+  },
+  {
+    phrase: "get your MC number",
+    to: "/articles/usdot-vs-mc-number-guide",
+    title: "How to Get an MC Number (Operating Authority)",
+  },
+  {
+    phrase: "get MC number",
+    to: "/articles/usdot-vs-mc-number-guide",
+    title: "How to Get an MC Number (Operating Authority)",
+  },
+  {
+    phrase: "mc authority not authorized",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "Why MC Authority Shows Not Authorized & How to Activate",
+  },
+  {
+    phrase: "mc number not active",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "My MC Number Is Not Active — Activation Fixes",
+  },
+  {
+    phrase: "fmcsa authority pending",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "FMCSA Authority Pending: What It Means & How to Fix It",
   },
   {
     phrase: "MC number",
@@ -154,6 +259,16 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     title: "Broker Quick-Pay vs. Freight Factoring Comparison",
   },
   {
+    phrase: "MCS-150 biennial update",
+    to: "/articles/trucking-compliance-calendar-guide",
+    title: "MCS-150 Biennial Update Deadline Calendar",
+  },
+  {
+    phrase: "MCS-150 update",
+    to: "/articles/trucking-compliance-calendar-guide",
+    title: "When Is My MCS-150 Update Due?",
+  },
+  {
     phrase: "MCS-150",
     to: "/articles/ucr-mcs-150-form-2290-compliance-guide",
     title: "Biennial Form MCS-150 Update Schedule Guide",
@@ -167,6 +282,21 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     phrase: "BOC-3",
     to: "/articles/boc-3-process-agent-filing-guide",
     title: "What Is Form BOC-3? Process Agents Explained",
+  },
+  {
+    phrase: "IFTA quarterly filing",
+    to: "/articles/trucking-compliance-calendar-guide",
+    title: "IFTA Quarterly Filing Deadlines Calendar",
+  },
+  {
+    phrase: "trucking compliance calendar",
+    to: "/articles/trucking-compliance-calendar-guide",
+    title: "Trucking Compliance Calendar: All Recurring Deadlines",
+  },
+  {
+    phrase: "compliance calendar",
+    to: "/articles/trucking-compliance-calendar-guide",
+    title: "Build Your Trucking Compliance Calendar",
   },
   {
     phrase: "IFTA",
@@ -187,6 +317,16 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     phrase: "IRP",
     to: "/articles/ifta-and-irp-plates-guide",
     title: "International Registration Plan (IRP) Plates Guide",
+  },
+  {
+    phrase: "UCR renewal deadline",
+    to: "/articles/trucking-compliance-calendar-guide",
+    title: "UCR Renewal Deadline & Power-Unit Bracket Rules",
+  },
+  {
+    phrase: "UCR renewal",
+    to: "/articles/ucr-mcs-150-form-2290-compliance-guide",
+    title: "Unified Carrier Registration (UCR) Renewal Guide",
   },
   {
     phrase: "UCR",

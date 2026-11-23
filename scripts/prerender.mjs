@@ -299,7 +299,7 @@ const llmsTxt = `# ${ssr.BRAND.name} (Powered by ${ssr.BRAND.parent})
 - [Authority Aging Setup](${ssr.BRAND.siteUrl}/authority-aging-setup): Flat $500 FMCSA authority application plus a commercial insurance quote, so a new MC can age past the 90-day broker minimum
 - [Circle Network](${ssr.BRAND.siteUrl}/circle-network): How factoring + preferred insurance waives most compliance processing fees
 - [University Lesson Library](${ssr.BRAND.siteUrl}/university): 10 illustrated lessons across 4 stages
-- [Web Articles & Guides](${ssr.BRAND.siteUrl}/articles): 12 in-depth regulatory and operational guides
+- [Web Articles & Guides](${ssr.BRAND.siteUrl}/articles): 16 in-depth regulatory and operational guides
 - [Already Applied — Free Readiness Check](${ssr.BRAND.siteUrl}/already-applied): Live public FMCSA SAFER & Census lookup tool
 - [Contact](${ssr.BRAND.siteUrl}/contact): Free consultation across all 50 US states and DC
 

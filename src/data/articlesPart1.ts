@@ -97,6 +97,8 @@ export const ARTICLES_PART_1: WebArticle[] = [
     ],
     longKeywords: [
       { keyword: "own authority vs lease-on launch decision lesson", to: "/university/authority-or-lease-on" },
+      { keyword: "get mc number", to: "/articles/usdot-vs-mc-number-guide" },
+      { keyword: "start trucking authority step by step", to: "/university/your-paperwork-readiness-checklist" },
       { keyword: "how long does it take for MC authority to go active", to: "/articles/activate-pending-trucking-authority-guide" },
       { keyword: "paperwork checklist before applying for trucking authority", to: "/university/your-paperwork-readiness-checklist" },
       { keyword: "FMCSA New Entrant Safety Audit first-year checklist", to: "/articles/new-entrant-dot-safety-audit-checklist" },
@@ -277,6 +279,14 @@ export const ARTICLES_PART_1: WebArticle[] = [
     ],
     faqs: [
       {
+        q: "Do I need both a USDOT number and an MC number?",
+        a: "Usually yes. A USDOT number registers your company for federal safety tracking, while an MC number grants for-hire operating authority to haul regulated freight across state lines. If you book brokered loads as an interstate motor carrier, brokers will almost always verify both. Intrastate-only operations may follow different state rules, so confirm what your home state requires.",
+      },
+      {
+        q: "What are the basic USDOT number requirements for a motor carrier?",
+        a: "You need a legal business entity (or to register as a sole proprietor), a mailing address, a process agent designation (Form BOC-3) once authority is sought, and active insurance filings where required. Your USDOT record must also stay current with a biennial MCS-150 update. Run your number through our free Readiness Check to see exactly what your public record currently shows.",
+      },
+      {
         q: "Is an MC number the same thing as a USDOT number?",
         a: "No. Your USDOT number identifies your company for safety inspections, audits, and fleet census data, whereas your MC number represents interstate for-hire operating authority. Most for-hire interstate trucking companies carry both numbers.",
       },
@@ -395,6 +405,8 @@ export const ARTICLES_PART_1: WebArticle[] = [
       { keyword: "Circle Free BOC-3", to: "/circle-network" },
     ],
     longKeywords: [
+      { keyword: "what is a boc-3 and why does my authority need one", to: "/articles/activate-pending-trucking-authority-guide" },
+      { keyword: "process agent trucking filing explained for new carriers", to: "/university/boc-3-explained" },
       { keyword: "why is my MC number still pending after filing BOC-3", to: "/articles/activate-pending-trucking-authority-guide" },
       { keyword: "49 CFR Part 366 process agent blanket filing requirements", to: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-366", external: true },
       { keyword: "official FMCSA list of registered process agents", to: "https://www.fmcsa.dot.gov/registration/process-agents", external: true },
@@ -421,6 +433,10 @@ export const ARTICLES_PART_1: WebArticle[] = [
       "commercial-truck-insurance-requirements",
     ],
     faqs: [
+      {
+        q: "What is a BOC-3 filing and why does my trucking authority need one?",
+        a: "Form BOC-3 designates a process agent in each state who can accept legal documents on your company's behalf. FMCSA requires an electronically transmitted BOC-3 from an authorized blanket agent before interstate operating authority can be activated, so without it your MC stays stuck at NOT AUTHORIZED no matter how clean the rest of your application is.",
+      },
       {
         q: "How soon after applying for an MC number should I file my BOC-3?",
         a: "Within the first few days of submitting your MC application—or right alongside your insurance binding—so your BOC-3 is already sitting at 'YES' on FMCSA before your ~21-day vetting period finishes.",
@@ -682,6 +698,8 @@ export const ARTICLES_PART_1: WebArticle[] = [
       { keyword: "USDOT Weight Thresholds", to: "/articles/usdot-vs-mc-number-guide" },
     ],
     longKeywords: [
+      { keyword: "ifta quarterly filing deadlines april july october january", to: "/articles/trucking-compliance-calendar-guide" },
+      { keyword: "annual ifta license and decal renewal deadline", to: "/articles/trucking-compliance-calendar-guide" },
       { keyword: "do trucks under 26000 lbs need IFTA stickers or IRP plates", to: "/articles/usdot-vs-mc-number-guide" },
       { keyword: "how IFTA fuel tax net pre-tax pump price calculation works", to: "/university/build-your-compliance-calendar" },
       { keyword: "International Registration Plan IRP Inc official carrier guide", to: "https://www.irponline.org/", external: true },
@@ -708,6 +726,10 @@ export const ARTICLES_PART_1: WebArticle[] = [
       "usdot-vs-mc-number-guide",
     ],
     faqs: [
+      {
+        q: "When are the quarterly IFTA filing deadlines?",
+        a: "IFTA returns are due the last day of the month following each calendar quarter: April 30, July 31, October 31, and January 31. File even when you owe zero, because a skipped 'zero' quarter is still treated as a late filing in many jurisdictions.",
+      },
       {
         q: "Does a 26,000-pound GVWR box truck with 2 axles need IRP plates or IFTA?",
         a: "No, as long as the vehicle has only two axles, its gross weight and registered gross weight are 26,000 pounds or less (NOT 26,001+), and it is not towing a trailer pushing combined weight over 26,000 pounds. If you cross 26,000 pounds or add a third power-unit axle in interstate travel, IRP and IFTA apply.",
@@ -818,6 +840,8 @@ export const ARTICLES_PART_1: WebArticle[] = [
       { keyword: "Fee Schedule", to: "/free-authority-setup" },
     ],
     longKeywords: [
+      { keyword: "ucr renewal deadline and bracket fees by power unit count", to: "/articles/trucking-compliance-calendar-guide" },
+      { keyword: "mcs-150 update frequency and change triggers explained", to: "/articles/trucking-compliance-calendar-guide" },
       { keyword: "do Florida and New Jersey interstate truckers still need UCR", to: "/university/build-your-compliance-calendar" },
       { keyword: "official UCR Plan national registration portal", to: "https://plan.ucr.gov/", external: true },
       { keyword: "IRS Form 2290 official instructions and weight categories", to: "https://www.irs.gov/forms-pubs/about-form-2290", external: true },
@@ -850,6 +874,10 @@ export const ARTICLES_PART_1: WebArticle[] = [
       "usdot-vs-mc-number-guide",
     ],
     faqs: [
+      {
+        q: "What is the UCR renewal deadline for interstate carriers?",
+        a: "UCR registration renews annually and must be completed before January 1 of the registration year, with the government bracket fee set by your power-unit count. Operating without a current UCR is a fast way to fail a scale-house inspection and get blocked by brokers — QP's published processing fee for the filing is $199 Standard, $99 Discounted, or Free in Circle.",
+      },
       {
         q: "Does updating Form MCS-150 early reset my two-year clock?",
         a: "Filing an accurate MCS-150 updates your " +
