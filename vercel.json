@@ -26,6 +26,16 @@
       "source": "/terms",
       "destination": "/offer-terms",
       "permanent": true
+    },
+    {
+      "source": "/what-is-free-trucking-authority",
+      "destination": "/articles/what-is-free-trucking-authority",
+      "permanent": true
+    },
+    {
+      "source": "/free-trucking-authority",
+      "destination": "/articles/what-is-free-trucking-authority",
+      "permanent": true
     }
   ],
   "rewrites": [

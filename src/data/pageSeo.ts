@@ -11,6 +11,7 @@ export interface PageContentEnrichment {
 export const HOME_SEO_DATA: PageContentEnrichment = {
   shortKeywords: [
     { keyword: "Trucking Authority Guide", to: "/articles/how-to-get-trucking-authority" },
+    { keyword: "What Is Free Trucking Authority?", to: "/articles/what-is-free-trucking-authority" },
     { keyword: "Trucking Authority Cost", to: "/articles/trucking-authority-cost-guide" },
     { keyword: "Own Authority vs Lease On", to: "/articles/own-authority-vs-lease-on-guide" },
     { keyword: "Hot Shot Authority Setup", to: "/articles/hot-shot-authority-setup-guide" },
@@ -25,6 +26,14 @@ export const HOME_SEO_DATA: PageContentEnrichment = {
     { keyword: "SCAC & Broker Packet", to: "/articles/scac-code-and-broker-packet-guide" },
   ],
   longKeywords: [
+    {
+      keyword: "what is free trucking authority and what does 'free' really cover",
+      to: "/articles/what-is-free-trucking-authority",
+    },
+    {
+      keyword: "is a USDOT number free while MC operating authority costs a federal fee",
+      to: "/articles/what-is-free-trucking-authority",
+    },
     {
       keyword: "how to start a trucking company with your own authority step by step",
       to: "/articles/how-to-get-trucking-authority",
@@ -84,6 +93,10 @@ export const HOME_SEO_DATA: PageContentEnrichment = {
   ],
   faqs: [
     ...FAQS,
+    {
+      q: "What is free trucking authority?",
+      a: "Free trucking authority usually means one of two things: a USDOT number, which FMCSA assigns at no charge, or a filing/factoring service that waives its own processing fee when applying for your MC operating authority. The federal authority itself is never free — FMCSA charges a non-refundable registration fee per authority type — and insurance, UCR, plates, and fuel are always separate.",
+    },
     {
       q: "What is the exact difference between a USDOT number and an MC operating authority number?",
       a: "A USDOT number identifies your company for safety inspections, crash data, and fleet census tracking, whereas an MC operating authority number grants legal permission to haul regulated freight for hire across state lines. Most interstate owner-operators booking brokered loads need both numbers active.",
@@ -282,7 +295,7 @@ export const UNIVERSITY_SEO_DATA: PageContentEnrichment = {
       to: "/articles/new-entrant-dot-safety-audit-checklist",
     },
     {
-      keyword: "browse all 16 in-depth trucking authority web articles",
+      keyword: "browse all 17 in-depth trucking authority web articles",
       to: "/articles",
     },
   ],

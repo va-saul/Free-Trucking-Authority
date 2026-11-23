@@ -89,6 +89,21 @@ export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }
     title: "IRP Apportioned Plates & IFTA Guide",
   },
   {
+    phrase: "free trucking authority",
+    to: "/articles/what-is-free-trucking-authority",
+    title: "What Is Free Trucking Authority? Plain Definition & Real Cost",
+  },
+  {
+    phrase: "operating authority certificate",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "Your Operating Authority Certificate & MC Authority Letter",
+  },
+  {
+    phrase: "MC authority letter",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "How to Read Your MC Authority Letter & Certificate",
+  },
+  {
     phrase: "how much to start a trucking company",
     to: "/articles/trucking-authority-cost-guide",
     title: "How Much Does Trucking Authority Cost? Complete Fee Breakdown",

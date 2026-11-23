@@ -16,7 +16,7 @@
 - [Authority Aging Setup](https://www.freetruckingauthority.com/authority-aging-setup): Flat $500 FMCSA authority application plus a commercial insurance quote, so a new MC can age past the 90-day broker minimum
 - [Circle Network](https://www.freetruckingauthority.com/circle-network): How factoring + preferred insurance waives most compliance processing fees
 - [University Lesson Library](https://www.freetruckingauthority.com/university): 10 illustrated lessons across 4 stages
-- [Web Articles & Guides](https://www.freetruckingauthority.com/articles): 16 in-depth regulatory and operational guides
+- [Web Articles & Guides](https://www.freetruckingauthority.com/articles): 17 in-depth regulatory and operational guides
 - [Already Applied — Free Readiness Check](https://www.freetruckingauthority.com/already-applied): Live public FMCSA SAFER & Census lookup tool
 - [Contact](https://www.freetruckingauthority.com/contact): Free consultation across all 50 US states and DC
 
@@ -49,6 +49,7 @@
 - [Own Authority vs. Lease On: Which Trucking Path Pays More?](https://www.freetruckingauthority.com/articles/own-authority-vs-lease-on-guide): The first financial decision every new owner-operator faces, compared honestly: own MC authority or lease on to an established carrier — pay, paperwork, risk, and timing.
 - [Hot Shot Trucking Authority Setup: MC Number Requirements & Start-Up Steps](https://www.freetruckingauthority.com/articles/hot-shot-authority-setup-guide): Everything a non-CDL hot shot owner needs to launch under an own MC number: requirements, insurance minimums, filings, plates, and realistic costs.
 - [Trucking Compliance Calendar: IFTA, MCS-150, UCR & Form 2290 Deadlines](https://www.freetruckingauthority.com/articles/trucking-compliance-calendar-guide): One calendar that catches every recurring trucking deadline — quarterly IFTA, annual UCR, biennial MCS-150, Form 2290, testing programs, and the new-entrant audit window.
+- [What Is Free Trucking Authority? Plain Definition & What It Really Costs](https://www.freetruckingauthority.com/articles/what-is-free-trucking-authority): The phrase everyone searches and nobody defines cleanly: what 'free trucking authority' means, what is actually free, what still costs money, and how 'free processing' offers really work.
 
 ## Complete Reference
 - [Full LLM Knowledge Index](https://www.freetruckingauthority.com/llms-full.txt)

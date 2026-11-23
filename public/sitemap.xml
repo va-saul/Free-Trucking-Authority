@@ -344,6 +344,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.freetruckingauthority.com/articles/what-is-free-trucking-authority</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/usdot-vs-mc.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.freetruckingauthority.com/already-applied</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
