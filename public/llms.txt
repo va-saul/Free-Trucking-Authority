@@ -16,7 +16,7 @@
 - [Authority Aging Setup](https://www.freetruckingauthority.com/authority-aging-setup): Flat $500 FMCSA authority application plus a commercial insurance quote, so a new MC can age past the 90-day broker minimum
 - [Circle Network](https://www.freetruckingauthority.com/circle-network): How factoring + preferred insurance waives most compliance processing fees
 - [University Lesson Library](https://www.freetruckingauthority.com/university): 10 illustrated lessons across 4 stages
-- [Web Articles & Guides](https://www.freetruckingauthority.com/articles): 12 in-depth regulatory and operational guides
+- [Web Articles & Guides](https://www.freetruckingauthority.com/articles): 16 in-depth regulatory and operational guides
 - [Already Applied — Free Readiness Check](https://www.freetruckingauthority.com/already-applied): Live public FMCSA SAFER & Census lookup tool
 - [Contact](https://www.freetruckingauthority.com/contact): Free consultation across all 50 US states and DC
 
@@ -45,6 +45,10 @@
 - [SCAC Codes, Carrier Packets & Vetting Freight Brokers Before Your First Load](https://www.freetruckingauthority.com/articles/scac-code-and-broker-packet-guide): Win loads faster, unlock port/rail/border freight with a SCAC code, and protect your company against identity spoofing and unpaid miles.
 - [Trucking Company Startup Costs Breakdown: One-Time Filings, Plates & Working Capital](https://www.freetruckingauthority.com/articles/trucking-company-startup-costs-breakdown): Plan every dollar before you commit: a transparent item-by-item look at startup registrations, insurance deposits, apportioned plates, and operating reserves.
 - [Already Applied for Authority? Why FMCSA Authorities Sit Pending & How to Activate Fast](https://www.freetruckingauthority.com/articles/activate-pending-trucking-authority-guide): Already filed your USDOT/MC application and wondering why you still can't book loads? Fix the four exact bottlenecks that freeze pending applications.
+- [How Much Does Trucking Authority Cost? Complete Fee Breakdown](https://www.freetruckingauthority.com/articles/trucking-authority-cost-guide): A transparent dollar-by-dollar look at what trucking authority really costs — and which fees you control, which you don't, and which tier can waive them.
+- [Own Authority vs. Lease On: Which Trucking Path Pays More?](https://www.freetruckingauthority.com/articles/own-authority-vs-lease-on-guide): The first financial decision every new owner-operator faces, compared honestly: own MC authority or lease on to an established carrier — pay, paperwork, risk, and timing.
+- [Hot Shot Trucking Authority Setup: MC Number Requirements & Start-Up Steps](https://www.freetruckingauthority.com/articles/hot-shot-authority-setup-guide): Everything a non-CDL hot shot owner needs to launch under an own MC number: requirements, insurance minimums, filings, plates, and realistic costs.
+- [Trucking Compliance Calendar: IFTA, MCS-150, UCR & Form 2290 Deadlines](https://www.freetruckingauthority.com/articles/trucking-compliance-calendar-guide): One calendar that catches every recurring trucking deadline — quarterly IFTA, annual UCR, biennial MCS-150, Form 2290, testing programs, and the new-entrant audit window.
 
 ## Complete Reference
 - [Full LLM Knowledge Index](https://www.freetruckingauthority.com/llms-full.txt)

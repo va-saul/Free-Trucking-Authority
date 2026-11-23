@@ -223,6 +223,9 @@ export const ARTICLES_PART_2: WebArticle[] = [
       { keyword: "Fee Schedule", to: "/free-authority-setup" },
     ],
     longKeywords: [
+      { keyword: "best trucking factoring companies compared for new authorities", to: "/circle-network" },
+      { keyword: "factoring companies for owner operators with no hauling history", to: "/circle-network" },
+      { keyword: "freight factoring for new carriers and startup authorities explained", to: "/articles/trucking-company-startup-costs-breakdown" },
       { keyword: "how to check broker credit days before booking a load", to: "/university/broker-review-protecting-your-load" },
       { keyword: "how Circle Network waives annual compliance filing fees", to: "/university/understanding-the-circle-network-offer" },
       { keyword: "talk with QP about factoring and fuel discounts", to: "/contact" },
@@ -253,6 +256,14 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "commercial-truck-insurance-requirements",
     ],
     faqs: [
+      {
+        q: "Which freight factoring company is best for a brand-new trucking authority?",
+        a: "The 'best' choice depends on your loads and cash cycle. Compare the advance rate versus the reserve, whether the agreement is recourse or non-recourse, minimum volume requirements, how quickly the reserve releases, and whether the factor verifies brokered loads. QP publishes its factoring offer transparently and pairs it with Circle Network processing-fee waivers for qualifying carriers.",
+      },
+      {
+        q: "What should a new authority compare before signing a factoring agreement?",
+        a: "Look beyond the headline percentage: contract length and exit fees, notice-of-assignment requirements, which brokers are already approved, reserve hold periods, and what happens when a broker pays late. A slightly higher rate with better reserve terms often beats a cheap rate full of traps.",
+      },
       {
         q: "Does factoring hurt my personal credit score to apply?",
         a: "Factoring underwriting focuses primarily on the creditworthiness of the freight brokers and shippers paying your invoices—not turning your freight receivables into a bank loan.",
@@ -370,6 +381,8 @@ export const ARTICLES_PART_2: WebArticle[] = [
       { keyword: "Fee Schedule", to: "/free-authority-setup" },
     ],
     longKeywords: [
+      { keyword: "fmcsa new entrant audit checklist for first year carriers", to: "/university/build-your-compliance-calendar" },
+      { keyword: "what is the fmcsa new entrant program and do I have to join", to: "/already-applied" },
       { keyword: "FMCSA official Motor Carrier Safety Planner online handbook", to: "https://csa.fmcsa.dot.gov/safetyplanner/", external: true },
       { keyword: "49 CFR 385.321 automatic failure safety audit violations list", to: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-385/subpart-D/section-385.321", external: true },
       { keyword: "FMCSA Drug and Alcohol Clearinghouse official portal", to: "https://clearinghouse.fmcsa.dot.gov/", external: true },
@@ -402,6 +415,10 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "commercial-truck-insurance-requirements",
     ],
     faqs: [
+      {
+        q: "What is the FMCSA New Entrant Program, and do all new carriers have to join?",
+        a: "Every new interstate USDOT registrant enters FMCSA's 18-month New Entrant Safety Assurance Program automatically — there is no opt-out. A Safety Audit is typically scheduled within your first 12 months and checks driver qualification files, drug & alcohol testing records, hours-of-service logs, vehicle maintenance, and insurance filings.",
+      },
       {
         q: "Can I use an old pre-employment drug test from my previous trucking job for my new authority?",
         a: "Generally NO—as a newly formed motor carrier employing yourself under a brand-new USDOT number, take a fresh DOT pre-employment drug screen under your new company's C/TPA consortium account and have the verified negative result IN HAND before operating in commerce.",
@@ -659,6 +676,8 @@ export const ARTICLES_PART_2: WebArticle[] = [
       { keyword: "Freight Factoring Cash Flow", to: "/articles/freight-factoring-vs-quick-pay-guide" },
     ],
     longKeywords: [
+      { keyword: "trucking authority cost breakdown for a new one-truck carrier", to: "/articles/trucking-authority-cost-guide" },
+      { keyword: "mc authority fees vs government filing fees explained", to: "/articles/trucking-authority-cost-guide" },
       { keyword: "understanding the Circle Network fee waiver lesson", to: "/university/understanding-the-circle-network-offer" },
       { keyword: "own authority vs leasing on financial comparison", to: "/university/authority-or-lease-on" },
       { keyword: "request a custom startup filing consultation with QP", to: "/contact" },
@@ -689,6 +708,10 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "freight-factoring-vs-quick-pay-guide",
     ],
     faqs: [
+      {
+        q: "How much does trucking authority itself cost, separate from the truck and insurance?",
+        a: "The filing side is usually the smallest bucket. Statutory government charges include your state LLC filing fee, FMCSA's registration fee, the UCR bracket fee, IRS Form 2290 if your truck is 55,000+ lbs, and state IRP/IFTA charges; optional QP processing fees run from $99 to $499 per service at Standard rates, half that for factoring or insurance clients, and mostly waived in Circle Network.",
+      },
       {
         q: "Why don't you publish a single flat '$X total' startup cost across every trucker?",
         a: "Because commercial insurance down payments vary heavily by state, driving record, truck value, and radius, and state LLC / IRP plate fees vary across all 50 states—quoting a fake universal flat number misleads drivers. Instead, we publish every single QP processing fee to the dollar and walk through your exact state and truck profile in a free consultation.",
@@ -800,6 +823,9 @@ export const ARTICLES_PART_2: WebArticle[] = [
       { keyword: "IFTA & IRP Setup", to: "/articles/ifta-and-irp-plates-guide" },
     ],
     longKeywords: [
+      { keyword: "why does my mc authority still say not authorized after applying", to: "/already-applied" },
+      { keyword: "my mc number is not active weeks after my fmcsa application", to: "/already-applied" },
+      { keyword: "what does fmcsa authority pending mean on safer", to: "/articles/how-to-get-trucking-authority" },
       { keyword: "check my USDOT or MC number live status free", to: "/already-applied" },
       { keyword: "FMCSA official Licensing and Insurance L&I public lookup", to: "https://li-public.fmcsa.dot.gov/", external: true },
       { keyword: "FMCSA SAFER Company Snapshot official carrier search", to: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx", external: true },
@@ -830,6 +856,14 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "new-entrant-dot-safety-audit-checklist",
     ],
     faqs: [
+      {
+        q: "What does 'FMCSA authority pending' actually mean?",
+        a: "It means your application has been accepted and docket numbers assigned, but your interstate operating authority has not yet been granted. Authority becomes active only after the mandatory vetting/protest window closes and both an electronic Form BOC-3 and an electronic insurer Form BMC-91 appear on your FMCSA Licensing & Insurance record.",
+      },
+      {
+        q: "Why does my MC authority say NOT AUTHORIZED after I already applied?",
+        a: "Almost always one of four gaps: the vetting window is still running, no process agent has transmitted Form BOC-3, your insurer has not posted the electronic BMC-91 (or it was rejected for a legal-name mismatch), or FMCSA requested identity verification that went unanswered. Run your number through our free Readiness Check and compare what L&I shows, then fix the specific missing item.",
+      },
       {
         q: "Can I book a load on Day 19 of vetting if both BOC-3 and insurance already show ON FILE?",
         a: "Wait until your authority officially transitions to ACTIVE and your Grant Letter is issued! Even with BOC-3 and insurance posted, hauling interstate regulated freight before FMCSA officially grants active authority violates federal law and brokers won't dispatch an inactive MC.",

@@ -308,6 +308,42 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.freetruckingauthority.com/articles/trucking-authority-cost-guide</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/startup-costs.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.freetruckingauthority.com/articles/own-authority-vs-lease-on-guide</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/authority-or-lease-on.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.freetruckingauthority.com/articles/hot-shot-authority-setup-guide</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/home-hotshot.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.freetruckingauthority.com/articles/trucking-compliance-calendar-guide</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/compliance-calendar.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.freetruckingauthority.com/already-applied</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
