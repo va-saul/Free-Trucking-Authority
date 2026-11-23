@@ -16,7 +16,7 @@
 - [Authority Aging Setup](https://www.freetruckingauthority.com/authority-aging-setup): Flat $500 FMCSA authority application plus a commercial insurance quote, so a new MC can age past the 90-day broker minimum
 - [Circle Network](https://www.freetruckingauthority.com/circle-network): How factoring + preferred insurance waives most compliance processing fees
 - [University Lesson Library](https://www.freetruckingauthority.com/university): 10 illustrated lessons across 4 stages
-- [Web Articles & Guides](https://www.freetruckingauthority.com/articles): 16 in-depth regulatory and operational guides
+- [Web Articles & Guides](https://www.freetruckingauthority.com/articles): 17 in-depth regulatory and operational guides
 - [Already Applied — Free Readiness Check](https://www.freetruckingauthority.com/already-applied): Live public FMCSA SAFER & Census lookup tool
 - [Contact](https://www.freetruckingauthority.com/contact): Free consultation across all 50 US states and DC
 
@@ -49,6 +49,7 @@
 - [Own Authority vs. Lease On: Which Trucking Path Pays More?](https://www.freetruckingauthority.com/articles/own-authority-vs-lease-on-guide): The first financial decision every new owner-operator faces, compared honestly: own MC authority or lease on to an established carrier — pay, paperwork, risk, and timing.
 - [Hot Shot Trucking Authority Setup: MC Number Requirements & Start-Up Steps](https://www.freetruckingauthority.com/articles/hot-shot-authority-setup-guide): Everything a non-CDL hot shot owner needs to launch under an own MC number: requirements, insurance minimums, filings, plates, and realistic costs.
 - [Trucking Compliance Calendar: IFTA, MCS-150, UCR & Form 2290 Deadlines](https://www.freetruckingauthority.com/articles/trucking-compliance-calendar-guide): One calendar that catches every recurring trucking deadline — quarterly IFTA, annual UCR, biennial MCS-150, Form 2290, testing programs, and the new-entrant audit window.
+- [What Is Free Trucking Authority? Plain Definition & What It Really Costs](https://www.freetruckingauthority.com/articles/what-is-free-trucking-authority): The phrase everyone searches and nobody defines cleanly: what 'free trucking authority' means, what is actually free, what still costs money, and how 'free processing' offers really work.
 
 ## Complete Reference
 - [Full LLM Knowledge Index](https://www.freetruckingauthority.com/llms-full.txt)
@@ -132,3 +133,6 @@ To start hot shot trucking under your own authority, you generally need a busine
 
 ### Trucking Compliance Calendar: IFTA, MCS-150, UCR & Form 2290 Deadlines (https://www.freetruckingauthority.com/articles/trucking-compliance-calendar-guide)
 A trucking compliance calendar tracks five recurring deadlines: (1) IFTA quarterly fuel-tax returns, due the last day of the month after each quarter ends — April 30, July 31, October 31, and January 31; (2) annual IFTA license and decal renewal before December 31; (3) annual UCR registration renewal before January 1, with the bracket fee set by your power-unit count; (4) IRS Form 2290 for vehicles at 55,000 lbs taxable gross weight or more, filed each July 1–August 31 window (or the month after first highway use); and (5) the FMCSA MCS-150 biennial update, due every two years plus whenever your legal name, address, or fleet details change. Add your drug-and-alcohol consortium renewal and your new-entrant safety-audit window, and you have the whole year mapped.
+
+### What Is Free Trucking Authority? Plain Definition & What It Really Costs (https://www.freetruckingauthority.com/articles/what-is-free-trucking-authority)
+Free trucking authority usually refers to one of two things: (1) a USDOT number, which FMCSA assigns at no charge, or (2) a filing or factoring service that waives its own processing fee when applying for your MC operating authority. Obtaining operating authority itself is not completely free — FMCSA charges a non-refundable federal registration fee (currently $300 per authority type), and commercial insurance, UCR, plates, and state agency costs are always separate. In plain terms: the registration identifier can be free, the paperwork help can be free, but the federal authority and operating costs are never zero.

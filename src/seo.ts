@@ -308,7 +308,7 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
     return {
       title: "Trucking Authority Articles & Compliance Guides",
       description:
-        "Read 16 motor carrier guides on USDOT and MC numbers, authority costs, BOC-3, insurance, IFTA and IRP, Form 2290, UCR, safety audits, and factoring.",
+        "Read 17 motor carrier guides on free trucking authority, USDOT/MC numbers, authority costs, insurance, IFTA/IRP, UCR, Form 2290, and safety audits.",
       keywords: ALL_ARTICLES.map((a) => a.title),
       canonicalPath: "/articles",
       canonicalUrl,
