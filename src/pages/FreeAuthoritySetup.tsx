@@ -28,9 +28,13 @@ import AddToCart from "../shop/AddToCart";
 /**
  * "Free Authority Setup" page (Handbook Steps 25–27 + Appendix B).
  *
+ * Pricing follows the October 2026 "Ancillary Services Price List" (2027 QP price
+ * list): Ancillary Only = Standard, Factoring or Insurance = discounted, and
+ * Circle Network = free processing on every listed service.
+ *
  * Guardrails preserved:
  *  - Government fees are displayed separately.
- *  - New authority Circle cell reads "Confirm with rep*".
+ *  - Every service on the Oct 2026 price list is free in the Circle tier.
  *  - IRP renewal is not on the schedule.
  *  - No claim that every service is needed or that third-party costs are covered.
  */

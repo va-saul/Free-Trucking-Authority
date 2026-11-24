@@ -99,13 +99,13 @@ export default function OfferTerms({ onBack }: OfferTermsProps) {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-navy mb-4">6. Pricing Items Being Confirmed</h2>
+            <h2 className="text-xl font-bold text-navy mb-4">6. Published Pricing</h2>
             <p>
-              Circle Network pricing for new authority applications is currently
-              being confirmed and is not published as part of this offer — ask your
-              representative. IRP renewal pricing is also not published at this
-              time. Where this site says "confirm with rep," no discounted or free
-              pricing is promised for that item.
+              Every price on this site follows the October 2026 Ancillary Services
+              Price List: ancillary-only pricing, 50% discounted pricing for QP
+              factoring or insurance clients, and free QP processing for Circle
+              Network members. IRP renewal pricing is not published at this time,
+              and government fees remain separate in every tier.
             </p>
           </section>
 

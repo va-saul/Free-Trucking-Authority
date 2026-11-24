@@ -290,14 +290,14 @@ const llmsTxt = `# ${ssr.BRAND.name} (Powered by ${ssr.BRAND.parent})
 - **Lead Instructor**: ${ssr.BRAND.instructorName}
 - **Contact**: ${ssr.BRAND.phoneDisplay} (${ssr.BRAND.phoneAltDisplay}) | ${ssr.BRAND.email} | ${ssr.BRAND.hours}
 - **Education Cost**: $0 — all 10 University lessons, all 12 Web Articles, and the live USDOT/MC Readiness Check are free and ungated.
-- **QP Processing Fee Tiers**: Standard schedule (everyone), 50% Discounted tier (QP factoring OR QP insurance clients + Nation's Largest Fuel Discount Network), and Circle Network (QP factoring PLUS preferred insurance vendor — waives most published QP processing fees; New Authority Application Circle pricing confirmed with rep).
+- **QP Processing Fee Tiers**: Ancillary Only / Standard schedule (everyone), Factoring or Insurance tier at 50% off (QP factoring OR QP insurance clients + Nation's Largest Fuel Discount Network), and Circle Network (QP factoring PLUS preferred insurance vendor — free QP processing on every service in the published October 2026 price list, including the authority application).
 - **Government Fees**: Always separate from QP processing fees and paid directly to federal/state agencies.
 
 ## Core Pages
 - [Home](${ssr.BRAND.siteUrl}/): Program overview, offer terms in plain language, instructor intro, FAQs, consultation request
 - [Free Authority Setup & Fee Schedule](${ssr.BRAND.siteUrl}/free-authority-setup): Complete 14-service QP processing fee schedule across all 3 tiers
 - [Authority Aging Setup](${ssr.BRAND.siteUrl}/authority-aging-setup): Flat $500 FMCSA authority application plus a commercial insurance quote, so a new MC can age past the 90-day broker minimum
-- [Circle Network](${ssr.BRAND.siteUrl}/circle-network): How factoring + preferred insurance waives most compliance processing fees
+- [Circle Network](${ssr.BRAND.siteUrl}/circle-network): How factoring + preferred insurance waives QP processing fees on every published service
 - [University Lesson Library](${ssr.BRAND.siteUrl}/university): 10 illustrated lessons across 4 stages
 - [Web Articles & Guides](${ssr.BRAND.siteUrl}/articles): 17 in-depth regulatory and operational guides
 - [Already Applied — Free Readiness Check](${ssr.BRAND.siteUrl}/already-applied): Live public FMCSA SAFER & Census lookup tool

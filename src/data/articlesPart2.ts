@@ -24,7 +24,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "Always form the LLC in the home state where your truck is based and your principal place of business sits—not an out-of-state tax haven that can't issue your IRP plates!",
       "Keep business income and expenses 100% separate in a dedicated business checking account so you never 'pierce the corporate veil.'",
       "Your IRS EIN protects your identity: you'll send dozens of W-9s to freight brokers every month—putting an EIN instead of your SSN protects your personal credit.",
-      "QP offers LLC Setup ($300 Standard / $150 Disc / Free Circle) and EIN Assistance ($300 Standard / $150 Disc / Free Circle), with state filing fees separate.",
+      "QP offers LLC Setup ($300 Standard / $150 Disc / Free Circle) and EIN Assistance ($200 Standard / $100 Disc / Free Circle), with state filing fees separate.",
     ],
     diagram: {
       title: "Why Home-State LLC Beats Out-of-State ' Internet Tips'",
@@ -114,7 +114,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     faqs: [
       {
         q: "Does the IRS charge anything for an Employer Identification Number (EIN)?",
-        a: "No—applying directly on IRS.gov is $0. If you want QP Trucking Solutions to handle EIN preparation alongside your startup filings, QP's processing fee is $300 Standard, $150 Factoring/Insurance, or Free under Circle Network.",
+        a: "No—applying directly on IRS.gov is $0. If you want QP Trucking Solutions to handle EIN preparation alongside your startup filings, QP's processing fee is $200 Standard, $100 Factoring/Insurance, or Free under Circle Network.",
       },
       {
         q: "Should I put 'Trucking' or 'Logistics' in my LLC name?",
@@ -313,7 +313,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "Solo owner-operators ARE NOT EXEMPT from Driver Qualification Files or CDL Random Drug & Alcohol Consortium enrollment—you cannot run a random pool of one on yourself!",
       "Under 49 CFR 385.321, having no CDL random drug/alcohol testing program—or driving before receiving a negative pre-employment drug test result—triggers an AUTOMATIC AUDIT FAILURE.",
       "Most modern New Entrant Safety Audits are conducted remotely by uploading digital PDFs into FMCSA's portal—clean scanned binders win instantly.",
-      "QP offers DOT Compliance PDF ($99), DOT Compliance Binder ($139), and Drug & Alcohol Consortium ($399 / $199 Disc)—all three FREE for Circle Network members!",
+      "QP offers DOT Compliance PDF ($99), DOT Compliance Binder ($198 Standard / $99 Disc), and Drug & Alcohol Consortium ($398 / $199 Disc)—all three FREE for Circle Network members!",
     ],
     diagram: {
       title: "The 4 Pillars of an Audit-Proof DOT Compliance Binder",
@@ -441,7 +441,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       },
       {
         q: "How can QP get my compliance records organized fast?",
-        a: "QP provides a DOT Compliance PDF ($99), a physical tab-organized DOT Compliance Binder ($139), and annual CDL Drug & Alcohol Consortium enrollment ($399 Standard / $199 Factoring or Insurance)—and all three have $0 QP processing fee for Circle Network members!",
+        a: "QP provides a DOT Compliance PDF ($99), a physical tab-organized DOT Compliance Binder ($198 Standard / $99 Factoring or Insurance), and annual CDL Drug & Alcohol Consortium enrollment ($398 Standard / $199 Factoring or Insurance)—and all three have $0 QP processing fee for Circle Network members!",
       },
     ],
   },
@@ -650,18 +650,18 @@ export const ARTICLES_PART_2: WebArticle[] = [
           headers: ["Service", "Group", "Frequency", "Standard", "Factoring / Ins.", "Circle Network"],
           rows: [
             ["LLC Setup", "Business Setup", "One-time", "$300", "$150", "Free"],
-            ["EIN Assistance", "Business Setup", "One-time", "$300", "$150", "Free"],
-            ["New Authority Application", "Authority & Filings", "One-time", "$300", "$150", "Confirm with rep*"],
-            ["BOC-3 Filing", "Authority & Filings", "One-time", "$199", "$99", "Free"],
+            ["EIN Assistance", "Business Setup", "One-time", "$200", "$100", "Free"],
+            ["New Authority Application", "Authority & Filings", "One-time", "$300", "$150", "Free"],
+            ["BOC-3 Filing", "Authority & Filings", "One-time", "$198", "$99", "Free"],
             ["SCAC", "Authority & Filings", "One-time", "$199", "$99", "Free"],
             ["Form 2290 Assistance", "Tax & Registration", "Annual", "$300", "$150", "Free"],
-            ["IRP Setup", "Tax & Registration", "One-time", "$499", "$249", "Free"],
-            ["IFTA Setup", "Tax & Registration", "One-time", "$499", "$249", "Free"],
+            ["IRP Setup", "Tax & Registration", "One-time", "$298", "$149", "Free"],
+            ["IFTA Setup", "Tax & Registration", "One-time", "$298", "$149", "Free"],
             ["IFTA Renewal", "Tax & Registration", "Renewable", "$300", "$150", "Free"],
             ["DOT Compliance PDF", "Compliance", "One-time", "$99", "$99", "Free"],
-            ["DOT Compliance Binder", "Compliance", "One-time", "$139", "$139", "Free"],
-            ["Drug & Alcohol Consortium", "Compliance", "Annual", "$399", "$199", "Free"],
-            ["MCS-150 Update", "Compliance", "Every 2 years", "$199", "$99", "Free"],
+            ["DOT Compliance Binder", "Compliance", "One-time", "$198", "$99", "Free"],
+            ["Drug & Alcohol Consortium", "Compliance", "Annual", "$398", "$199", "Free"],
+            ["MCS-150 Update", "Compliance", "Every 2 years", "$198", "$99", "Free"],
             ["UCR Registration", "Compliance", "Annual", "$199", "$99", "Free"],
           ],
         },
@@ -710,7 +710,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     faqs: [
       {
         q: "How much does trucking authority itself cost, separate from the truck and insurance?",
-        a: "The filing side is usually the smallest bucket. Statutory government charges include your state LLC filing fee, FMCSA's registration fee, the UCR bracket fee, IRS Form 2290 if your truck is 55,000+ lbs, and state IRP/IFTA charges; optional QP processing fees run from $99 to $499 per service at Standard rates, half that for factoring or insurance clients, and mostly waived in Circle Network.",
+        a: "The filing side is usually the smallest bucket. Statutory government charges include your state LLC filing fee, FMCSA's registration fee, the UCR bracket fee, IRS Form 2290 if your truck is 55,000+ lbs, and state IRP/IFTA charges; optional QP processing fees run from $99 to $398 per service at ancillary-only rates, half that for factoring or insurance clients, and mostly waived in Circle Network.",
       },
       {
         q: "Why don't you publish a single flat '$X total' startup cost across every trucker?",
@@ -721,16 +721,16 @@ export const ARTICLES_PART_2: WebArticle[] = [
         a: "Yes! Every service on QP's schedule can be ordered individually at published Standard, Discounted, or Circle rates—you are never forced to buy services you already completed.",
       },
       {
-        q: "Why are DOT Compliance PDF and Binder the same price in Standard and Factoring/Insurance?",
-        a: "Per our published Appendix B schedule, DOT Compliance PDF is $99 and DOT Compliance Binder is $139 in both Standard and Factoring/Insurance tiers—and both become Free ($0) in the Circle Network tier.",
+        q: "What do the DOT Compliance PDF and Binder cost?",
+        a: "Per our published price list, the DOT Compliance PDF is $99 and the printed DOT Compliance Binder is $198 Standard or $99 for factoring/insurance clients—and both become Free ($0) in the Circle Network tier.",
       },
       {
-        q: "What does 'Confirm with rep*' mean next to New Authority Application Circle pricing?",
-        a: "In our published schedule, Circle Network pricing for New Authority Application is currently being confirmed rather than promised automatically—ask your QP representative during your free consultation.",
+        q: "Is the new authority application free for Circle Network members?",
+        a: "Yes. Our October 2026 price list lists the authority application at $300 ancillary-only, $150 for factoring or insurance clients, and free processing for Circle Network members. Government fees remain separate.",
       },
       {
         q: "Is IRP renewal published on the schedule?",
-        a: "IRP Setup is published on the schedule ($499 Standard / $249 Factoring or Insurance / Free Circle), while IRP renewal pricing is not currently published—ask your QP representative for assistance options.",
+        a: "IRP Setup is published on the schedule ($298 Standard / $149 Factoring or Insurance / Free Circle), while IRP renewal pricing is not currently published—ask your QP representative for assistance options.",
       },
       {
         q: "How can I talk to someone at QP before spending anything?",

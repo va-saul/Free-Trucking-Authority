@@ -426,7 +426,7 @@ export const LESSONS_PART_2: RichLesson[] = [
       "Quarterly IFTA returns are still mandatory even if your truck sat parked with zero miles during a quarter—you must file a 'zero return' to avoid penalties and license suspension.",
       "Your Biennial MCS-150 month and odd/even year are determined right inside the last two digits of your USDOT number.",
       "Annual IRS Form 2290 tax year runs July 1 through June 30, with annual renewal due August 31 for trucks already in service in July.",
-      "Circle Network members with QP have processing fees waived on UCR Registration, Form 2290 Assistance, IFTA Renewal, Drug & Alcohol Consortium, and MCS-150 Updates (government taxes/fees always separate).",
+      "Circle Network members with QP have processing fees waived on New Authority Application, LLC Setup, EIN Assistance, BOC-3, SCAC, UCR Registration, Form 2290 Assistance, IRP Setup, IFTA Setup and Renewal, the DOT binder, Drug & Alcohol Consortium, and MCS-150 Updates (government taxes/fees always separate).",
     ],
     diagram: {
       title: "Your Year-Round Motor Carrier Compliance Rhythm",
@@ -493,19 +493,19 @@ export const LESSONS_PART_2: RichLesson[] = [
               "DOT Drug & Alcohol Consortium",
               "Continuous annual random pool + annual query",
               "All CDL drivers & owner-operators (49 CFR Part 382)",
-              "$399 Std / $199 Disc / Free Circle",
+              "$398 Std / $199 Disc / Free Circle",
             ],
             [
               "Biennial Update (Form MCS-150)",
               "Every 2 years by USDOT last two digits",
               "Every active USDOT number holder",
-              "$199 Std / $99 Disc / Free Circle",
+              "$198 Std / $99 Disc / Free Circle",
             ],
             [
               "IRP Apportioned Plates & Annual DOT Inspection",
               "Annual by base-state fleet month / inspection date",
               "Interstate 26,001+ lb apportioned vehicles / all CMVs",
-              "IRP Setup: $499 Std / $249 Disc / Free Circle",
+              "IRP Setup: $298 Std / $149 Disc / Free Circle",
             ],
           ],
         },
@@ -602,7 +602,7 @@ export const LESSONS_PART_2: RichLesson[] = [
       },
       {
         q: "Is there any FMCSA government filing fee for submitting Form MCS-150?",
-        a: "No—FMCSA charges $0 government fee when you update Form MCS-150 directly through your FMCSA portal account. If you want QP Trucking Solutions to manage and file your MCS-150 Update, the QP processing fee is $199 Standard, $99 Factoring/Insurance, or Free for Circle Network members.",
+        a: "No—FMCSA charges $0 government fee when you update Form MCS-150 directly through your FMCSA portal account. If you want QP Trucking Solutions to manage and file your MCS-150 Update, the QP processing fee is $198 Standard, $99 Factoring/Insurance, or Free for Circle Network members.",
       },
       {
         q: "When does UCR registration open each year?",
@@ -643,7 +643,7 @@ export const LESSONS_PART_2: RichLesson[] = [
     keyTakeaways: [
       "All educational lessons, articles, and readiness tools in Trucking Authority University are 100% free with zero obligation.",
       "One relationship (Factoring OR Insurance) cuts most published QP processing fees by 50% and unlocks access to the Nation's Largest Fuel Discount Network.",
-      "Two relationships (QP Factoring PLUS a Preferred Insurance Vendor) qualify you for Circle Network—where most listed QP processing fees ($300 LLC, $300 EIN, $199 BOC-3, $499 IRP Setup, $499 IFTA Setup, $300 Form 2290, $399 Drug Consortium, $199 UCR, $199 MCS-150, compliance guides) are free.",
+      "Two relationships (QP Factoring PLUS a Preferred Insurance Vendor) qualify you for Circle Network—where every listed QP processing fee ($300 LLC, $200 EIN, $300 Authority Application, $198 BOC-3, $199 SCAC, $300 Form 2290, $298 IRP Setup, $298 IFTA Setup, $198 DOT Binder, $398 Drug Consortium, $199 UCR, $198 MCS-150, compliance guides) is free.",
       "Fine print, always plain: government agency fees are always separate, IRP renewal is not on the schedule, New Authority Circle pricing is confirmed with your rep, and third-party truck/insurance/fuel expenses remain your own business costs.",
     ],
     diagram: {
@@ -791,11 +791,11 @@ export const LESSONS_PART_2: RichLesson[] = [
       },
       {
         q: "What if I only factor with QP, or only use QP insurance?",
-        a: "Using either QP factoring alone OR QP insurance alone moves you immediately from Standard pricing to the Discounted tier—cutting 50% off published processing fees on almost every filing on our schedule (DOT Compliance PDF and Binder remain $99/$139 unless waived under Circle)—plus access to the Nation's Largest Fuel Discount Network.",
+        a: "Using either QP factoring alone OR QP insurance alone moves you immediately from Standard pricing to the Discounted tier—cutting 50% off published processing fees on almost every filing on our schedule (DOT Compliance PDF and Binder are $99 and $198 Standard, or $99 each for factoring/insurance clients, unless waived under Circle)—plus access to the Nation's Largest Fuel Discount Network.",
       },
       {
         q: "Is the New Authority Application free under Circle Network?",
-        a: "Circle Network pricing for the New Authority Application is currently marked 'Confirm with rep' on our published schedule rather than promised automatically—ask your QP representative during your consultation for current confirmation.",
+        a: "The New Authority Application is $300 ancillary-only, $150 for factoring or insurance clients, and free processing inside Circle Network on our published schedule—government fees remain separate.",
       },
       {
         q: "Do Circle Network waivers apply to annual renewals too, or only first-day setup?",

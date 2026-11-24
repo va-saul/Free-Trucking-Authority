@@ -335,7 +335,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
       "Motor carriers must file Form BOC-3 through an FMCSA-authorized process agent—FMCSA does not allow motor carriers to self-upload a paper BOC-3.",
       "Blanket BOC-3 filings cover all 50 states plus DC at once so you never have to amend states when adding new freight lanes.",
       "Exact spelling matters: your company name and docket numbers on the BOC-3 must match your FMCSA application letter for letter.",
-      "BOC-3 processing is $199 Standard, $99 for QP factoring/insurance clients, and Free for Circle Network members.",
+      "BOC-3 processing is $198 Standard, $99 for QP factoring/insurance clients, and Free for Circle Network members.",
     ],
     diagram: {
       title: "The Role of Form BOC-3 in Activating Authority",
@@ -459,7 +459,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
       },
       {
         q: "Is QP's BOC-3 filing fee waived for Circle Network members?",
-        a: "Yes—BOC-3 Filing ($199 Standard / $99 Factoring or Insurance) is Free for eligible Circle Network members (government fees separate where applicable).",
+        a: "Yes—BOC-3 Filing ($198 Standard / $99 Factoring or Insurance) is Free for eligible Circle Network members (government fees separate where applicable).",
       },
     ],
   },
@@ -685,7 +685,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
         id: "qp-irp-ifta-support",
         heading: "Getting IRP and IFTA set up without DMV rejection loops",
         paragraphs: [
-          "State IRP and IFTA offices strictly verify proof of established place of business (multiple residency documents in matching names), title/lease paperwork, USDOT safety responsibility carrier match, and IRS Form 2290 Schedule 1. QP offers IRP Setup ($499 Standard / $249 Factoring or Insurance / Free Circle Network), IFTA Setup ($499 / $249 / Free Circle), and IFTA Renewal ($300 / $150 / Free Circle), with state registration and fuel taxes always paid separately.",
+          "State IRP and IFTA offices strictly verify proof of established place of business (multiple residency documents in matching names), title/lease paperwork, USDOT safety responsibility carrier match, and IRS Form 2290 Schedule 1. QP offers IRP Setup ($298 Standard / $149 Factoring or Insurance / Free Circle Network), IFTA Setup ($298 / $149 / Free Circle), and IFTA Renewal ($300 / $150 / Free Circle), with state registration and fuel taxes always paid separately.",
         ],
       },
     ],
@@ -752,7 +752,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
       },
       {
         q: "How can Circle Network lower my IFTA and IRP setup costs?",
-        a: "Eligible Circle Network members receive $0 QP processing fees on IRP Setup ($499 Standard), IFTA Setup ($499 Standard), and IFTA Renewal ($300 Standard), paying only separate state agency fees and fuel taxes.",
+        a: "Eligible Circle Network members receive $0 QP processing fees on IRP Setup ($298 Standard), IFTA Setup ($298 Standard), and IFTA Renewal ($300 Standard), paying only separate state agency fees and fuel taxes.",
       },
     ],
   },
@@ -825,7 +825,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
           headers: ["Filing", "Agency", "Weight / Scope Trigger", "Government Fee?", "QP Processing Fee"],
           rows: [
             ["UCR Registration", "UCR Plan", "All interstate carriers, brokers & forwarders", "Yes — annual bracket by power units", "$199 Std / $99 Disc / Free Circle"],
-            ["Form MCS-150 Update", "FMCSA", "All USDOT holders every 2 yrs + changes", "$0 FMCSA agency fee", "$199 Std / $99 Disc / Free Circle"],
+            ["Form MCS-150 Update", "FMCSA", "All USDOT holders every 2 yrs + changes", "$0 FMCSA agency fee", "$198 Std / $99 Disc / Free Circle"],
             ["IRS Form 2290 (HVUT)", "IRS", "55,000+ lbs taxable gross weight", "Yes — federal tax ($100–$550/unit; $0 if ≤5,000 mi suspended)", "$300 Std / $150 Disc / Free Circle"],
           ],
         },

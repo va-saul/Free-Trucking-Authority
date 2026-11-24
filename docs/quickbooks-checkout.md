@@ -19,9 +19,10 @@ app is available. A production integration still needs:
    idempotent charge requests and reconciliation for uncertain outcomes, plus a
    tested way to handle declines, failures, refunds, and order fulfillment.
 4. Confirmation of taxes, government fees, discounts, overlapping services,
-   package rebate eligibility, and the exact accounting/receipt workflow. Existing
-   package prices differ from the standalone service schedule; cart amounts are
-   estimates and must not be used as an authoritative payment amount.
+   package rebate eligibility, and the exact accounting/receipt workflow. Package
+   prices are now derived from the Oct 2026 Ancillary Services Price List (see
+   `docs/pricing.md`), but cart amounts are still estimates and must not be used as
+   an authoritative payment amount.
 5. End-to-end testing against the correct Intuit sandbox and production review.
 
 Typical deployment configuration for that *future* implementation will include an

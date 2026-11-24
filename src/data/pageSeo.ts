@@ -241,7 +241,7 @@ export const CIRCLE_SEO_DATA: PageContentEnrichment = {
     },
     {
       q: "Which processing fees are waived under Circle Network?",
-      a: "Published Circle Network waivers cover QP processing fees on LLC Setup, EIN Assistance, BOC-3 Filing, SCAC, Form 2290 Assistance, IRP Setup, IFTA Setup, IFTA Renewal, DOT Compliance PDF, DOT Compliance Binder, Drug & Alcohol Consortium, MCS-150 Update, and UCR Registration. New Authority Application Circle pricing is confirmed with your representative.",
+      a: "Published Circle Network waivers cover QP processing fees on New Authority Application, LLC Setup, EIN Assistance, BOC-3 Filing, SCAC, Form 2290 Assistance, IRP Setup, IFTA Setup, IFTA Renewal, DOT Compliance PDF, DOT Compliance Binder, Drug & Alcohol Consortium, MCS-150 Update, and UCR Registration.",
     },
     {
       q: "Does Circle Network waive government agency fees or insurance premiums?",
@@ -404,7 +404,7 @@ export const ALREADY_APPLIED_SEO_DATA: PageContentEnrichment = {
     },
     {
       q: "What if my MCS-150 last updated date is more than two years old?",
-      a: "An overdue MCS-150 flags your profile to freight brokers and risks USDOT deactivation. You can file an update free directly in your FMCSA portal or have QP handle your MCS-150 Update ($199 Standard / $99 Factoring or Insurance / Free Circle Network).",
+      a: "An overdue MCS-150 flags your profile to freight brokers and risks USDOT deactivation. You can file an update free directly in your FMCSA portal or have QP handle your MCS-150 Update ($198 Standard / $99 Factoring or Insurance / Free Circle Network).",
     },
     {
       q: "Why am I getting urgent texts claiming my new USDOT application has a 'critical compliance hold'?",
