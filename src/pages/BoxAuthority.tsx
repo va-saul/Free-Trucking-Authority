@@ -1,9 +1,12 @@
 import { Check } from "lucide-react";
 import SmartLink from "../components/SmartLink";
 import { useCart } from "../shop/Cart";
+import { findShopItem, formatPrice } from "../shop/catalog";
 import { navigateTo } from "../router";
 
 export const BOX_SERVICES = ["Authority application", "LLC formation", "EIN application", "BOC-3", "SCAC code", "Form 2290", "IRP", "DOT binder", "IFTA", "Drug & Alcohol Consortium", "MCS-150"];
+
+const BOX_COMPLETE_ITEM = findShopItem("box-complete");
 
 export default function BoxAuthority() {
   const { add } = useCart();
@@ -16,7 +19,7 @@ export default function BoxAuthority() {
       <div className="authority-hero-content"><p className="authority-eyebrow">Box Truck • Sprinter Van • Miscellaneous Equipment</p><h1>One package.<br />Your setup handled.</h1><p className="authority-hero-description">Professional help with your business formation, authority application, and applicable setup paperwork.</p></div>
     </section>
     <section className="box-package-wrap"><div className="box-package">
-      <h2>Complete Setup Package</h2><p className="box-price">$2,887</p><p className="box-price-label">QP processing fees</p>
+      <h2>Complete Setup Package</h2><p className="box-price">{BOX_COMPLETE_ITEM ? formatPrice(BOX_COMPLETE_ITEM.price) : ""}</p><p className="box-price-label">QP processing fees</p>
       <h3>One package covering all 11 services below.</h3>
       <ul>{BOX_SERVICES.map(item => <li key={item}><Check aria-hidden="true" />{item}</li>)}</ul>
       <button type="button" onClick={() => { add("box-complete"); navigateTo("/cart"); }}>Choose Complete Setup</button>

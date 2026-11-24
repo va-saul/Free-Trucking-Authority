@@ -1,15 +1,17 @@
 /**
  * Central brand + offer data for Trucking Authority University.
  *
- * Source of truth: "QP TRUCKING SOLUTIONS | TRUCKING AUTHORITY UNIVERSITY —
- * VA Implementation Handbook, September 24 2026" (Appendix B pricing, Step 19
- * form fields, Step 23 contact details, Step 26 homepage order, Step 29
- * lesson categories).
+ * Source of truth (pricing): "QP TRUCKING SOLUTIONS — Ancillary Services Price
+ * List, October 2026" (2027 QP Ancillary Services Price List). The three
+ * published tiers are Circle Network (free processing), Factoring or Insurance
+ * (discounted), and Ancillary Only (standard). Content, contact details and
+ * page order come from the September 24 2026 VA Implementation Handbook.
  *
  * OFFER GUARDRAILS (do not change without Brandon's sign-off):
- *  - "FREE for New Authority" waiver is UNRESOLVED -> never published (Step 8/27).
- *  - New authority application Circle pricing is "Confirm" in Appendix B -> shown
- *    as "Confirm with rep", not "Free".
+ *  - Prices below must match the October 2026 Ancillary Services Price List.
+ *  - Circle Network processing is free for every service on that price list.
+ *  - Services the list does not cover (IFTA Renewal, DOT Compliance PDF, UCR)
+ *    keep their previously published fees until QP reprices them.
  *  - IRP renewal was not repriced -> keep it off the public schedule.
  *  - Government fees are always separate from QP processing fees.
  *  - No refund terms are published (unresolved in the handbook).
@@ -50,7 +52,7 @@ export const BRAND = {
   logoImage: "/logo.png",
 };
 
-/** Appendix B — QP processing fees only. Government fees are separate. */
+/** Oct 2026 Ancillary Services Price List — QP processing fees only. Government fees are separate. */
 export type PricingTier = "standard" | "discounted" | "circle";
 
 export interface Service {
@@ -59,7 +61,7 @@ export interface Service {
   blurb: string;
   standard: number;
   discounted: number;
-  /** "free" = published Free in Appendix B; "confirm" = resolve before publishing. */
+  /** "free" = published free for Circle Network; "confirm" = resolve before publishing. */
   circle: "free" | "confirm";
   frequency: "One-time" | "Annual" | "Every 2 years" | "Renewable";
   group: "Business Setup" | "Authority & Filings" | "Tax & Registration" | "Compliance";
@@ -86,8 +88,8 @@ export const SERVICES: Service[] = [
     name: "EIN Assistance",
     blurb:
       "Obtains an Employer Identification Number from the IRS so your business can open bank accounts and meet tax obligations.",
-    standard: 300,
-    discounted: 150,
+    standard: 200,
+    discounted: 100,
     circle: "free",
     frequency: "One-time",
     group: "Business Setup",
@@ -101,7 +103,7 @@ export const SERVICES: Service[] = [
       "Prepares and submits your USDOT number and operating authority (MC) application with FMCSA — the filing that registers your company as a motor carrier.",
     standard: 300,
     discounted: 150,
-    circle: "confirm",
+    circle: "free",
     frequency: "One-time",
     group: "Authority & Filings",
     articleSlug: "how-to-get-trucking-authority",
@@ -112,7 +114,7 @@ export const SERVICES: Service[] = [
     name: "BOC-3 Filing",
     blurb:
       "Designates process agents in every state so legal documents can be served on your behalf — required before interstate operating authority is activated.",
-    standard: 199,
+    standard: 198,
     discounted: 99,
     circle: "free",
     frequency: "One-time",
@@ -151,8 +153,8 @@ export const SERVICES: Service[] = [
     name: "IRP Setup",
     blurb:
       "Sets up your International Registration Plan account so your apportioned plates are valid across the jurisdictions where you actually run.",
-    standard: 499,
-    discounted: 249,
+    standard: 298,
+    discounted: 149,
     circle: "free",
     frequency: "One-time",
     group: "Tax & Registration",
@@ -164,8 +166,8 @@ export const SERVICES: Service[] = [
     name: "IFTA Setup",
     blurb:
       "Opens your International Fuel Tax Agreement account so you can report fuel use across member jurisdictions with one license and one set of decals.",
-    standard: 499,
-    discounted: 249,
+    standard: 298,
+    discounted: 149,
     circle: "free",
     frequency: "One-time",
     group: "Tax & Registration",
@@ -203,8 +205,8 @@ export const SERVICES: Service[] = [
     name: "DOT Compliance Binder",
     blurb:
       "The printed binder that organizes your required compliance records — driver files, maintenance, testing and more — in one audit-ready place.",
-    standard: 139,
-    discounted: 139,
+    standard: 198,
+    discounted: 99,
     circle: "free",
     frequency: "One-time",
     group: "Compliance",
@@ -216,7 +218,7 @@ export const SERVICES: Service[] = [
     name: "Drug & Alcohol Consortium",
     blurb:
       "Enrolls you in a DOT-compliant random testing program, as required under 49 CFR Part 382 for CDL drivers.",
-    standard: 399,
+    standard: 398,
     discounted: 199,
     circle: "free",
     frequency: "Annual",
@@ -229,7 +231,7 @@ export const SERVICES: Service[] = [
     name: "MCS-150 Update",
     blurb:
       "Files your biennial MCS-150 update with FMCSA so your carrier record — mileage, fleet and contact details — stays current as required every two years.",
-    standard: 199,
+    standard: 198,
     discounted: 99,
     circle: "free",
     frequency: "Every 2 years",
@@ -262,8 +264,8 @@ export const SERVICE_GROUPS = [
 export const PRICING_NOTES = [
   "These are QP processing fees only — government fees are separate and are set by the agencies.",
   "The discounted tier is for QP factoring or insurance clients. Circle Network pricing requires factoring plus a preferred insurance vendor.",
-  "Circle pricing for new authority applications is being confirmed — ask your QP representative before relying on it.",
-  "DOT Compliance PDF and binder are the same price for standard and factoring/insurance clients.",
+  "Every service on the October 2026 price list — including the new authority application, LLC formation, EIN, BOC-3, SCAC, Form 2290, IRP, DOT binder, IFTA, Drug & Alcohol Consortium and MCS-150 — is free processing for Circle Network members.",
+  "DOT Compliance PDF is $99 in every tier that charges for it; the printed DOT Compliance Binder is $198 standard, $99 for factoring or insurance clients.",
   "Not every listed service is needed for every carrier — your consultation determines what your operation actually requires, and some services renew annually or biennially.",
 ];
 

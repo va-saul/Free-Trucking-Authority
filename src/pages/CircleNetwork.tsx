@@ -37,7 +37,7 @@ export default function CircleNetwork({
     {
       icon: CircleDollarSign,
       title: "Most processing fees waived",
-      text: "As a Circle member, most of the processing fees on the published schedule — LLC setup, BOC-3, UCR, MCS-150, Form 2290, IFTA and more — are free. New authority application pricing is being confirmed; ask your representative.",
+      text: "As a Circle member, the processing fees on the published schedule — authority application, LLC formation, EIN, BOC-3, SCAC, Form 2290, IRP, DOT binder, IFTA, Drug & Alcohol Consortium, MCS-150 and more — are free.",
     },
   ];
 
@@ -122,8 +122,8 @@ export default function CircleNetwork({
         </div>
         <p className="text-xs text-gray-400 mt-6 leading-relaxed">
           Government fees are separate in every tier and are paid to the agencies.
-          Circle pricing for new authority applications is being confirmed — your
-          representative will give you the current answer.
+          Circle Network processing is free on every service in our published
+          schedule, including the new authority application.
         </p>
       </div>
 

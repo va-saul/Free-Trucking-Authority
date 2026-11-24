@@ -114,9 +114,9 @@ export const ARTICLES_PART_3: WebArticle[] = [
         bullets: [
           "Business entity and tax ID: state LLC filing fees vary widely (commonly from about $50 to a few hundred dollars depending on the state and filing speed), and the IRS charges nothing for an EIN applied for directly.",
           "FMCSA registration: applying for for-hire operating authority carries a federal registration fee set by FMCSA — confirm the current amount and form (OP-1) on the official FMCSA registration portal before budgeting.",
-          "Process agent: Form BOC-3 must be transmitted electronically by an authorized blanket agent before interstate authority activates — QP's published processing fee for this is $199 Standard, $99 Discounted, or Free in Circle.",
+          "Process agent: Form BOC-3 must be transmitted electronically by an authorized blanket agent before interstate authority activates — QP's published processing fee for this is $198 Standard, $99 Discounted, or Free in Circle.",
           "Unified Carrier Registration: the annual UCR bracket fee is set by the UCR plan based on your power-unit count, not by any filing helper.",
-          "Plates and fuel accounts: IRP apportioned plates and IFTA credentials involve state fees plus QP's published setup fees ($499 Standard / $249 Discounted / Free Circle), and both are required only for qualifying weight classes and multi-jurisdiction travel.",
+          "Plates and fuel accounts: IRP apportioned plates and IFTA credentials involve state fees plus QP's published setup fees ($298 Standard / $149 Discounted / Free Circle), and both are required only for qualifying weight classes and multi-jurisdiction travel.",
           "Heavy vehicle use tax: IRS Form 2290 applies to vehicles with a taxable gross weight of 55,000 lbs or more; lighter non-CDL setups generally do not owe it.",
           "Drug & alcohol testing: CDL operations need a Clearinghouse-compliant random testing consortium, budgeted annually.",
         ],
@@ -244,7 +244,7 @@ export const ARTICLES_PART_3: WebArticle[] = [
       },
       {
         q: "Does Circle Network make trucking authority free?",
-        a: "No. Circle Network waives most published QP processing fees for qualifying carriers (those factoring with QP and insured through a preferred vendor). Statutory government fees, insurance premiums, fuel, and equipment costs remain yours, and New Authority Application Circle pricing is confirmed with your representative rather than promised automatically.",
+        a: "No. Circle Network waives most published QP processing fees for qualifying carriers (those factoring with QP and insured through a preferred vendor). Statutory government fees, insurance premiums, fuel, and equipment costs remain yours, and New Authority Application processing is free inside Circle Network.",
       },
     ],
   },
@@ -519,7 +519,7 @@ export const ARTICLES_PART_3: WebArticle[] = [
         heading: "How much does hot shot authority setup cost?",
         paragraphs: [
           "Hot shot authority setup costs less than a semi launch mainly because the truck is cheaper to insure and many weight-based filings disappear. You still pay the federal registration fee, the state LLC filing fee, UCR, BOC-3 processing, and commercial liability premiums — and first-year hot shot liability quotes vary enough that you should collect several before budgeting.",
-          "QP's published schedule applies to hot shot launches exactly as it does to semis: LLC Setup $300, New Authority Application $300, BOC-3 Filing $199, UCR Registration $199 at Standard rates, half those amounts for factoring or insurance clients, and mostly waived inside Circle Network for qualifying carriers. Government fees remain separate in every tier.",
+          "QP's published schedule applies to hot shot launches exactly as it does to semis: LLC Setup $300, New Authority Application $300, EIN Application $200, BOC-3 Filing $198, UCR Registration $199 at Standard rates, half those amounts for factoring or insurance clients, and mostly waived inside Circle Network for qualifying carriers. Government fees remain separate in every tier.",
         ],
         callout: {
           title: "Cheapest compliant path",
@@ -925,7 +925,7 @@ export const ARTICLES_PART_3: WebArticle[] = [
         heading: "How 'free trucking authority processing' offers actually work",
         paragraphs: [
           "Companies that advertise free authority processing are usually recouping the work elsewhere in the relationship. A factoring company waives the filing fee because you will factor invoices with them; an insurance agency bundles it into your premium; a back-office provider may recover it through monthly or annual service fees. That model can be a perfectly good deal — you simply need to know which fee was waived and which relationship pays for it.",
-          "QP's version publishes the waiver openly: the full processing-fee schedule shows Standard, 50% Discounted (factoring or insurance clients), and Circle Network tiers where most scheduled services are listed Free for qualifying carriers. New Authority Application Circle pricing is confirmed with your representative rather than promised automatically, and every government fee remains separate on your quote — the same disclosure standard that keeps a '$0 processing' claim honest.",
+          "QP's version publishes the waiver openly: the full processing-fee schedule shows Standard, 50% Discounted (factoring or insurance clients), and Circle Network tiers where most scheduled services are listed Free for qualifying carriers. New Authority Application processing is free inside Circle Network, and every government fee remains separate on your quote — the same disclosure standard that keeps a '$0 processing' claim honest.",
         ],
       },
       {
