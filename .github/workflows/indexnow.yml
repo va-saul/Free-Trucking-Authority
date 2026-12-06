@@ -7,6 +7,11 @@ on:
 permissions:
   contents: read
 
+# Nothing in this workflow needs a token that can outlive the job.
+concurrency:
+  group: indexnow-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   submit:
     # Vercel emits one successful production deployment status after the new
@@ -18,7 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out deployed revision
-        uses: actions/checkout@v4
+        # Pinned to an immutable commit (v5, 2026-07-16). Update deliberately:
+        # a moving tag lets a compromised action run with workflow permissions.
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           ref: ${{ github.event_name == 'deployment_status' && github.event.deployment.sha || github.ref }}
 

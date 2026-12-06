@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { motion } from "motion/react";
 import {
   CheckCircle2,
@@ -16,6 +16,11 @@ import {
   US_STATES,
 } from "../brand";
 import SmartLink from "./SmartLink";
+import {
+  clamp,
+  looksAutomated,
+  resolveInquiryEndpoint,
+} from "../lib/hardening";
 
 /**
  * Website inquiry form (Handbook Step 19).
@@ -28,6 +33,11 @@ import SmartLink from "./SmartLink";
  * webhook), the inquiry is POSTed as JSON. Until then, submission opens a
  * pre-filled email to QP in the visitor's own mail client — a real delivery
  * path, not a fake success message.
+ *
+ * Hardening: the endpoint must pass resolveInquiryEndpoint() (HTTPS on an
+ * allowlisted CRM host) before anything is sent, every field is length-clamped,
+ * and a hidden honeypot plus a minimum fill time drop obvious bots without
+ * telling them they were dropped.
  */
 
 interface InquiryFormProps {
@@ -83,6 +93,11 @@ export default function InquiryForm({
   const [form, setForm] = useState<FormState>({ ...EMPTY, stage: defaultStage });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "failed">("idle");
+  const [honeypot, setHoneypot] = useState("");
+  const mountedAt = useRef(Date.now());
+
+  // Validated once per render pass; an invalid value is treated as "not configured".
+  const endpoint = resolveInquiryEndpoint(process.env.VITE_INQUIRY_ENDPOINT);
 
   // Seed a default service selection once.
   const [seeded, setSeeded] = useState(false);
@@ -156,23 +171,30 @@ export default function InquiryForm({
     e.preventDefault();
     if (!validate()) return;
 
-    const endpoint = process.env.VITE_INQUIRY_ENDPOINT;
+    // Honeypot + timing guard: bots get the same success screen, no delivery.
+    if (looksAutomated(honeypot, mountedAt.current)) {
+      setStatus("done");
+      return;
+    }
+
     if (endpoint) {
       setStatus("sending");
       try {
         const res = await fetch(endpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
+          credentials: "omit",
+          referrerPolicy: "strict-origin-when-cross-origin",
           body: JSON.stringify({
-            name: form.name,
-            email: form.email,
-            phone: form.phone,
-            state: form.state,
-            businessStage: form.stage,
-            timeframe: form.timeframe,
-            services: form.services,
-            ...(packageInterest ? { packageInterest } : {}),
-            dotMc: form.dotMc || null,
+            name: clamp(form.name, 120),
+            email: clamp(form.email, 254),
+            phone: clamp(form.phone, 32),
+            state: clamp(form.state, 64),
+            businessStage: clamp(form.stage, 64),
+            timeframe: clamp(form.timeframe, 64),
+            services: form.services.slice(0, 16).map((s) => clamp(s, 120)),
+            ...(packageInterest ? { packageInterest: clamp(packageInterest, 120) } : {}),
+            dotMc: form.dotMc ? clamp(form.dotMc.replace(/[^0-9MC-]/gi, ""), 20) : null,
             consent: true,
             source: BRAND.domain,
           }),
@@ -218,12 +240,12 @@ export default function InquiryForm({
           </h3>
         </div>
         <p className={`mb-6 leading-relaxed ${onDark ? "text-gray-300" : "text-gray-600"}`}>
-          {process.env.VITE_INQUIRY_ENDPOINT
+          {endpoint
             ? "Your inquiry was delivered to the QP team. A representative will reach out during staffed hours (Monday–Friday, 9 AM–5 PM ET) to schedule your free consultation."
             : `We've opened a pre-filled email to ${BRAND.email} in your email app — just press Send there. If it didn't open, use the options below.`}
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
-          {!process.env.VITE_INQUIRY_ENDPOINT && (
+          {!endpoint && (
             <a
               href={buildMailto()}
               className="bg-amber text-navy font-bold py-3 px-6 rounded-xl hover:bg-amber/90 transition-all flex items-center justify-center space-x-2"
@@ -273,6 +295,20 @@ export default function InquiryForm({
         to schedule a free consultation — we never ask for payment or sensitive
         documents on this site.
       </p>
+
+      {/* Honeypot: hidden from users and assistive tech; real people leave it empty. */}
+      <div aria-hidden="true" className="hidden">
+        <label htmlFor="inq-company-website">Company website</label>
+        <input
+          id="inq-company-website"
+          name="company_website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={honeypot}
+          onChange={(e) => setHoneypot(e.target.value)}
+        />
+      </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
         <div>
