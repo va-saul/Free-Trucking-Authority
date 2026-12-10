@@ -16,6 +16,7 @@ import KeywordClusterSection from "../components/KeywordClusterSection";
 import LinkedProse from "../components/LinkedProse";
 import RichFaqSection from "../components/RichFaqSection";
 import SmartLink from "../components/SmartLink";
+import { imgSet } from "../lib/images";
 
 export default function ArticleDetail({
   slug,
@@ -121,10 +122,12 @@ export default function ArticleDetail({
           {/* Hero Figure */}
           <figure className="mb-10 rounded-3xl overflow-hidden border border-gray-100 shadow-sm bg-gray-50">
             <img
-              src={article.heroImage}
+              {...imgSet(article.heroImage, "(min-width: 1024px) 896px, 100vw")}
               alt={article.heroAlt}
               width={1280}
               height={720}
+              fetchPriority="high"
+              decoding="async"
               className="w-full h-64 sm:h-96 object-cover"
             />
             <figcaption className="px-5 py-3 text-xs text-gray-500 italic bg-white border-t border-gray-100">

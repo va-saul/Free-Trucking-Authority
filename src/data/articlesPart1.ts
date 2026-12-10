@@ -5,9 +5,9 @@ export const ARTICLES_PART_1: WebArticle[] = [
     slug: "how-to-get-trucking-authority",
     category: "Authority Filings",
     title: "How to Get Your Own Trucking Authority: Step-by-Step Guide",
-    metaTitle: "How to Get Your Own Trucking Authority Step by Step",
+    metaTitle: "How to Get an MC Number: 7-Step Guide (2027)",
     metaDescription:
-      "Get your FMCSA trucking authority step by step: LLC, IRS EIN, USDOT, MC number, BOC-3, commercial insurance, IRP, and IFTA.",
+      "Get your MC number step by step: LLC, EIN, USDOT, FMCSA's $300 filing fee, BOC-3, commercial insurance, and the ~21-day vetting wait.",
     excerpt:
       "Every step required to go from business formation to an active FMCSA operating authority without costly sequence mistakes or application dismissals.",
     heroImage: "/images/lessons/authority-or-lease-on.jpg",
@@ -128,6 +128,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
       "your-paperwork-readiness-checklist",
     ],
     relatedArticleSlugs: [
+      "how-to-start-a-trucking-company",
       "usdot-vs-mc-number-guide",
       "boc-3-process-agent-filing-guide",
       "commercial-truck-insurance-requirements",
@@ -273,6 +274,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
     ],
     relatedLessonSlugs: ["usdot-vs-operating-authority", "authority-or-lease-on"],
     relatedArticleSlugs: [
+      "how-to-start-a-box-truck-business",
       "how-to-get-trucking-authority",
       "activate-pending-trucking-authority-guide",
       "ifta-and-irp-plates-guide",
@@ -316,9 +318,9 @@ export const ARTICLES_PART_1: WebArticle[] = [
     slug: "boc-3-process-agent-filing-guide",
     category: "Authority Filings",
     title: "What Is a BOC-3 Filing? Process Agents Explained for New Carriers",
-    metaTitle: "What Is Form BOC-3? Process Agent Filing Guide for Truckers",
+    metaTitle: "BOC-3 Filing: What It Is & How to File (2027)",
     metaDescription:
-      "Learn why FMCSA requires Form BOC-3 and 50-state process agents under 49 CFR 366, how electronic filing works, and how to avoid scams.",
+      "BOC-3 filing explained: why FMCSA requires 50-state process agents under 49 CFR 366, how e-filing works, and how to avoid scams.",
     excerpt:
       "Why every interstate motor carrier, broker, and freight forwarder needs a BOC-3 on file with FMCSA—and how electronic blanket coverage works.",
     heroImage: "/images/lessons/boc-3-explained.jpg",
@@ -610,9 +612,9 @@ export const ARTICLES_PART_1: WebArticle[] = [
     slug: "ifta-and-irp-plates-guide",
     category: "Tax & Plates",
     title: "IFTA Fuel Tax & IRP Apportioned Plates: Complete Setup & Quarterly Guide",
-    metaTitle: "IFTA Fuel Tax & IRP Apportioned Plates Guide for Truckers",
+    metaTitle: "IFTA Registration & IRP Plates Guide for Truckers",
     metaDescription:
-      "Learn when your truck needs IRP plates and an IFTA license (26,001+ lbs or 3+ axles interstate), setup steps, and quarterly due dates.",
+      "IFTA registration and IRP plates: who needs them (26,001+ lbs or 3+ axles interstate), setup steps, quarterly due dates, and renewals.",
     excerpt:
       "How IRP apportioned registration and quarterly IFTA fuel-tax reporting work across all 48 contiguous US states and 10 Canadian provinces.",
     heroImage: "/images/lessons/usdot-vs-mc.jpg",
@@ -760,9 +762,9 @@ export const ARTICLES_PART_1: WebArticle[] = [
     slug: "ucr-mcs-150-form-2290-compliance-guide",
     category: "Tax & Plates",
     title: "UCR Registration, Biennial MCS-150 Update & IRS Form 2290 HVUT Guide",
-    metaTitle: "UCR, MCS-150 & IRS Form 2290 Compliance Guide",
+    metaTitle: "Form 2290, UCR & MCS-150: Filing Guide (2027)",
     metaDescription:
-      "Understand recurring carrier filings: annual Unified Carrier Registration (UCR), biennial FMCSA Form MCS-150, and IRS Form 2290 HVUT.",
+      "Form 2290 HVUT, annual UCR registration, and biennial MCS-150 updates: who must file, when each is due, and how every filing works.",
     excerpt:
       "Clear rules, exact deadlines, USDOT digit formulas, and weight triggers for UCR, MCS-150, and IRS Heavy Highway Vehicle Use Tax.",
     heroImage: "/images/lessons/compliance-calendar.jpg",

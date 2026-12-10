@@ -5,9 +5,9 @@ export const ARTICLES_PART_3: WebArticle[] = [
     slug: "trucking-authority-cost-guide",
     category: "Authority Filings",
     title: "How Much Does Trucking Authority Cost? Complete Fee Breakdown",
-    metaTitle: "How Much Does Trucking Authority Cost? Fee Breakdown",
+    metaTitle: "MC Number Cost in 2027: Full Fee Breakdown",
     metaDescription:
-      "Trucking authority costs itemized: government filing fees, QP processing fees by tier, commercial insurance deposits, plates, and working capital.",
+      "MC number cost explained: FMCSA's $300 filing fee per authority type, processing fees by tier, insurance deposits, plates, and working capital.",
     excerpt:
       "A transparent dollar-by-dollar look at what trucking authority really costs — and which fees you control, which you don't, and which tier can waive them.",
     heroImage: "/images/lessons/startup-costs.jpg",
@@ -217,6 +217,7 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "your-paperwork-readiness-checklist",
     ],
     relatedArticleSlugs: [
+      "how-to-start-a-trucking-company",
       "trucking-company-startup-costs-breakdown",
       "how-to-get-trucking-authority",
       "commercial-truck-insurance-requirements",

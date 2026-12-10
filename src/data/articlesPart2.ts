@@ -449,9 +449,9 @@ export const ARTICLES_PART_2: WebArticle[] = [
     slug: "scac-code-and-broker-packet-guide",
     category: "Insurance & Cash Flow",
     title: "SCAC Codes, Carrier Packets & Vetting Freight Brokers Before Your First Load",
-    metaTitle: "SCAC Code, Carrier Packet & Broker Vetting Guide",
+    metaTitle: "SCAC Code for Truckers: What It Is & How to Get One",
     metaDescription:
-      "Learn when your trucking company needs a SCAC, how to build a digital broker carrier packet, and how to avoid double-broker scams.",
+      "SCAC code explained: when your trucking company needs one, how to build a digital broker carrier packet, and how to avoid double-broker scams.",
     excerpt:
       "Win loads faster, unlock port/rail/border freight with a SCAC code, and protect your company against identity spoofing and unpaid miles.",
     heroImage: "/images/lessons/broker-review.jpg",
@@ -703,6 +703,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "authority-or-lease-on",
     ],
     relatedArticleSlugs: [
+      "how-to-start-a-trucking-company",
       "how-to-get-trucking-authority",
       "commercial-truck-insurance-requirements",
       "freight-factoring-vs-quick-pay-guide",

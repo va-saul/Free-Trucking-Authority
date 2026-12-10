@@ -6,6 +6,7 @@ import { UNIVERSITY_SEO_DATA } from "../data/pageSeo";
 import KeywordClusterSection from "../components/KeywordClusterSection";
 import RichFaqSection from "../components/RichFaqSection";
 import SmartLink from "../components/SmartLink";
+import { imgSet } from "../lib/images";
 
 export default function Articles({
   onNavigate,
@@ -92,9 +93,10 @@ export default function Articles({
           >
             <SmartLink to={`/articles/${article.slug}`} className="block overflow-hidden">
               <img
-                src={article.heroImage}
+                {...imgSet(article.heroImage, "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw")}
                 alt={article.heroAlt}
                 loading="lazy"
+                decoding="async"
                 width={640}
                 height={360}
                 className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"

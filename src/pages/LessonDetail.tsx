@@ -16,6 +16,7 @@ import KeywordClusterSection from "../components/KeywordClusterSection";
 import LinkedProse from "../components/LinkedProse";
 import RichFaqSection from "../components/RichFaqSection";
 import SmartLink from "../components/SmartLink";
+import { imgSet } from "../lib/images";
 
 export default function LessonDetail({
   slug,
@@ -125,10 +126,12 @@ export default function LessonDetail({
           {/* Hero Photo */}
           <figure className="mb-10 rounded-3xl overflow-hidden border border-gray-100 shadow-sm bg-gray-50">
             <img
-              src={lesson.heroImage}
+              {...imgSet(lesson.heroImage, "(min-width: 1024px) 896px, 100vw")}
               alt={lesson.heroAlt}
               width={1280}
               height={720}
+              fetchPriority="high"
+              decoding="async"
               className="w-full h-64 sm:h-96 object-cover"
             />
             <figcaption className="px-5 py-3 text-xs text-gray-500 italic bg-white border-t border-gray-100">
@@ -301,9 +304,10 @@ export default function LessonDetail({
                 {idx === 0 && (
                   <figure className="mt-8 rounded-3xl overflow-hidden border border-gray-100 shadow-xs bg-gray-50">
                     <img
-                      src={lesson.secondaryImage}
+                      {...imgSet(lesson.secondaryImage, "(min-width: 1024px) 896px, 100vw")}
                       alt={lesson.secondaryAlt}
                       loading="lazy"
+                      decoding="async"
                       width={1280}
                       height={720}
                       className="w-full h-60 sm:h-80 object-cover"

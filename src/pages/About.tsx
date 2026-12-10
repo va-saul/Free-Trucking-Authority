@@ -1,9 +1,10 @@
 import { ClipboardCheck, LaptopMinimalCheck, Users, ShieldCheck, Banknote, Truck } from "lucide-react";
 import SmartLink from "../components/SmartLink";
+import { imgSet } from "../lib/images";
 
 export default function About() {
   return <div className="about-page">
-    <section className="authority-hero about-hero"><img src="/images/home-blue-semi.jpg" alt="" /><div className="authority-hero-shade" /><div className="authority-hero-content"><p className="authority-eyebrow">About QP Trucking Solutions</p><h1>Your Authority Deserves<br />Experienced Hands.</h1><p className="authority-hero-description">Over 1,500 trucking companies helped.<br />FMCSA and Motus specialists on your side.</p></div></section>
+    <section className="authority-hero about-hero"><img {...imgSet("/images/home-blue-semi.jpg")} alt="" width={1376} height={768} fetchPriority="high" decoding="async" /><div className="authority-hero-shade" /><div className="authority-hero-content"><p className="authority-eyebrow">About QP Trucking Solutions</p><h1>Your Authority Deserves<br />Experienced Hands.</h1><p className="authority-hero-description">Over 1,500 trucking companies helped.<br />FMCSA and Motus specialists on your side.</p></div></section>
     <div className="about-stats"><div><strong>Since 2017</strong><span>Helping trucking businesses launch</span></div><div><strong>1,500+</strong><span>Trucking companies helped</span></div></div>
     <section className="about-process"><div className="about-inner"><h2>FMCSA &amp; Motus: We Know the Process.</h2><p>Your authority application is the foundation of your trucking business. The details matter—and you shouldn’t have to figure them out alone.</p><p>QP Trucking Solutions brings years of trucking startup experience to your application. We help you navigate FMCSA requirements and the Motus registration process, organize the information needed, and understand what comes next.</p><div className="about-feature-grid">{[
       { icon: ClipboardCheck, title: "Professional Preparation", text: "Help getting business information and application details in order before submission." },

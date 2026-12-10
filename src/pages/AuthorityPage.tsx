@@ -5,6 +5,7 @@ import AddToCart from "../shop/AddToCart";
 import { useCart } from "../shop/Cart";
 import { navigateTo } from "../router";
 import { AUTHORITY_PACKAGES } from "../shop/catalog";
+import { imgSet } from "../lib/images";
 
 type AuthorityKind = "semi-authority" | "hot-shot-authority";
 
@@ -49,7 +50,7 @@ export default function AuthorityPage({ kind }: { kind: AuthorityKind; onNavigat
         <SmartLink to="/box-authority">Box Truck Authority</SmartLink>
       </nav>
       <section className="authority-hero">
-        <img src={hotShot ? "/images/hotshot-hero.jpg" : "/images/home-blue-semi.jpg"} alt="" />
+        <img {...imgSet(hotShot ? "/images/hotshot-hero.jpg" : "/images/home-blue-semi.jpg")} alt="" width={1376} height={768} fetchPriority="high" decoding="async" />
         <div className="authority-hero-shade" />
         <div className="authority-hero-content">
           <p className="authority-eyebrow">{label}</p>

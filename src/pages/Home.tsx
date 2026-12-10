@@ -14,6 +14,7 @@ import KeywordClusterSection from "../components/KeywordClusterSection";
 import LinkedProse from "../components/LinkedProse";
 import RichFaqSection from "../components/RichFaqSection";
 import SmartLink from "../components/SmartLink";
+import { imgSet } from "../lib/images";
 
 /**
  * Homepage — section order fixed by Handbook Step 26:
@@ -67,8 +68,12 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
       {/* Open-road hero */}
       <section className="home-hero relative overflow-hidden">
         <img
-          src="/images/home-blue-semi.jpg"
+          {...imgSet("/images/home-blue-semi.jpg", "100vw")}
           alt="Blue semi truck traveling on an open highway"
+          width={1376}
+          height={768}
+          fetchPriority="high"
+          decoding="async"
           className="home-hero-image"
         />
         <div className="home-hero-shade" />
@@ -99,15 +104,15 @@ export default function Home({ onNavigate }: { onNavigate: (view: View) => void 
           <h2 id="choose-truck-heading">Choose your truck.</h2>
           <div className="home-truck-grid">
             <SmartLink to="/semi-authority" className="home-truck-card">
-              <img src="/images/home-blue-semi.jpg" alt="" />
+              <img {...imgSet("/images/home-blue-semi.jpg", "(min-width: 768px) 33vw, 100vw")} alt="" width={1376} height={768} loading="lazy" decoding="async" />
               <h3>Semi Authority</h3>
             </SmartLink>
             <SmartLink to="/hot-shot-authority" className="home-truck-card">
-              <img src="/images/home-hotshot.jpg" alt="" />
+              <img {...imgSet("/images/home-hotshot.jpg", "(min-width: 768px) 33vw, 100vw")} alt="" width={1376} height={768} loading="lazy" decoding="async" />
               <h3>Hot Shot Authority</h3>
             </SmartLink>
             <SmartLink to="/box-authority" className="home-truck-card">
-              <img src="/images/home-boxtruck.jpg" alt="" />
+              <img {...imgSet("/images/home-boxtruck.jpg", "(min-width: 768px) 33vw, 100vw")} alt="" width={1376} height={768} loading="lazy" decoding="async" />
               <h3>Box Truck, Sprinter Van &amp;<br className="hidden sm:block" /> Miscellaneous Equipment</h3>
             </SmartLink>
           </div>

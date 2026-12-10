@@ -20,6 +20,7 @@ import KeywordClusterSection from "../components/KeywordClusterSection";
 import LinkedProse from "../components/LinkedProse";
 import RichFaqSection from "../components/RichFaqSection";
 import SmartLink from "../components/SmartLink";
+import { imgSet } from "../lib/images";
 
 /**
  * University page (Handbook Steps 29 + 34, enriched with clickable full written
@@ -166,9 +167,10 @@ export default function University({
                         className="relative block overflow-hidden bg-navy"
                       >
                         <img
-                          src={lesson.image}
+                          {...imgSet(lesson.image, "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw")}
                           alt={lesson.imageAlt}
                           loading="lazy"
+                          decoding="async"
                           width={640}
                           height={360}
                           className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"

@@ -2,11 +2,13 @@ import type { WebArticle } from "./types";
 import { ARTICLES_PART_1 } from "./articlesPart1";
 import { ARTICLES_PART_2 } from "./articlesPart2";
 import { ARTICLES_PART_3 } from "./articlesPart3";
+import { ARTICLES_PART_4 } from "./articlesPart4";
 
 export const ALL_ARTICLES: WebArticle[] = [
   ...ARTICLES_PART_1,
   ...ARTICLES_PART_2,
   ...ARTICLES_PART_3,
+  ...ARTICLES_PART_4,
 ];
 
 export const ARTICLE_CATEGORIES = [
@@ -28,6 +30,16 @@ export function getArticleBySlug(slug: string): WebArticle | undefined {
  * Ordered longest-first so multi-word long-tail phrases match cleanly first.
  */
 export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }[] = [
+  {
+    phrase: "start a box truck business",
+    to: "/articles/how-to-start-a-box-truck-business",
+    title: "How to Start a Box Truck Business: Authority & Filings",
+  },
+  {
+    phrase: "start a trucking company",
+    to: "/articles/how-to-start-a-trucking-company",
+    title: "How to Start a Trucking Company: 10-Step Guide",
+  },
   {
     phrase: "Nation's Largest Fuel Discount Network",
     to: "/circle-network",

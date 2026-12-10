@@ -11,24 +11,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.freetruckingauthority.com/cart</loc>
-    <lastmod>2026-10-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.freetruckingauthority.com/logo.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.freetruckingauthority.com/checkout</loc>
-    <lastmod>2026-10-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.freetruckingauthority.com/images/home-blue-semi.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.freetruckingauthority.com/box-authority</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -350,6 +332,24 @@
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://www.freetruckingauthority.com/images/lessons/usdot-vs-mc.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.freetruckingauthority.com/articles/how-to-start-a-trucking-company</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/authority-or-lease-on.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.freetruckingauthority.com/articles/how-to-start-a-box-truck-business</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/home-boxtruck.jpg</image:loc>
     </image:image>
   </url>
   <url>

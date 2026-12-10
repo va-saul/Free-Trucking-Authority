@@ -503,9 +503,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
   if (route.kind === "already-applied") {
     const canonicalUrl = `${SITE_URL}/already-applied`;
     return {
-      title: "Free USDOT & MC Authority Readiness Check",
+      title: "MC Number Lookup: Free USDOT & MC Status Check",
       description:
-        "Submitted your FMCSA application? Check your USDOT or MC record free and review MCS-150 status, BOC-3, BMC-91 insurance, UCR, and audit readiness.",
+        "Free MC number lookup: check any USDOT or MC record, then review authority status, BOC-3, BMC-91 insurance, MCS-150, UCR, and audit readiness.",
       keywords: [
         ...ALREADY_APPLIED_SEO_DATA.shortKeywords.map((k) => k.keyword),
         ...ALREADY_APPLIED_SEO_DATA.longKeywords.map((k) => k.keyword),
@@ -621,9 +621,9 @@ export function getRouteSeo(route: RouteMatch): RouteSeoPayload {
 
   // Home route "/"
   return {
-    title: `${BRAND.name} | Free Authority Education`,
+    title: "Trucking Authority: Free Guides to Get Your MC & USDOT",
     description:
-      "Learn trucking authority with free lessons, guides, and live USDOT/MC readiness checks. Explore transparent filing help from QP; government fees are separate.",
+      "Free trucking authority lessons: how to get your MC and USDOT numbers, BOC-3, insurance, IFTA and costs. Free MC lookup tool. Gov't fees separate.",
     keywords: [
       ...HOME_SEO_DATA.shortKeywords.map((k) => k.keyword),
       ...HOME_SEO_DATA.longKeywords.map((k) => k.keyword),
@@ -670,7 +670,9 @@ export function applySeoToDocument(seo: RouteSeoPayload) {
   upsertMeta(
     "name",
     "robots",
-    "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    seo.canonicalPath === "/cart" || seo.canonicalPath === "/checkout"
+      ? "noindex, follow"
+      : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
   );
   upsertMeta("name", "author", `${BRAND.instructorName}, ${BRAND.name}`);
   upsertMeta("property", "og:site_name", BRAND.name);

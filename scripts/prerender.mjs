@@ -132,6 +132,7 @@ if (brokenLinks.length > 0) {
 
 const template = fs.readFileSync(path.join(DIST, "index.html"), "utf-8");
 const authorLabel = `${ssr.BRAND.instructorName}, ${ssr.BRAND.name}`;
+const NOINDEX_ROUTES = new Set(["/cart", "/checkout"]);
 const sitemapEntries = [];
 const seoIssues = [];
 const canonicalUrls = new Set();
@@ -196,6 +197,15 @@ for (const routePath of routes) {
     .replace("<!--TAU_HEAD_META-->", buildHeadBlock(seo, authorLabel))
     .replace("<!--TAU_APP_HTML-->", appHtml);
 
+  // Transactional pages carry no search value: keep them out of the index.
+  const noindex = NOINDEX_ROUTES.has(routePath);
+  if (noindex) {
+    html = html.replace(
+      /<meta\s+name="robots"\s+content="[^"]*"\s*\/>/,
+      '<meta name="robots" content="noindex, follow" />'
+    );
+  }
+
   const outFile =
     routePath === "/"
       ? path.join(DIST, "index.html")
@@ -203,6 +213,7 @@ for (const routePath of routes) {
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, html, "utf-8");
 
+  if (noindex) continue;
   sitemapEntries.push({
     url: seo.canonicalUrl,
     image: seo.ogImage,
