@@ -11,6 +11,8 @@ export interface PageContentEnrichment {
 export const HOME_SEO_DATA: PageContentEnrichment = {
   shortKeywords: [
     { keyword: "How to Start a Trucking Company", to: "/articles/how-to-start-a-trucking-company" },
+    { keyword: "MC Number Lookup", to: "/articles/mc-number-lookup-guide" },
+    { keyword: "How to Check a Freight Broker", to: "/articles/how-to-check-a-freight-broker" },
     { keyword: "How to Start a Box Truck Business", to: "/articles/how-to-start-a-box-truck-business" },
     { keyword: "How to Get an MC Number", to: "/articles/how-to-get-trucking-authority" },
     { keyword: "Trucking Authority Guide", to: "/articles/how-to-get-trucking-authority" },

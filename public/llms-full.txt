@@ -52,6 +52,8 @@
 - [What Is Free Trucking Authority? Plain Definition & What It Really Costs](https://www.freetruckingauthority.com/articles/what-is-free-trucking-authority): The phrase everyone searches and nobody defines cleanly: what 'free trucking authority' means, what is actually free, what still costs money, and how 'free processing' offers really work.
 - [How to Start a Trucking Company: 10-Step Guide for New Owner-Operators](https://www.freetruckingauthority.com/articles/how-to-start-a-trucking-company): From choosing your equipment to hauling your first load: the order of operations for launching a trucking company without stalled filings or expensive re-dos.
 - [How to Start a Box Truck Business: Authority, Insurance & Filings](https://www.freetruckingauthority.com/articles/how-to-start-a-box-truck-business): A practical launch plan for 10,001–26,000 lb box trucks and Sprinter vans: what you need, what you can skip, and how to avoid paying for filings that do not apply.
+- [MC Number Lookup: How to Check Any Carrier's Authority, Insurance & Safety Record](https://www.freetruckingauthority.com/articles/mc-number-lookup-guide): Look up any motor carrier in minutes and know exactly what ACTIVE, NOT AUTHORIZED, and a missing insurance filing really mean.
+- [How to Check a Freight Broker: Authority, Bond, Credit & Double-Brokering Red Flags](https://www.freetruckingauthority.com/articles/how-to-check-a-freight-broker): A five-minute vetting routine that protects you from unpaid loads, fake brokers, and double-brokering scams.
 
 ## Complete Reference
 - [Full LLM Knowledge Index](https://www.freetruckingauthority.com/llms-full.txt)
@@ -144,3 +146,9 @@ To start a trucking company, (1) choose your equipment and freight niche, (2) de
 
 ### How to Start a Box Truck Business: Authority, Insurance & Filings (https://www.freetruckingauthority.com/articles/how-to-start-a-box-truck-business)
 To start a box truck business hauling freight across state lines, form an LLC and get an EIN, then apply to FMCSA for a USDOT number and MC operating authority. Have a process agent file Form BOC-3 and bind commercial insurance so your insurer files Form BMC-91, then register UCR. A two-axle box truck at 26,000 lbs or less generally does not need IRP plates, IFTA, Form 2290, or a CDL.
+
+### MC Number Lookup: How to Check Any Carrier's Authority, Insurance & Safety Record (https://www.freetruckingauthority.com/articles/mc-number-lookup-guide)
+To look up an MC number, search the number on FMCSA's public SAFER Company Snapshot or Licensing & Insurance (L&I) system, or use the free carrier check on our Already Applied page. The record shows the carrier's legal name, USDOT and MC numbers, whether operating authority is ACTIVE or NOT AUTHORIZED, the BOC-3 and BMC-91 insurance filings on record, and the safety and inspection data tied to the USDOT number.
+
+### How to Check a Freight Broker: Authority, Bond, Credit & Double-Brokering Red Flags (https://www.freetruckingauthority.com/articles/how-to-check-a-freight-broker)
+Before you accept a load, (1) confirm the broker holds active FMCSA broker authority, (2) confirm a $75,000 surety bond or trust fund filing is on record, (3) check the broker's commercial credit and days-to-pay with a credit reporting service or factoring partner, (4) read the rate confirmation and make sure the company on it matches the company that called you, and (5) never move a load to another carrier unless your contract allows it.

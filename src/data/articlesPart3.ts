@@ -217,6 +217,7 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "your-paperwork-readiness-checklist",
     ],
     relatedArticleSlugs: [
+      "mc-number-lookup-guide",
       "how-to-start-a-trucking-company",
       "trucking-company-startup-costs-breakdown",
       "how-to-get-trucking-authority",

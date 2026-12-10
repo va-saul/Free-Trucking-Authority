@@ -251,6 +251,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "understanding-the-circle-network-offer",
     ],
     relatedArticleSlugs: [
+      "how-to-check-a-freight-broker",
       "scac-code-and-broker-packet-guide",
       "trucking-company-startup-costs-breakdown",
       "commercial-truck-insurance-requirements",
@@ -551,6 +552,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
     ],
     relatedLessonSlugs: ["getting-set-up-to-get-paid", "broker-review-protecting-your-load"],
     relatedArticleSlugs: [
+      "how-to-check-a-freight-broker",
       "freight-factoring-vs-quick-pay-guide",
       "commercial-truck-insurance-requirements",
       "trucking-llc-and-ein-setup-guide",
@@ -852,6 +854,7 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "usdot-vs-operating-authority",
     ],
     relatedArticleSlugs: [
+      "mc-number-lookup-guide",
       "boc-3-process-agent-filing-guide",
       "commercial-truck-insurance-requirements",
       "new-entrant-dot-safety-audit-checklist",

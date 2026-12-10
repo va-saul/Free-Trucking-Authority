@@ -274,6 +274,7 @@ export const ARTICLES_PART_1: WebArticle[] = [
     ],
     relatedLessonSlugs: ["usdot-vs-operating-authority", "authority-or-lease-on"],
     relatedArticleSlugs: [
+      "mc-number-lookup-guide",
       "how-to-start-a-box-truck-business",
       "how-to-get-trucking-authority",
       "activate-pending-trucking-authority-guide",

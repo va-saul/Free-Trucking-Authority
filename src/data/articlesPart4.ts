@@ -383,4 +383,301 @@ export const ARTICLES_PART_4: WebArticle[] = [
       },
     ],
   },
+  {
+    slug: "mc-number-lookup-guide",
+    category: "Authority Filings",
+    title: "MC Number Lookup: How to Check Any Carrier's Authority, Insurance & Safety Record",
+    metaTitle: "MC Number Lookup: How to Check Any Carrier's Authority",
+    metaDescription:
+      "MC number lookup guide: search by MC or USDOT number, read authority status, insurance filings, and safety data, plus a free carrier check tool.",
+    excerpt:
+      "Look up any motor carrier in minutes and know exactly what ACTIVE, NOT AUTHORIZED, and a missing insurance filing really mean.",
+    heroImage: "/images/lessons/usdot-vs-mc.jpg",
+    heroAlt: "Laptop showing a motor carrier record beside USDOT and MC number paperwork",
+    heroCaption:
+      "A carrier lookup answers three questions: is the authority active, is insurance on file, and what does the safety record show?",
+    publishedDate: "2026-12-10",
+    updatedDate: "2026-12-10",
+    readMinutes: 6,
+    quickAnswer:
+      "To look up an MC number, search the number on FMCSA's public SAFER Company Snapshot or Licensing & Insurance (L&I) system, or use the free carrier check on our Already Applied page. The record shows the carrier's legal name, USDOT and MC numbers, whether operating authority is ACTIVE or NOT AUTHORIZED, the BOC-3 and BMC-91 insurance filings on record, and the safety and inspection data tied to the USDOT number.",
+    keyTakeaways: [
+      "An MC number is the docket number for for-hire operating authority. The USDOT number is the company's safety identifier. Most lookups work with either one.",
+      "ACTIVE authority with BOC-3 and insurance on file means a carrier can legally haul regulated freight for hire. NOT AUTHORIZED means it cannot yet.",
+      "Brokers and shippers check this record before they load you, so look up your own number to see what they will see.",
+      "If your record looks wrong, the cause is usually a missing BOC-3, a rejected BMC-91 insurance filing, or a legal-name mismatch.",
+    ],
+    diagram: {
+      title: "What a Carrier Lookup Tells You",
+      subtitle: "Read the record in this order.",
+      steps: [
+        {
+          badge: "Step 1",
+          heading: "Identity",
+          detail: "Legal name, USDOT number, MC number, and address should match the carrier's insurance and paperwork.",
+        },
+        {
+          badge: "Step 2",
+          heading: "Authority Status",
+          detail: "ACTIVE means authority is granted. NOT AUTHORIZED means something is still pending or missing.",
+        },
+        {
+          badge: "Step 3",
+          heading: "Filings",
+          detail: "BOC-3 process agent and BMC-91 insurance must be on record before authority activates.",
+        },
+        {
+          badge: "Step 4",
+          heading: "Safety Data",
+          detail: "Inspections, crashes, and out-of-service data attach to the USDOT number.",
+        },
+      ],
+    },
+    sections: [
+      {
+        id: "how-to-look-up-an-mc-number",
+        heading: "How to look up an MC number",
+        paragraphs: [
+          "FMCSA publishes carrier records for free. The SAFER Company Snapshot lets you search by USDOT number, MC number, or company name, and the Licensing & Insurance system shows operating authority and insurance filings for a docket number.",
+          "You can also use the free carrier check on our Already Applied page, which is built for new carriers who have submitted an application and want to confirm what FMCSA currently shows.",
+        ],
+        callout: {
+          title: "Check your own record first",
+          body: "Brokers see what FMCSA shows, not what you meant to file. Look up your own MC and USDOT numbers before you start booking loads.",
+        },
+      },
+      {
+        id: "reading-the-result",
+        heading: "What each field means",
+        paragraphs: ["Use this table to translate the most common results."],
+        table: {
+          caption: "Common carrier lookup results",
+          headers: ["What you see", "What it means", "What to do"],
+          rows: [
+            ["Authority: ACTIVE", "Operating authority is granted", "You can book regulated for-hire freight"],
+            ["Authority: NOT AUTHORIZED", "Application pending, or a filing is missing", "Check BOC-3, BMC-91, and the ~21-day vetting window"],
+            ["Insurance: Required $750,000 / On file $0", "Insurer has not filed BMC-91 yet", "Ask your insurer to e-file BMC-91 with your exact legal name"],
+            ["No BOC-3 on file", "No process agent filing recorded", "Have a blanket process agent file BOC-3 electronically"],
+            ["Name differs from insurance policy", "Legal-name mismatch can reject filings", "Align the name on FMCSA, insurance, and your LLC"],
+          ],
+        },
+      },
+      {
+        id: "usdot-vs-mc-in-lookups",
+        heading: "USDOT number vs. MC number in a lookup",
+        paragraphs: [
+          "The USDOT number identifies the company for safety inspections, crash data, and fleet records. The MC number is the docket for operating authority. If you only have one, search with it: the record links to the other.",
+          "A carrier with a USDOT number but no active MC number can still show safety data while having no authority to haul regulated freight for hire.",
+        ],
+      },
+      {
+        id: "why-lookups-matter",
+        heading: "Why lookups matter before you haul",
+        paragraphs: [
+          "For carriers, an active record is what lets brokers load you. For brokers and shippers, a lookup is basic vetting before releasing freight. Owner-operators should also look up brokers before they accept loads. See our guide on checking a freight broker.",
+        ],
+      },
+    ],
+    shortKeywords: [
+      { keyword: "Free Carrier Lookup Tool", to: "/already-applied" },
+      { keyword: "USDOT vs MC Number", to: "/articles/usdot-vs-mc-number-guide" },
+      { keyword: "MC Authority Still Pending", to: "/articles/activate-pending-trucking-authority-guide" },
+      { keyword: "BOC-3 Filing", to: "/articles/boc-3-process-agent-filing-guide" },
+      { keyword: "Check a Freight Broker", to: "/articles/how-to-check-a-freight-broker" },
+    ],
+    longKeywords: [
+      { keyword: "why does my MC number show not authorized", to: "/articles/activate-pending-trucking-authority-guide" },
+      { keyword: "do I need an MC number or just a USDOT number", to: "/university/usdot-vs-operating-authority" },
+      { keyword: "how to start a trucking company with your own MC number", to: "/articles/how-to-start-a-trucking-company" },
+      { keyword: "commercial truck insurance requirements and BMC-91 filing", to: "/articles/commercial-truck-insurance-requirements" },
+    ],
+    externalArticles: [
+      {
+        title: "FMCSA SAFER System — Public Carrier Snapshot",
+        publisher: "FMCSA SAFER",
+        url: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx",
+        summary: "Search any carrier by USDOT number, MC number, or name.",
+      },
+      {
+        title: "FMCSA Registration & Licensing Official Portal",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration",
+        summary: "Official rules for USDOT numbers, operating authority, and filings.",
+      },
+    ],
+    relatedLessonSlugs: ["usdot-vs-operating-authority", "boc-3-explained", "broker-review-protecting-your-load"],
+    relatedArticleSlugs: [
+      "usdot-vs-mc-number-guide",
+      "activate-pending-trucking-authority-guide",
+      "how-to-check-a-freight-broker",
+    ],
+    faqs: [
+      {
+        q: "How do I look up an MC number for free?",
+        a: "Search the MC number on FMCSA's public SAFER Company Snapshot or Licensing & Insurance system, or use the free carrier check on our Already Applied page. Both are free and need no account.",
+      },
+      {
+        q: "What does NOT AUTHORIZED mean in an MC lookup?",
+        a: "It means the carrier does not currently hold active operating authority. For new applicants it usually means the vetting window is still running, or a BOC-3 or BMC-91 insurance filing has not been recorded yet.",
+      },
+      {
+        q: "Can I look up a carrier with only a USDOT number?",
+        a: "Yes. The USDOT number identifies the company, and its record links to the MC number if one exists.",
+      },
+      {
+        q: "Why does my insurance show as not on file?",
+        a: "Your insurer must e-file Form BMC-91 or BMC-91X with FMCSA under your exact legal name and docket. A certificate of insurance alone does not update the FMCSA record.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-a-freight-broker",
+    category: "Insurance & Cash Flow",
+    title: "How to Check a Freight Broker: Authority, Bond, Credit & Double-Brokering Red Flags",
+    metaTitle: "How to Check a Freight Broker: Credit, Bond & Authority",
+    metaDescription:
+      "Check a freight broker before you haul: verify FMCSA authority, the $75,000 bond, payment history and credit, and spot double-brokering red flags.",
+    excerpt:
+      "A five-minute vetting routine that protects you from unpaid loads, fake brokers, and double-brokering scams.",
+    heroImage: "/images/lessons/broker-review.jpg",
+    heroAlt: "Owner-operator reviewing a freight broker's authority and credit information on a laptop",
+    heroCaption:
+      "Most unpaid-load problems are visible in the broker's authority record, bond status, and payment history before you ever accept the load.",
+    publishedDate: "2026-12-10",
+    updatedDate: "2026-12-10",
+    readMinutes: 7,
+    quickAnswer:
+      "Before you accept a load, (1) confirm the broker holds active FMCSA broker authority, (2) confirm a $75,000 surety bond or trust fund filing is on record, (3) check the broker's commercial credit and days-to-pay with a credit reporting service or factoring partner, (4) read the rate confirmation and make sure the company on it matches the company that called you, and (5) never move a load to another carrier unless your contract allows it.",
+    keyTakeaways: [
+      "A broker must hold active FMCSA broker authority and a financial security filing, currently $75,000, before it can arrange freight.",
+      "Credit and payment history tell you how likely you are to be paid. Authority only tells you the broker is legal.",
+      "Double brokering means a carrier re-brokers a load without the shipper's or broker's permission. It is a common cause of unpaid loads.",
+      "Factoring companies often vet brokers for you, which is one reason many new carriers factor their first loads.",
+    ],
+    diagram: {
+      title: "Five-Minute Broker Check",
+      subtitle: "Run these checks before you accept any load.",
+      steps: [
+        {
+          badge: "Check 1",
+          heading: "Authority",
+          detail: "Search the broker's MC number and confirm active broker authority and matching legal name.",
+        },
+        {
+          badge: "Check 2",
+          heading: "Bond",
+          detail: "Confirm a $75,000 surety bond or trust fund filing is on record and not cancelled.",
+        },
+        {
+          badge: "Check 3",
+          heading: "Credit & Pay",
+          detail: "Check commercial credit and average days to pay before you commit your truck.",
+        },
+        {
+          badge: "Check 4",
+          heading: "Paperwork",
+          detail: "Match the company on the rate confirmation to the company that contacted you.",
+        },
+      ],
+    },
+    sections: [
+      {
+        id: "verify-broker-authority",
+        heading: "Step 1: Verify the broker's authority",
+        paragraphs: [
+          "Look up the broker's MC number in FMCSA's Licensing & Insurance system. You are looking for active broker authority, a legal name that matches the rate confirmation, and a physical address that makes sense. Be cautious of recently created records, mismatched names, or a broker who will not give you an MC number.",
+          "A free lookup takes under a minute. Our MC number lookup guide explains how to read the result.",
+        ],
+      },
+      {
+        id: "check-the-surety-bond",
+        heading: "Step 2: Check the $75,000 bond",
+        paragraphs: [
+          "FMCSA requires property brokers to maintain $75,000 in financial security, either as a surety bond or a trust fund. The filing is what you would claim against if a broker fails to pay, so a cancelled or missing filing is a serious red flag.",
+          "Bond claims have their own procedures and deadlines, so read the broker's bond information and ask your factoring partner or an attorney before filing one.",
+        ],
+      },
+      {
+        id: "broker-credit-and-payment-history",
+        heading: "Step 3: Check credit and payment history",
+        paragraphs: [
+          "Legal authority does not guarantee payment. Check the broker's commercial credit rating and average days to pay through a credit reporting service, your factoring company, or a trusted carrier community. Slow-paying or unrated brokers are a cash-flow risk even when everything else checks out.",
+        ],
+        bullets: [
+          "Ask how long the broker has been in business and what its typical payment terms are.",
+          "Confirm quick-pay options and fees in writing before you accept the load.",
+          "If you factor, ask your factor whether the broker is approved before you haul.",
+        ],
+      },
+      {
+        id: "spot-double-brokering",
+        heading: "Spot double-brokering red flags",
+        paragraphs: [
+          "Double brokering happens when a party that does not have permission re-brokers a load to another carrier, often leaving the real carrier unpaid. Warning signs include a rate far above market, a company name on the rate confirmation that differs from the caller, pressure to skip paperwork, and a refusal to confirm the original shipper.",
+          "If you believe you have been the victim of double brokering or fraud, document everything, contact your insurer and factoring partner, and consider filing a complaint with FMCSA's National Consumer Complaint Database.",
+        ],
+        table: {
+          caption: "Red flags vs. what to do",
+          headers: ["Red flag", "Why it matters", "What to do"],
+          rows: [
+            ["Rate far above market", "Often a sign of a fake or re-brokered load", "Verify the shipper and broker directly"],
+            ["Name on rate con differs from caller", "Possible identity spoofing", "Call the broker at the number listed on FMCSA"],
+            ["Refuses to share MC number", "Authority cannot be verified", "Do not accept the load"],
+            ["Pressure to skip paperwork", "Removes your payment protection", "Require a signed rate confirmation"],
+          ],
+        },
+      },
+    ],
+    shortKeywords: [
+      { keyword: "MC Number Lookup Guide", to: "/articles/mc-number-lookup-guide" },
+      { keyword: "Broker Review Lesson", to: "/university/broker-review-protecting-your-load" },
+      { keyword: "Freight Factoring Guide", to: "/articles/freight-factoring-vs-quick-pay-guide" },
+      { keyword: "SCAC & Broker Packet", to: "/articles/scac-code-and-broker-packet-guide" },
+      { keyword: "How to Start a Trucking Company", to: "/articles/how-to-start-a-trucking-company" },
+    ],
+    longKeywords: [
+      { keyword: "how to avoid double brokering scams as a new carrier", to: "/university/broker-review-protecting-your-load" },
+      { keyword: "freight factoring versus broker quick pay for new authority", to: "/articles/freight-factoring-vs-quick-pay-guide" },
+      { keyword: "how to build a broker carrier packet", to: "/articles/scac-code-and-broker-packet-guide" },
+      { keyword: "how to look up a carrier or broker MC number", to: "/articles/mc-number-lookup-guide" },
+    ],
+    externalArticles: [
+      {
+        title: "FMCSA SAFER System — Public Carrier Snapshot",
+        publisher: "FMCSA SAFER",
+        url: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx",
+        summary: "Verify any broker's or carrier's public registration record.",
+      },
+      {
+        title: "FMCSA Registration & Licensing Official Portal",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration",
+        summary: "Official rules for broker and carrier registration and financial responsibility.",
+      },
+    ],
+    relatedLessonSlugs: ["broker-review-protecting-your-load", "getting-set-up-to-get-paid"],
+    relatedArticleSlugs: [
+      "mc-number-lookup-guide",
+      "freight-factoring-vs-quick-pay-guide",
+      "scac-code-and-broker-packet-guide",
+    ],
+    faqs: [
+      {
+        q: "How do I check if a freight broker is legitimate?",
+        a: "Look up the broker's MC number in FMCSA's Licensing & Insurance system, confirm active broker authority and a financial security filing, check commercial credit and payment history, and make sure the company on the rate confirmation matches the company that contacted you.",
+      },
+      {
+        q: "How much bond does a freight broker need?",
+        a: "FMCSA requires property brokers to maintain $75,000 in financial security, through a surety bond or trust fund filing.",
+      },
+      {
+        q: "What is double brokering?",
+        a: "Double brokering is when a party re-brokers a load to another carrier without permission from the shipper or original broker. It often leaves the carrier that hauled the load unpaid.",
+      },
+      {
+        q: "Where can I report double brokering or broker fraud?",
+        a: "Document everything, notify your insurer and factoring partner, and consider filing a complaint with FMCSA's National Consumer Complaint Database. Consult an attorney for payment disputes.",
+      },
+    ],
+  },
 ];

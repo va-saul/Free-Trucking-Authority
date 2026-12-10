@@ -353,6 +353,24 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.freetruckingauthority.com/articles/mc-number-lookup-guide</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/usdot-vs-mc.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.freetruckingauthority.com/articles/how-to-check-a-freight-broker</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.freetruckingauthority.com/images/lessons/broker-review.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.freetruckingauthority.com/already-applied</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
