@@ -31,6 +31,141 @@ export function getArticleBySlug(slug: string): WebArticle | undefined {
  */
 export const INLINE_KEYWORD_LINKS: { phrase: string; to: string; title: string }[] = [
   {
+    phrase: "MC number lookup",
+    to: "/articles/mc-number-lookup-guide",
+    title: "MC Number Lookup: How to Check Any Carrier's Authority",
+  },
+  {
+    phrase: "carrier lookup",
+    to: "/articles/mc-number-lookup-guide",
+    title: "MC Number Lookup: How to Check Any Carrier's Authority",
+  },
+  {
+    phrase: "look up an MC number",
+    to: "/articles/mc-number-lookup-guide",
+    title: "MC Number Lookup: How to Check Any Carrier's Authority",
+  },
+  {
+    phrase: "check a freight broker",
+    to: "/articles/how-to-check-a-freight-broker",
+    title: "How to Check a Freight Broker: Credit, Bond & Authority",
+  },
+  {
+    phrase: "freight broker credit",
+    to: "/articles/how-to-check-a-freight-broker",
+    title: "How to Check a Freight Broker: Credit, Bond & Authority",
+  },
+  {
+    phrase: "broker vetting",
+    to: "/articles/how-to-check-a-freight-broker",
+    title: "How to Check a Freight Broker: Credit, Bond & Authority",
+  },
+  {
+    phrase: "surety bond",
+    to: "/articles/how-to-check-a-freight-broker",
+    title: "How to Check a Freight Broker: Credit, Bond & Authority",
+  },
+  {
+    phrase: "double-brokering",
+    to: "/articles/how-to-check-a-freight-broker",
+    title: "How to Check a Freight Broker: Credit, Bond & Authority",
+  },
+  {
+    phrase: "Drug & Alcohol Clearinghouse",
+    to: "/articles/new-entrant-dot-safety-audit-checklist",
+    title: "FMCSA New Entrant Safety Audit Checklist",
+  },
+  {
+    phrase: "box truck authority",
+    to: "/box-authority",
+    title: "Box Truck Authority Setup",
+  },
+  {
+    phrase: "hot shot authority",
+    to: "/articles/hot-shot-authority-setup-guide",
+    title: "Hot Shot Authority Setup Guide",
+  },
+  {
+    phrase: "Trucking Authority University",
+    to: "/university",
+    title: "Trucking Authority University free lessons",
+  },
+  {
+    phrase: "free lessons",
+    to: "/university",
+    title: "Trucking Authority University free lessons",
+  },
+  {
+    phrase: "Web Articles",
+    to: "/articles",
+    title: "Trucking authority web articles",
+  },
+  {
+    phrase: "cargo insurance",
+    to: "/articles/commercial-truck-insurance-requirements",
+    title: "Commercial Truck Insurance Requirements",
+  },
+  {
+    phrase: "trucking insurance",
+    to: "/articles/commercial-truck-insurance-requirements",
+    title: "Commercial Truck Insurance Requirements",
+  },
+  {
+    phrase: "BMC-91X",
+    to: "/articles/commercial-truck-insurance-requirements",
+    title: "Commercial Truck Insurance Requirements",
+  },
+  {
+    phrase: "HVUT",
+    to: "/articles/ucr-mcs-150-form-2290-compliance-guide",
+    title: "Form 2290, UCR & MCS-150 Filing Guide",
+  },
+  {
+    phrase: "process agents",
+    to: "/articles/boc-3-process-agent-filing-guide",
+    title: "BOC-3 Filing Guide",
+  },
+  {
+    phrase: "USDOT and MC",
+    to: "/articles/usdot-vs-mc-number-guide",
+    title: "USDOT vs MC Number Guide",
+  },
+  {
+    phrase: "pending authority",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "Activate Pending Trucking Authority",
+  },
+  {
+    phrase: "vetting window",
+    to: "/articles/activate-pending-trucking-authority-guide",
+    title: "Activate Pending Trucking Authority",
+  },
+  {
+    phrase: "start-up costs",
+    to: "/articles/trucking-company-startup-costs-breakdown",
+    title: "Trucking Company Startup Costs",
+  },
+  {
+    phrase: "trucking LLC",
+    to: "/articles/trucking-llc-and-ein-setup-guide",
+    title: "Trucking LLC & EIN Setup Guide",
+  },
+  {
+    phrase: "free consultation",
+    to: "/contact",
+    title: "Request a free filing consultation",
+  },
+  {
+    phrase: "Free Authority Setup",
+    to: "/free-authority-setup",
+    title: "Free Authority Setup",
+  },
+  {
+    phrase: "authority aging",
+    to: "/authority-aging-setup",
+    title: "Authority Aging Setup",
+  },
+  {
     phrase: "start a box truck business",
     to: "/articles/how-to-start-a-box-truck-business",
     title: "How to Start a Box Truck Business: Authority & Filings",

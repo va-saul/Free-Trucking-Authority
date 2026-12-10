@@ -177,6 +177,42 @@ export const ARTICLES_PART_4: WebArticle[] = [
         url: "https://www.sba.gov/business-guide/10-steps-start-your-business",
         summary: "General business-formation checklist covering entity choice, EIN, licenses, and banking.",
       },
+      {
+        title: "FMCSA Safety Planner",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://csa.fmcsa.dot.gov/safetyplanner/",
+        summary: "Free guide to federal safety regulations for new motor carriers.",
+      },
+      {
+        title: "FMCSA Drug & Alcohol Clearinghouse",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://clearinghouse.fmcsa.dot.gov/",
+        summary: "The federal database of CDL driver drug and alcohol violations.",
+      },
+      {
+        title: "FMCSA Insurance Filing Requirements",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+        summary: "Which insurance forms (BMC-91, BMC-84, BMC-85) apply and who files them.",
+      },
+      {
+        title: "Get an Employer Identification Number (EIN)",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+        summary: "Free official EIN application directly from the IRS.",
+      },
+      {
+        title: "Do I Need a USDOT Number?",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number",
+        summary: "FMCSA's official test for whether your vehicles and operation require USDOT registration.",
+      },
+      {
+        title: "Unified Carrier Registration Plan",
+        publisher: "UCR Plan",
+        url: "https://plan.ucr.gov/",
+        summary: "Official annual UCR registration and fee portal.",
+      },
     ],
     relatedLessonSlugs: [
       "authority-or-lease-on",
@@ -187,6 +223,12 @@ export const ARTICLES_PART_4: WebArticle[] = [
       "how-to-get-trucking-authority",
       "trucking-company-startup-costs-breakdown",
       "own-authority-vs-lease-on-guide",
+    
+      "mc-number-lookup-guide",
+      "how-to-check-a-freight-broker",
+      "new-entrant-dot-safety-audit-checklist",
+      "trucking-llc-and-ein-setup-guide",
+      "hot-shot-authority-setup-guide",
     ],
     faqs: [
       {
@@ -349,6 +391,42 @@ export const ARTICLES_PART_4: WebArticle[] = [
         url: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx",
         summary: "Look up any carrier's public authority and safety record before you book or hire.",
       },
+      {
+        title: "Do I Need a USDOT Number?",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number",
+        summary: "FMCSA's official test for whether your vehicles and operation require USDOT registration.",
+      },
+      {
+        title: "FMCSA Insurance Filing Requirements",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+        summary: "Which insurance forms (BMC-91, BMC-84, BMC-85) apply and who files them.",
+      },
+      {
+        title: "FMCSA Process Agents",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/process-agents",
+        summary: "Official explanation of blanket process agents and Form BOC-3.",
+      },
+      {
+        title: "Get an Employer Identification Number (EIN)",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+        summary: "Free official EIN application directly from the IRS.",
+      },
+      {
+        title: "FMCSA Safety Planner",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://csa.fmcsa.dot.gov/safetyplanner/",
+        summary: "Free guide to federal safety regulations for new motor carriers.",
+      },
+      {
+        title: "Unified Carrier Registration Plan",
+        publisher: "UCR Plan",
+        url: "https://plan.ucr.gov/",
+        summary: "Official annual UCR registration and fee portal.",
+      },
     ],
     relatedLessonSlugs: [
       "usdot-vs-operating-authority",
@@ -359,6 +437,12 @@ export const ARTICLES_PART_4: WebArticle[] = [
       "how-to-start-a-trucking-company",
       "usdot-vs-mc-number-guide",
       "commercial-truck-insurance-requirements",
+    
+      "mc-number-lookup-guide",
+      "how-to-check-a-freight-broker",
+      "trucking-llc-and-ein-setup-guide",
+      "new-entrant-dot-safety-audit-checklist",
+      "trucking-compliance-calendar-guide",
     ],
     faqs: [
       {
@@ -504,12 +588,40 @@ export const ARTICLES_PART_4: WebArticle[] = [
         url: "https://www.fmcsa.dot.gov/registration",
         summary: "Official rules for USDOT numbers, operating authority, and filings.",
       },
+      {
+        title: "FMCSA Licensing & Insurance (L&I) Public Search",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://li-public.fmcsa.dot.gov/",
+        summary: "Look up operating authority, BOC-3, and insurance filings by MC or USDOT number.",
+      },
+      {
+        title: "Types of Operating Authority",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/types-operating-authority",
+        summary: "Official overview of motor carrier, broker, and freight forwarder authority types.",
+      },
+      {
+        title: "Updating Your FMCSA Registration",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/updating-your-registration",
+        summary: "How to file the biennial MCS-150 update and keep your registration current.",
+      },
+      {
+        title: "Do I Need a USDOT Number?",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number",
+        summary: "FMCSA's official test for whether your vehicles and operation require USDOT registration.",
+      },
     ],
     relatedLessonSlugs: ["usdot-vs-operating-authority", "boc-3-explained", "broker-review-protecting-your-load"],
     relatedArticleSlugs: [
       "usdot-vs-mc-number-guide",
       "activate-pending-trucking-authority-guide",
       "how-to-check-a-freight-broker",
+    
+      "how-to-start-a-trucking-company",
+      "boc-3-process-agent-filing-guide",
+      "commercial-truck-insurance-requirements",
     ],
     faqs: [
       {
@@ -654,12 +766,51 @@ export const ARTICLES_PART_4: WebArticle[] = [
         url: "https://www.fmcsa.dot.gov/registration",
         summary: "Official rules for broker and carrier registration and financial responsibility.",
       },
+      {
+        title: "FMCSA Licensing & Insurance (L&I) Public Search",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://li-public.fmcsa.dot.gov/",
+        summary: "Look up operating authority, BOC-3, and insurance filings by MC or USDOT number.",
+      },
+      {
+        title: "FMCSA Registration Fraud Alerts",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/fraud-alerts",
+        summary: "Official warnings about registration scams, fake brokers, and impersonation of FMCSA.",
+      },
+      {
+        title: "National Consumer Complaint Database",
+        publisher: "FMCSA National Consumer Complaint Database",
+        url: "https://nccdb.fmcsa.dot.gov/",
+        summary: "File or review complaints about carriers and brokers, including household goods and freight disputes.",
+      },
+      {
+        title: "49 CFR Part 371: Brokers of Property",
+        publisher: "eCFR (Electronic Code of Federal Regulations)",
+        url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-371",
+        summary: "Federal regulation defining brokers and their record and rate-confirmation duties.",
+      },
+      {
+        title: "49 CFR Part 387: Minimum Levels of Financial Responsibility",
+        publisher: "eCFR (Electronic Code of Federal Regulations)",
+        url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-387",
+        summary: "The legal minimum liability, cargo, and broker financial security requirements.",
+      },
+      {
+        title: "FMCSA Insurance Filing Requirements",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+        summary: "Which insurance forms (BMC-91, BMC-84, BMC-85) apply and who files them.",
+      },
     ],
     relatedLessonSlugs: ["broker-review-protecting-your-load", "getting-set-up-to-get-paid"],
     relatedArticleSlugs: [
       "mc-number-lookup-guide",
       "freight-factoring-vs-quick-pay-guide",
       "scac-code-and-broker-packet-guide",
+    
+      "boc-3-process-agent-filing-guide",
+      "how-to-start-a-trucking-company",
     ],
     faqs: [
       {

@@ -210,6 +210,24 @@ export const ARTICLES_PART_3: WebArticle[] = [
         summary:
           "Federal framework for separating one-time launch outlays from multi-month working-capital runway.",
       },
+      {
+        title: "How to Get an MC Number (Operating Authority)",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/get-mc-number-authority-operate",
+        summary: "FMCSA's official step-by-step path to operating authority.",
+      },
+      {
+        title: "FMCSA Insurance Filing Requirements",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+        summary: "Which insurance forms (BMC-91, BMC-84, BMC-85) apply and who files them.",
+      },
+      {
+        title: "Unified Carrier Registration Plan",
+        publisher: "UCR Plan",
+        url: "https://plan.ucr.gov/",
+        summary: "Official annual UCR registration and fee portal.",
+      },
     ],
     relatedLessonSlugs: [
       "what-it-really-costs-to-start",
@@ -222,6 +240,9 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "trucking-company-startup-costs-breakdown",
       "how-to-get-trucking-authority",
       "commercial-truck-insurance-requirements",
+    
+      "how-to-start-a-box-truck-business",
+      "own-authority-vs-lease-on-guide",
     ],
     faqs: [
       {
@@ -390,6 +411,24 @@ export const ARTICLES_PART_3: WebArticle[] = [
         summary:
           "Regulatory background on operating under another carrier's authority.",
       },
+      {
+        title: "49 CFR Part 376: Lease and Interchange of Vehicles",
+        publisher: "eCFR (Electronic Code of Federal Regulations)",
+        url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-376",
+        summary: "Federal truth-in-leasing rules governing owner-operator leases.",
+      },
+      {
+        title: "Types of Operating Authority",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/types-operating-authority",
+        summary: "Official overview of motor carrier, broker, and freight forwarder authority types.",
+      },
+      {
+        title: "FMCSA Insurance Filing Requirements",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+        summary: "Which insurance forms (BMC-91, BMC-84, BMC-85) apply and who files them.",
+      },
     ],
     relatedLessonSlugs: [
       "authority-or-lease-on",
@@ -400,6 +439,8 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "trucking-authority-cost-guide",
       "how-to-get-trucking-authority",
       "activate-pending-trucking-authority-guide",
+    
+      "how-to-start-a-trucking-company",
     ],
     faqs: [
       {
@@ -570,6 +611,24 @@ export const ARTICLES_PART_3: WebArticle[] = [
         summary:
           "Official federal liability minimums and the BMC-91 electronic filing rules.",
       },
+      {
+        title: "Do I Need a USDOT Number?",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/do-i-need-usdot-number",
+        summary: "FMCSA's official test for whether your vehicles and operation require USDOT registration.",
+      },
+      {
+        title: "How to Get an MC Number (Operating Authority)",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/get-mc-number-authority-operate",
+        summary: "FMCSA's official step-by-step path to operating authority.",
+      },
+      {
+        title: "IFTA, Inc. Official Site",
+        publisher: "IFTA, Inc.",
+        url: "https://www.iftach.org/",
+        summary: "Fuel tax agreement rules, licensing, and quarterly reporting for interstate carriers.",
+      },
     ],
     relatedLessonSlugs: [
       "getting-insurance-ready",
@@ -580,6 +639,9 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "trucking-authority-cost-guide",
       "commercial-truck-insurance-requirements",
       "scac-code-and-broker-packet-guide",
+    
+      "how-to-start-a-trucking-company",
+      "mc-number-lookup-guide",
     ],
     faqs: [
       {
@@ -794,6 +856,24 @@ export const ARTICLES_PART_3: WebArticle[] = [
         summary:
           "How and when to file biennial and change-triggered MCS-150 updates.",
       },
+      {
+        title: "Unified Carrier Registration Plan",
+        publisher: "UCR Plan",
+        url: "https://plan.ucr.gov/",
+        summary: "Official annual UCR registration and fee portal.",
+      },
+      {
+        title: "About Form 2290: Heavy Highway Vehicle Use Tax",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/forms-pubs/about-form-2290",
+        summary: "Official instructions and deadlines for the Heavy Highway Vehicle Use Tax return.",
+      },
+      {
+        title: "International Registration Plan (IRP)",
+        publisher: "International Registration Plan, Inc.",
+        url: "https://www.irponline.org/",
+        summary: "Official source for apportioned plates and jurisdiction contacts.",
+      },
     ],
     relatedLessonSlugs: [
       "build-your-compliance-calendar",
@@ -804,6 +884,8 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "ucr-mcs-150-form-2290-compliance-guide",
       "ifta-and-irp-plates-guide",
       "new-entrant-dot-safety-audit-checklist",
+    
+      "how-to-start-a-trucking-company",
     ],
     faqs: [
       {
@@ -995,6 +1077,24 @@ export const ARTICLES_PART_3: WebArticle[] = [
         summary:
           "Official FMCSA reference distinguishing for-hire authority from USDOT registration.",
       },
+      {
+        title: "Types of Operating Authority",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/types-operating-authority",
+        summary: "Official overview of motor carrier, broker, and freight forwarder authority types.",
+      },
+      {
+        title: "FMCSA Registration Fraud Alerts",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/fraud-alerts",
+        summary: "Official warnings about registration scams, fake brokers, and impersonation of FMCSA.",
+      },
+      {
+        title: "FMCSA SAFER Company Snapshot",
+        publisher: "FMCSA SAFER",
+        url: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx",
+        summary: "Public carrier registration, inspection, and crash data by USDOT or MC number.",
+      },
     ],
     relatedLessonSlugs: [
       "usdot-vs-operating-authority",
@@ -1005,6 +1105,9 @@ export const ARTICLES_PART_3: WebArticle[] = [
       "usdot-vs-mc-number-guide",
       "trucking-authority-cost-guide",
       "how-to-get-trucking-authority",
+    
+      "how-to-start-a-trucking-company",
+      "mc-number-lookup-guide",
     ],
     faqs: [
       {

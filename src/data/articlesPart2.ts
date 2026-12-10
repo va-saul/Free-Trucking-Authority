@@ -104,12 +104,27 @@ export const ARTICLES_PART_2: WebArticle[] = [
         url: "https://www.sba.gov/counseling/launch-your-business/#register-business",
         summary: "Official SBA guide covering registered agents, Articles of Organization, and state filings.",
       },
+      {
+        title: "10 Steps to Start Your Business",
+        publisher: "U.S. Small Business Administration (SBA)",
+        url: "https://www.sba.gov/business-guide/10-steps-start-your-business",
+        summary: "Official checklist from planning to licensing and taxes.",
+      },
+      {
+        title: "About Form W-9",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/forms-pubs/about-form-w-9",
+        summary: "The form brokers and factors request to set up payments to your business.",
+      },
     ],
     relatedLessonSlugs: ["your-paperwork-readiness-checklist", "authority-or-lease-on"],
     relatedArticleSlugs: [
       "how-to-get-trucking-authority",
       "ifta-and-irp-plates-guide",
       "scac-code-and-broker-packet-guide",
+    
+      "how-to-start-a-trucking-company",
+      "trucking-company-startup-costs-breakdown",
     ],
     faqs: [
       {
@@ -243,6 +258,24 @@ export const ARTICLES_PART_2: WebArticle[] = [
         publisher: "U.S. Small Business Administration (SBA)",
         url: "https://www.sba.gov/counseling/manage-your-business/#manage-your-finances",
         summary: "Foundational cash-flow management principles for capital-intensive small businesses.",
+      },
+      {
+        title: "About Form W-9",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/forms-pubs/about-form-w-9",
+        summary: "The form brokers and factors request to set up payments to your business.",
+      },
+      {
+        title: "National Consumer Complaint Database",
+        publisher: "FMCSA National Consumer Complaint Database",
+        url: "https://nccdb.fmcsa.dot.gov/",
+        summary: "File or review complaints about carriers and brokers, including household goods and freight disputes.",
+      },
+      {
+        title: "49 CFR Part 371: Brokers of Property",
+        publisher: "eCFR (Electronic Code of Federal Regulations)",
+        url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-371",
+        summary: "Federal regulation defining brokers and their record and rate-confirmation duties.",
       },
     ],
     relatedLessonSlugs: [
@@ -408,12 +441,27 @@ export const ARTICLES_PART_2: WebArticle[] = [
         url: "https://clearinghouse.fmcsa.dot.gov/",
         summary: "Official Clearinghouse registration for CDL owner-operators, employers, and C/TPAs.",
       },
+      {
+        title: "New Entrant Safety Assurance Program",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/safety/new-entrant-safety-assurance-program",
+        summary: "What the new entrant safety audit covers and how to pass it.",
+      },
+      {
+        title: "49 CFR Part 391: Driver Qualification",
+        publisher: "eCFR (Electronic Code of Federal Regulations)",
+        url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-391",
+        summary: "Driver qualification file requirements carriers must keep.",
+      },
     ],
     relatedLessonSlugs: ["your-paperwork-readiness-checklist", "build-your-compliance-calendar"],
     relatedArticleSlugs: [
       "ucr-mcs-150-form-2290-compliance-guide",
       "usdot-vs-mc-number-guide",
       "commercial-truck-insurance-requirements",
+    
+      "how-to-start-a-trucking-company",
+      "trucking-compliance-calendar-guide",
     ],
     faqs: [
       {
@@ -549,6 +597,24 @@ export const ARTICLES_PART_2: WebArticle[] = [
         url: "https://www.cbp.gov/trade/automated/how-to-use-ace",
         summary: "Cross-border electronic manifest requirements using SCAC codes.",
       },
+      {
+        title: "About Form W-9",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/forms-pubs/about-form-w-9",
+        summary: "The form brokers and factors request to set up payments to your business.",
+      },
+      {
+        title: "FMCSA Licensing & Insurance (L&I) Public Search",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://li-public.fmcsa.dot.gov/",
+        summary: "Look up operating authority, BOC-3, and insurance filings by MC or USDOT number.",
+      },
+      {
+        title: "FMCSA SAFER Company Snapshot",
+        publisher: "FMCSA SAFER",
+        url: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx",
+        summary: "Public carrier registration, inspection, and crash data by USDOT or MC number.",
+      },
     ],
     relatedLessonSlugs: ["getting-set-up-to-get-paid", "broker-review-protecting-your-load"],
     relatedArticleSlugs: [
@@ -556,6 +622,8 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "freight-factoring-vs-quick-pay-guide",
       "commercial-truck-insurance-requirements",
       "trucking-llc-and-ein-setup-guide",
+    
+      "mc-number-lookup-guide",
     ],
     faqs: [
       {
@@ -698,6 +766,24 @@ export const ARTICLES_PART_2: WebArticle[] = [
         url: "https://www.fmcsa.dot.gov/registration",
         summary: "Verify statutory federal filing fees directly at the agency source.",
       },
+      {
+        title: "IRS Trucking Tax Center",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/businesses/small-businesses-self-employed/trucking-tax-center",
+        summary: "Federal tax guidance for trucking businesses, including Form 2290 and fuel taxes.",
+      },
+      {
+        title: "Get an Employer Identification Number (EIN)",
+        publisher: "IRS (Internal Revenue Service)",
+        url: "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+        summary: "Free official EIN application directly from the IRS.",
+      },
+      {
+        title: "Choose a Business Structure",
+        publisher: "U.S. Small Business Administration (SBA)",
+        url: "https://www.sba.gov/counseling/launch-your-business/#business-structure",
+        summary: "Compare LLCs and other structures before you register.",
+      },
     ],
     relatedLessonSlugs: [
       "what-it-really-costs-to-start",
@@ -709,6 +795,9 @@ export const ARTICLES_PART_2: WebArticle[] = [
       "how-to-get-trucking-authority",
       "commercial-truck-insurance-requirements",
       "freight-factoring-vs-quick-pay-guide",
+    
+      "how-to-start-a-box-truck-business",
+      "trucking-llc-and-ein-setup-guide",
     ],
     faqs: [
       {
@@ -846,6 +935,24 @@ export const ARTICLES_PART_2: WebArticle[] = [
         publisher: "FMCSA SAFER",
         url: "https://safer.fmcsa.dot.gov/CompanySnapshot.aspx",
         summary: "Verify live operating status, MCS-150 form date, and census details.",
+      },
+      {
+        title: "How to Get an MC Number (Operating Authority)",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/get-mc-number-authority-operate",
+        summary: "FMCSA's official step-by-step path to operating authority.",
+      },
+      {
+        title: "FMCSA Process Agents",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/process-agents",
+        summary: "Official explanation of blanket process agents and Form BOC-3.",
+      },
+      {
+        title: "FMCSA Insurance Filing Requirements",
+        publisher: "FMCSA (U.S. Department of Transportation)",
+        url: "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+        summary: "Which insurance forms (BMC-91, BMC-84, BMC-85) apply and who files them.",
       },
     ],
     relatedLessonSlugs: [
